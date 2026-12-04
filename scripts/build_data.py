@@ -378,6 +378,28 @@ def mapper_doc(repo, det, tagline, pipeline, deps, langs, facts) -> str:
 
 # ---------------------------------------------------------------- gemini
 
+RESPONSE_SCHEMA = {
+    "type": "OBJECT",
+    "properties": {
+        "tagline": {"type": "STRING"},
+        "category": {"type": "STRING"},
+        "summary": {"type": "STRING"},
+        "problem": {"type": "STRING"},
+        "pipeline": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "specs": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+            "label": {"type": "STRING"}, "value": {"type": "STRING"}, "source": {"type": "STRING"}},
+            "required": ["label", "value", "source"]}},
+        "metrics": {"type": "ARRAY", "items": {"type": "OBJECT", "properties": {
+            "label": {"type": "STRING"}, "value": {"type": "STRING"}}, "required": ["label", "value"]}},
+        "stack": {"type": "ARRAY", "items": {"type": "STRING"}},
+        "hardware": {"type": "STRING", "nullable": True},
+        "status": {"type": "STRING", "enum": ["shipped", "active", "prototype", "archived"]},
+        "aether_markdown": {"type": "STRING"},
+    },
+    "required": ["tagline", "category", "summary", "pipeline", "specs", "metrics", "stack", "status", "aether_markdown"],
+}
+
+
 class Gemini:
     BASE = "https://generativelanguage.googleapis.com/v1beta"
 
@@ -417,6 +439,7 @@ class Gemini:
             "contents": [{"role": "user", "parts": [{"text": evidence}]}],
             "generationConfig": {"temperature": self.cfg["temperature"],
                                  "responseMimeType": "application/json",
+                                 "responseSchema": RESPONSE_SCHEMA,
                                  "maxOutputTokens": 16384},
         }
         url = f"{self.BASE}/models/{self.model}:generateContent"
