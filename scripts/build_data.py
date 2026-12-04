@@ -554,11 +554,21 @@ class ChatLLM:
         log(f"[{name}] using model {self.model} (fallbacks: {', '.join(self.models[1:]) or 'none'})")
 
     def _http(self, url, payload=None):
+        headers = {"Content-Type": "application/json", "Accept": "application/json",
+                   "Authorization": f"Bearer {self.token}", "User-Agent": "portfolio-builder"}
+        if "github" in url:
+            headers.update({"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
         req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload is not None else None,
-                                     headers={"Content-Type": "application/json", "Accept": "application/json",
-                                              "Authorization": f"Bearer {self.token}"})
+                                     headers=headers, method="POST" if payload is not None else "GET")
         with urllib.request.urlopen(req, timeout=180) as r:
-            return json.loads(r.read())
+            raw = r.read()
+            if r.headers.get("Content-Encoding") == "gzip":
+                import gzip
+                raw = gzip.decompress(raw)
+            try:
+                return json.loads(raw)
+            except json.JSONDecodeError:
+                raise RuntimeError(f"HTTP {r.status} {r.headers.get('Content-Type')} non-JSON body: {raw[:200]!r}")
 
     def _available(self, preferred, catalog):
         try:
