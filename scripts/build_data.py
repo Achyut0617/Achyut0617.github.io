@@ -337,7 +337,7 @@ def mapper_doc(repo, det, tagline, pipeline, deps, langs, facts) -> str:
 
     out = [f"# {repo['name']}", f"*{tagline}*" if tagline else "",
            "> This document was assembled automatically from the repository README. "
-           "It will be rewritten in full AETHER depth once the Gemini key is configured.", ""]
+           "It is rewritten in full AETHER depth on the next sync with the LLM.", ""]
     if facts:
         out += ["**Verified facts**", ""] + [f"- {f}" for f in facts] + [""]
     for stage, _ in STAGES:
@@ -402,6 +402,7 @@ RESPONSE_SCHEMA = {
 
 class Gemini:
     BASE = "https://generativelanguage.googleapis.com/v1beta"
+    name = "gemini"
 
     def __init__(self, key: str, llm_cfg: dict):
         self.key, self.cfg = key, llm_cfg
@@ -517,6 +518,122 @@ def evidence_text(repo, det, facts, llm_cfg) -> str:
             "\n\nREADME:\n" + det["readme"][: llm_cfg["max_readme_chars"]])
 
 
+# ---------------------------------------------------------------- OpenAI-compatible providers (GitHub Models, Groq)
+
+def split_prompt(prompt: str):
+    """Split project_spec.md into shared rules, the AETHER section, and build two system prompts."""
+    head, rest = prompt.split("## AETHER document", 1)
+    aether = "## AETHER document" + rest.split("## Output", 1)[0]
+    spec_system = head + """
+## Output
+Return only one JSON object with these keys and nothing else:
+{"tagline": str, "category": str, "summary": str, "problem": str, "pipeline": [str],
+ "specs": [{"label": str, "value": str, "source": str}], "metrics": [{"label": str, "value": str}],
+ "stack": [str], "hardware": str or null, "status": "shipped|active|prototype|archived"}
+"""
+    doc_system = head + aether + "\nReturn only Markdown, no JSON and no code fence around the whole answer."
+    return spec_system, doc_system
+
+
+class ChatLLM:
+    """Small client for OpenAI-style /chat/completions endpoints.
+
+    GitHub Models needs no API key inside GitHub Actions: the workflow's GITHUB_TOKEN
+    with `permissions: models: read` is enough. Its free tier has small per-request
+    token limits, so each project uses three short requests instead of one long one:
+    the card JSON, AETHER stages 01-08, and stages 09-15.
+    """
+
+    def __init__(self, name: str, url: str, token: str, models: list, cfg: dict, catalog: str | None = None):
+        self.name, self.url, self.token, self.cfg = name, url, token, cfg
+        self.models = self._available(models, catalog) if catalog else list(models)
+        if not self.models:
+            raise RuntimeError(f"no usable {name} model")
+        self.model = self.models[0]
+        self.calls = 0
+        log(f"[{name}] using model {self.model} (fallbacks: {', '.join(self.models[1:]) or 'none'})")
+
+    def _http(self, url, payload=None):
+        req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload is not None else None,
+                                     headers={"Content-Type": "application/json", "Accept": "application/json",
+                                              "Authorization": f"Bearer {self.token}"})
+        with urllib.request.urlopen(req, timeout=180) as r:
+            return json.loads(r.read())
+
+    def _available(self, preferred, catalog):
+        try:
+            data = self._http(catalog)
+            ids = {m.get("id") for m in (data if isinstance(data, list) else data.get("data", []))}
+            ok = [m for m in preferred if m in ids]
+            return ok or list(preferred)
+        except Exception as e:
+            log(f"[{self.name}] catalog unavailable ({e}); trying preferred models directly")
+            return list(preferred)
+
+    def chat(self, system: str, user: str, want_json: bool, max_tokens: int) -> str:
+        last = None
+        for model in list(self.models):
+            body = {"model": model, "temperature": self.cfg["temperature"], "max_tokens": max_tokens,
+                    "messages": [{"role": "system", "content": system}, {"role": "user", "content": user}]}
+            if want_json:
+                body["response_format"] = {"type": "json_object"}
+            for attempt in range(3):
+                try:
+                    if self.calls:
+                        time.sleep(self.cfg["seconds_between_calls"])
+                    self.calls += 1
+                    res = self._http(self.url, body)
+                    self.model = model
+                    return res["choices"][0]["message"]["content"]
+                except urllib.error.HTTPError as e:
+                    detail = e.read().decode("utf-8", "replace")[:300]
+                    last = f"HTTP {e.code} {detail}"
+                    retry_after = int(e.headers.get("Retry-After") or 0)
+                    if e.code == 429 and retry_after and retry_after <= 90:
+                        log(f"[{self.name}] {model} rate limited, waiting {retry_after}s")
+                        time.sleep(retry_after + 1)
+                        continue
+                    if e.code in (500, 502, 503) and attempt < 2:
+                        time.sleep(20)
+                        continue
+                    log(f"[{self.name}] {model}: {last}; trying the next model")
+                    break
+        raise RuntimeError(last or "all models failed")
+
+    def generate(self, prompt: str, evidence: str) -> dict:
+        spec_system, doc_system = split_prompt(prompt)
+        ev = evidence[: self.cfg.get("max_evidence_chars", 16000)]
+        raw = self.chat(spec_system, ev, want_json=True, max_tokens=1800)
+        raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
+        info = json.loads(raw)
+        part1 = self.chat(doc_system, ev + "\n\nWRITE NOW: the level-1 title, the italic tagline line, "
+                          "then AETHER stages 01 to 08 only.", want_json=False, max_tokens=3800)
+        part2 = self.chat(doc_system, ev + "\n\nWRITE NOW: AETHER stages 09 to 15 only. "
+                          "No title, start directly with '## 09 · Experiments & results'.", want_json=False, max_tokens=3800)
+        strip = lambda t: re.sub(r"^```(?:markdown|md)?\s*\n|\n```\s*$", "", t.strip())
+        info["aether_markdown"] = strip(part1) + "\n\n" + strip(part2)
+        return info
+
+
+def make_llm(cfg: dict):
+    """Pick the first provider in llm.providers that has credentials and a usable model."""
+    l = cfg["llm"]
+    for prov in l.get("providers", ["gemini"]):
+        try:
+            if prov == "github" and os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_ACTIONS"):
+                return ChatLLM("github", "https://models.github.ai/inference/chat/completions",
+                               os.environ["GITHUB_TOKEN"], l["github_models"], l,
+                               catalog="https://models.github.ai/catalog/models")
+            if prov == "groq" and os.environ.get("GROQ_API_KEY"):
+                return ChatLLM("groq", "https://api.groq.com/openai/v1/chat/completions",
+                               os.environ["GROQ_API_KEY"], l["groq_models"], l)
+            if prov == "gemini" and os.environ.get(l["api_key_secret"]):
+                return Gemini(os.environ[l["api_key_secret"]].strip(), l)
+        except Exception as e:  # never fail the whole build over the LLM
+            log(f"[{prov}] disabled: {e}")
+    return None
+
+
 # ---------------------------------------------------------------- main
 
 def pretty(name: str) -> str:
@@ -536,13 +653,8 @@ def main():
     DOCS.mkdir(parents=True, exist_ok=True)
     CACHE.mkdir(parents=True, exist_ok=True)
 
-    key = os.environ.get(cfg["llm"]["api_key_secret"], "").strip()
-    gem = None
-    if key:
-        try:
-            gem = Gemini(key, cfg["llm"])
-        except Exception as e:  # never fail the whole build over the LLM
-            log(f"[gemini] disabled: {e}")
+    gem = make_llm(cfg)
+    key = gem is not None
     prompt = PROMPT.read_text().replace("{{CATEGORIES}}", ", ".join(cfg["categories"]))
 
     rc = cfg["repos"]
@@ -568,18 +680,18 @@ def main():
         if cached and cached.get("hash") == ev_hash and not args.force_llm and \
                 (cached.get("generated_by") != "readme-mapper" or not gem):
             info = cached["info"]
-        elif gem and llm_calls >= cfg["llm"].get("max_calls_per_run", 20):
-            log(f"[gemini] call budget reached; {name} keeps its previous doc until the next run")
+        elif gem and llm_calls >= cfg["llm"].get("max_projects_per_run", 14):
+            log(f"[llm] call budget reached; {name} keeps its previous doc until the next run")
             info = cached["info"] if cached else None
         elif gem:
             try:
                 if llm_calls:
                     time.sleep(cfg["llm"]["seconds_between_calls"])
                 info = generate_checked(gem, prompt, ev)
-                info["generated_by"] = f"gemini:{gem.model}"
+                info["generated_by"] = f"{getattr(gem, 'name', 'gemini')}:{gem.model}"
                 llm_calls += 1
             except Exception as e:
-                log(f"[gemini] {name} failed: {e}; keeping previous or mapper output")
+                log(f"[llm] {name} failed: {e}; keeping previous or mapper output")
                 info = cached["info"] if cached else None
         if info is None:
             info = mapper(repo, det, facts, cfg)
@@ -642,14 +754,14 @@ def main():
         "show_new_repos_automatically": rc["show_new_repos_automatically"],
         "known_excluded": rc["exclude"],
         "included_forks": rc["include_forks"],
-        "llm": gem.model if gem else None,
+        "llm": f"{getattr(gem, 'name', 'gemini')}:{gem.model}" if gem else None,
         "totals": {"projects": len(projects), "commits": sum(p["commits"] for p in projects),
                    "stars": sum(p["stars"] for p in projects)},
         "activity": activity,
         "projects": projects,
     }
     (DATA / "projects.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
-    log(f"[done] {len(projects)} projects, {llm_calls} Gemini calls")
+    log(f"[done] {len(projects)} projects, {llm_calls} written by the LLM")
     write_summary(out, llm_calls, key_present=bool(key))
     write_sitemap(out)
 
@@ -669,10 +781,10 @@ def write_summary(out: dict, llm_calls: int, key_present: bool):
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
-    llm = out["llm"] or ("key set but no usable model" if key_present else "off (no GEMINI_API_KEY secret)")
+    llm = out["llm"] or "off (no provider available: GitHub Models needs `permissions: models: read`)"
     lines = [f"### Portfolio data refresh", "",
              f"- Projects: **{out['totals']['projects']}** · commits: **{out['totals']['commits']}**",
-             f"- Gemini: **{llm}** · calls this run: **{llm_calls}**", "",
+             f"- LLM: **{llm}** · projects written this run: **{llm_calls}**", "",
              "| Project | Category | Commits | Last push | Doc written by |", "|---|---|---|---|---|"]
     for p in out["projects"]:
         lines.append(f"| [{p['title']}]({p['url']}) | {p['category']} | {p['commits']} | "

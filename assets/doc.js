@@ -28,7 +28,8 @@
   const specs = [...(p.metrics || []).map(m => ({ label: m.label, value: m.value })), ...(p.specs || [])];
   if (p.hardware) specs.push({ label: 'Runs on', value: p.hardware });
   $('doc-specs').innerHTML = specs.map(s => `<div><dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd></div>`).join('');
-  const by = (p.generated_by || '').startsWith('gemini') ? `written by ${p.generated_by.replace('gemini:', 'Gemini ')} from the repository` : 'assembled from the README';
+  const gb = p.generated_by || 'readme-mapper';
+  const by = gb !== 'readme-mapper' ? `written by ${gb.split(':').slice(1).join(':')} (${gb.split(':')[0] === 'github' ? 'GitHub Models' : gb.split(':')[0]}) from the repository, numbers checked against it` : 'assembled from the README';
   $('doc-gen').textContent = `Document ${by} · data built ${new Date(data.generated_at).toLocaleString()}`;
 
   let md;

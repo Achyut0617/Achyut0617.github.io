@@ -57,5 +57,15 @@ class Aether(unittest.TestCase):
         self.assertEqual(b.missing_stages(md), [])
 
 
+class Prompts(unittest.TestCase):
+    def test_split_prompt_separates_card_and_doc(self):
+        text = (Path(__file__).resolve().parent.parent / "scripts" / "prompts" / "project_spec.md").read_text()
+        spec, doc = b.split_prompt(text)
+        self.assertIn("Hard rules on truth", spec)
+        self.assertNotIn("## 07 · Diagram", spec)
+        self.assertIn("## 07 · Diagram", doc)
+        self.assertNotIn('"aether_markdown"', spec)
+
+
 if __name__ == "__main__":
     unittest.main()

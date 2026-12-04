@@ -21,6 +21,8 @@
     return `${Math.floor(s / u[0])} ${u[1]} ago`;
   };
 
+  const isLLM = p => p.generated_by && p.generated_by !== 'readme-mapper';
+  const model = p => (p.generated_by || '').split(':').slice(1).join(':') || 'an LLM';
   let data = null, filter = 'all', sort = 'featured', query = '';
 
   async function getJSON(url) {
@@ -70,7 +72,7 @@
     const detail = `<div class="specs" id="specs-${esc(p.name)}"><div>${specs.replace('</dl>', hw + '</dl>')}${stack}${commits}</div></div>`;
     const links = `<div class="links">
         ${fields.has('doc') && !p.isNew ? `<a class="btn small go" href="project.html?p=${encodeURIComponent(p.name)}">AETHER doc</a>
-          <span class="docsrc" title="${(p.generated_by || '').startsWith('gemini') ? 'Full 15-stage doc written by Gemini from the repository' : 'Doc assembled from the README; the full version is generated once Gemini is on'}">${(p.generated_by || '').startsWith('gemini') ? 'full · Gemini' : 'from README'}</span>` : ''}
+          <span class="docsrc" title="${isLLM(p) ? 'Full 15-stage doc written by ' + model(p) + ' from the repository' : 'Doc assembled from the README; the full version is written on the next sync'}">${isLLM(p) ? 'full doc' : 'from README'}</span>` : ''}
         <a class="btn small" href="${esc(p.url)}" target="_blank" rel="noopener">Code</a>
         ${p.homepage ? `<a class="btn small" href="${esc(p.homepage)}" target="_blank" rel="noopener">Live</a>` : ''}
       </div>`;

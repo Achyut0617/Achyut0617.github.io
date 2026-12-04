@@ -91,7 +91,22 @@
     ]
   },
   "llm": {
-    "provider": "gemini",
+    "providers": [
+      "github",
+      "groq",
+      "gemini"
+    ],
+    "_providers_note": "First one that works is used. github = GitHub Models via the Actions token (free, no key). groq needs a GROQ_API_KEY secret. gemini needs a GEMINI_API_KEY secret.",
+    "github_models": [
+      "openai/gpt-4.1",
+      "openai/gpt-4o",
+      "openai/gpt-4.1-mini",
+      "openai/gpt-4o-mini"
+    ],
+    "groq_models": [
+      "openai/gpt-oss-120b",
+      "llama-3.3-70b-versatile"
+    ],
     "api_key_secret": "GEMINI_API_KEY",
     "preferred_models": [
       "gemini-3.5-flash",
@@ -101,10 +116,11 @@
     ],
     "temperature": 0.2,
     "max_readme_chars": 40000,
-    "max_tree_paths": 400,
-    "seconds_between_calls": 8,
-    "regenerate_only_when_repo_changes": true,
-    "max_calls_per_run": 20
+    "max_evidence_chars": 16000,
+    "max_tree_paths": 150,
+    "seconds_between_calls": 7,
+    "max_projects_per_run": 14,
+    "regenerate_only_when_repo_changes": true
   },
   "pinned": {
     "_comment": "Verified card fields. These override the LLM on the card; the LLM still writes the AETHER doc.",
