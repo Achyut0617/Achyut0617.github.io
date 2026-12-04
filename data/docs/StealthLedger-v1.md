@@ -1,5 +1,5 @@
 # StealthLedger-v1
-*StealthLedger is a Python project that embeds structured data inside supported image files using Steghide,…*
+*Privacy-focused personal finance and expense tracking application with automated transaction capture,…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -241,8 +241,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Python, JavaScript, CSS, HTML, Pillow, lucide-react, react, react-dom, recharts |
+| Stack | Python, JavaScript, HTML, Pillow, lucide-react, react, react-dom, recharts |
 | Files | 69 |
+| Commits | 8 |
 
 Run:
 ```bash

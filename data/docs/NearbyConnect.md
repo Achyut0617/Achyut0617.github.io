@@ -1,5 +1,5 @@
 # NearbyConnect
-*Location-aware networking + an area-intelligence and author-profiling data pipeline.*
+*Location-aware networking app + area-intelligence and author-profiling data pipeline (FastAPI, React…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -119,6 +119,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python, TypeScript |
 | Files | 113 |
+| Commits | 38 |
 
 Run:
 ```bash

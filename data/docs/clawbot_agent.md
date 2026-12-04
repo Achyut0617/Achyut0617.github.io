@@ -1,5 +1,5 @@
 # clawbot_agent
-*\<p align="center"> \<strong>A modular AI agent built around OpenClaw orchestration, with unified text and…*
+*A local voice-controlled robotic agent using Vosk speech recognition, Ollama-powered LLM planning, layered…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -867,6 +867,7 @@ The roadmap is organized around engineering milestones rather than a collection 
 |---|---|
 | Stack | Python, Shell, typer, rich, pydantic, pydantic-settings, PyYAML, httpx, platformdirs |
 | Files | 87 |
+| Commits | 40 |
 
 Run:
 ```bash

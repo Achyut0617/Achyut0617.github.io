@@ -1,5 +1,5 @@
 # cuda-signal-processing
-*This project implements GPU-accelerated signal processing using CUDA.*
+*CUDA-accelerated signal processing using a moving-average filter*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -133,8 +133,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Cuda, Shell |
+| Stack | Cuda, Shell, Makefile |
 | Files | 10 |
+| Commits | 1 |
 
 Run:
 ```bash

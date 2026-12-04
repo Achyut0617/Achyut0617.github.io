@@ -52,6 +52,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python |
 | Files | 15 |
+| Commits | 1 |
 
 ## 15 · Checkpoint questions
 _Generated with the full AETHER pass._

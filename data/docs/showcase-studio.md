@@ -1,5 +1,5 @@
 # showcase-studio
-*A hybrid multi-agent system that turns any codebase into a full technical showcase: a deep explanation,…*
+*Hybrid multi-agent system that turns any codebase into docs, a tutorial and a narrated demo video.*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -124,6 +124,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python |
 | Files | 40 |
+| Commits | 57 |
 
 Run:
 ```bash

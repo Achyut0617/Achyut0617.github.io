@@ -77,8 +77,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Java, HTML, CSS |
+| Stack | Java, HTML, CSS, JavaScript |
 | Files | 134 |
+| Commits | 28 |
 
 Run:
 ```bash

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T17:13:26+00:00",
+ "generated_at": "2026-12-04T17:15:19+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,95 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 0,
+  "commits": 415,
   "stars": 0
  },
- "activity": [],
+ "activity": [
+  {
+   "repo": "revivo",
+   "message": "docs: CHANGELOG and STATUS for connection and history work",
+   "date": "2026-12-03T05:05:45Z",
+   "url": "https://github.com/Achyut0617/revivo/commit/737798429c03b31193532f84e653c0dee20f8b1d",
+   "sha": "7377984"
+  },
+  {
+   "repo": "revivo",
+   "message": "docs: API and README for phone choice, Wi-Fi, History, progress",
+   "date": "2026-12-03T05:05:10Z",
+   "url": "https://github.com/Achyut0617/revivo/commit/4c711e25ad6dc2fefb6ed80d0a179501f68d545d",
+   "sha": "4c711e2"
+  },
+  {
+   "repo": "revivo",
+   "message": "feat(desktop): start screen help that matches the phone's state",
+   "date": "2026-12-03T05:04:53Z",
+   "url": "https://github.com/Achyut0617/revivo/commit/8a2d279928d57aeb8d8052cedff784609c45f263",
+   "sha": "8a2d279"
+  },
+  {
+   "repo": "spring-boot-learning",
+   "message": "README: list the environment variables each project needs",
+   "date": "2026-11-29T12:58:35Z",
+   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
+   "sha": "0153b49"
+  },
+  {
+   "repo": "spring-boot-learning",
+   "message": "README: backend reads DB_PASSWORD from the environment",
+   "date": "2026-11-29T12:54:18Z",
+   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/ba02035ddeb0d29e2b8b8b77d9ce107b2508b55b",
+   "sha": "ba02035"
+  },
+  {
+   "repo": "spring-boot-learning",
+   "message": "Organise merged projects: root README, shared .gitignore, drop build output, fix missing AuthResponse import in finance",
+   "date": "2026-11-29T12:52:35Z",
+   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/3a8c05d5211405562e37a1628d199adc3ead8fb8",
+   "sha": "3a8c05d"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "T1.6: run steps in subfolders as (cd dir && cmd) and pytest from the app folder",
+   "date": "2026-11-28T16:45:40Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/326620bafb3867be0aaa389d6f429070dd81ac1b",
+   "sha": "326620b"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "T1.6 done: write_docs also writes TUTORIAL.md, linked from the generated README",
+   "date": "2026-11-28T16:45:34Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/4ac2347de4208816c744c6af24d8fda58c54fe74",
+   "sha": "4ac2347"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "T1.6: render TUTORIAL.md - clone, install, configure, run, test, guided code read (2h)",
+   "date": "2026-11-28T16:45:01Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/0dea35fcc5fcbc98a66acc308ee1b44f71bbf1d0",
+   "sha": "0dea35f"
+  },
+  {
+   "repo": "rehab-motion-evaluator",
+   "message": "fix(ci): add project root to pytest pythonpath and update actions to Node 24 versions",
+   "date": "2026-11-26T15:34:00Z",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/243785b4110b564d137ff1622e00fbe1fc2ff9d0",
+   "sha": "243785b"
+  },
+  {
+   "repo": "rehab-motion-evaluator",
+   "message": "docs: add changelog for v1.0.0",
+   "date": "2026-11-26T15:33:08Z",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/4858459ab5bd37296c68e927a098aaef10b09ea4",
+   "sha": "4858459"
+  },
+  {
+   "repo": "rehab-motion-evaluator",
+   "message": "docs: overhaul README with badges, architecture diagram, structure and API reference",
+   "date": "2026-11-26T15:33:08Z",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/812bf1242b855c1f9d414d8e5a7b31e405e78de6",
+   "sha": "812bf12"
+  }
+ ],
  "projects": [
   {
    "name": "revivo",
@@ -114,19 +199,19 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 61.3
+     "pct": 59.7
     },
     {
      "name": "Rust",
-     "pct": 22.4
+     "pct": 21.1
     },
     {
      "name": "JavaScript",
-     "pct": 11.9
+     "pct": 15.2
     },
     {
      "name": "CSS",
-     "pct": 2.9
+     "pct": 2.7
     },
     {
      "name": "HTML",
@@ -135,12 +220,36 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 94,
    "files": 154,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "release": {
+    "tag": "v1.0.0",
+    "name": "Revivo v1.0.0",
+    "published_at": "2026-12-04T08:02:45Z",
+    "url": "https://github.com/Achyut0617/revivo/releases/tag/v1.0.0"
+   },
+   "created_at": "2026-11-29T10:06:53Z",
+   "pushed_at": "2026-12-04T08:02:44Z",
+   "recent_commits": [
+    {
+     "message": "docs: CHANGELOG and STATUS for connection and history work",
+     "date": "2026-12-03T05:05:45Z",
+     "url": "https://github.com/Achyut0617/revivo/commit/737798429c03b31193532f84e653c0dee20f8b1d",
+     "sha": "7377984"
+    },
+    {
+     "message": "docs: API and README for phone choice, Wi-Fi, History, progress",
+     "date": "2026-12-03T05:05:10Z",
+     "url": "https://github.com/Achyut0617/revivo/commit/4c711e25ad6dc2fefb6ed80d0a179501f68d545d",
+     "sha": "4c711e2"
+    },
+    {
+     "message": "feat(desktop): start screen help that matches the phone's state",
+     "date": "2026-12-03T05:04:53Z",
+     "url": "https://github.com/Achyut0617/revivo/commit/8a2d279928d57aeb8d8052cedff784609c45f263",
+     "sha": "8a2d279"
+    }
+   ],
    "doc": "data/docs/revivo.md",
    "generated_by": "readme-mapper"
   },
@@ -225,33 +334,57 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 44.5
-    },
-    {
-     "name": "HTML",
-     "pct": 41.7
+     "pct": 74.3
     },
     {
      "name": "JavaScript",
-     "pct": 10.4
+     "pct": 13.5
+    },
+    {
+     "name": "HTML",
+     "pct": 6.6
     },
     {
      "name": "CSS",
-     "pct": 2.7
+     "pct": 4.5
     },
     {
      "name": "Shell",
-     "pct": 0.7
+     "pct": 1.1
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 14,
    "files": 59,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "release": {
+    "tag": "v1.0.0",
+    "name": "v1.0.0",
+    "published_at": "2026-11-26T15:36:12Z",
+    "url": "https://github.com/Achyut0617/rehab-motion-evaluator/releases/tag/v1.0.0"
+   },
+   "created_at": "2026-11-26T15:29:49Z",
+   "pushed_at": "2026-11-26T15:38:43Z",
+   "recent_commits": [
+    {
+     "message": "fix(ci): add project root to pytest pythonpath and update actions to Node 24 versions",
+     "date": "2026-11-26T15:34:00Z",
+     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/243785b4110b564d137ff1622e00fbe1fc2ff9d0",
+     "sha": "243785b"
+    },
+    {
+     "message": "docs: add changelog for v1.0.0",
+     "date": "2026-11-26T15:33:08Z",
+     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/4858459ab5bd37296c68e927a098aaef10b09ea4",
+     "sha": "4858459"
+    },
+    {
+     "message": "docs: overhaul README with badges, architecture diagram, structure and API reference",
+     "date": "2026-11-26T15:33:08Z",
+     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/812bf1242b855c1f9d414d8e5a7b31e405e78de6",
+     "sha": "812bf12"
+    }
+   ],
    "doc": "data/docs/rehab-motion-evaluator.md",
    "generated_by": "readme-mapper"
   },
@@ -343,12 +476,25 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 2,
    "files": 13,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2026-07-10T17:48:01Z",
+   "pushed_at": "2026-11-02T08:12:57Z",
+   "recent_commits": [
+    {
+     "message": "docs: add comprehensive interactive README with architecture and technical documentation",
+     "date": "2026-11-02T08:12:56Z",
+     "url": "https://github.com/Achyut0617/RTVAIN/commit/65ca59f7d8c33f7fe3eaf7b72ee7c1859466e77e",
+     "sha": "65ca59f"
+    },
+    {
+     "message": "Add files via upload",
+     "date": "2025-11-19T07:39:43Z",
+     "url": "https://github.com/Achyut0617/RTVAIN/commit/cb6514334516c1017be40469ad8507bb26e9d84f",
+     "sha": "cb65143"
+    }
+   ],
    "doc": "data/docs/RTVAIN.md",
    "generated_by": "readme-mapper"
   },
@@ -433,12 +579,31 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 39,
    "files": 306,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2026-04-17T17:27:03Z",
+   "pushed_at": "2026-11-16T16:21:49Z",
+   "recent_commits": [
+    {
+     "message": "Add implementation status for Resilio Eval",
+     "date": "2026-11-16T16:21:48Z",
+     "url": "https://github.com/Achyut0617/Resilio/commit/bfa95c0892b7db42004365c3abb2c16928634a45",
+     "sha": "bfa95c0"
+    },
+    {
+     "message": "Add design proposal for Resilio Eval Python library",
+     "date": "2026-11-16T16:21:22Z",
+     "url": "https://github.com/Achyut0617/Resilio/commit/793a31326d340bd7e2b681dcc412732b19235308",
+     "sha": "793a313"
+    },
+    {
+     "message": "Initialize pyproject.toml with project details",
+     "date": "2026-11-16T16:17:46Z",
+     "url": "https://github.com/Achyut0617/Resilio/commit/7107f6d94eee4ef7a5c017cec4706c76264b64c9",
+     "sha": "7107f6d"
+    }
+   ],
    "doc": "data/docs/Resilio.md",
    "generated_by": "readme-mapper"
   },
@@ -511,17 +676,36 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 100.0
+     "pct": 99.7
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 57,
    "files": 40,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2026-11-23T17:32:04Z",
+   "pushed_at": "2026-11-28T16:45:41Z",
+   "recent_commits": [
+    {
+     "message": "T1.6: run steps in subfolders as (cd dir && cmd) and pytest from the app folder",
+     "date": "2026-11-28T16:45:40Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/326620bafb3867be0aaa389d6f429070dd81ac1b",
+     "sha": "326620b"
+    },
+    {
+     "message": "T1.6 done: write_docs also writes TUTORIAL.md, linked from the generated README",
+     "date": "2026-11-28T16:45:34Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/4ac2347de4208816c744c6af24d8fda58c54fe74",
+     "sha": "4ac2347"
+    },
+    {
+     "message": "T1.6: render TUTORIAL.md - clone, install, configure, run, test, guided code read (2h)",
+     "date": "2026-11-28T16:45:01Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/0dea35fcc5fcbc98a66acc308ee1b44f71bbf1d0",
+     "sha": "0dea35f"
+    }
+   ],
    "doc": "data/docs/showcase-studio.md",
    "generated_by": "readme-mapper"
   },
@@ -610,70 +794,133 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 90,
    "files": 43,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2025-11-19T19:00:13Z",
+   "pushed_at": "2026-11-12T11:33:57Z",
+   "recent_commits": [
+    {
+     "message": "Create .env.example",
+     "date": "2026-11-12T11:33:57Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/a2548b4c4cd79ae986e353f5635cfaa6ffb29423",
+     "sha": "a2548b4"
+    },
+    {
+     "message": "Add .gitignore file for Python project",
+     "date": "2026-11-12T11:33:34Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/b9a9f47cf3c0ec2bb015d16b594db66d51e2c464",
+     "sha": "b9a9f47"
+    },
+    {
+     "message": "Create pyproject.toml for smartscholar project",
+     "date": "2026-11-12T11:26:57Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/6795a9bdec38a8d2b0ae7fe77f32267a768b90e6",
+     "sha": "6795a9b"
+    }
+   ],
    "doc": "data/docs/Smartscholar.md",
    "generated_by": "readme-mapper"
   },
   {
-   "name": "GLASSIFYNOTES",
-   "title": "GlassifyNotes",
-   "url": "https://github.com/Achyut0617/GLASSIFYNOTES",
+   "name": "spring-boot-learning",
+   "title": "Spring Boot Projects",
+   "url": "https://github.com/Achyut0617/spring-boot-learning",
    "homepage": null,
    "fork": false,
    "featured": false,
    "category": "apps",
-   "tagline": "A frameless, always-on-top transparent note-taking window that saves to Word.",
-   "summary": "A PyQt5 desktop note app with a translucent, frameless window that stays above other apps. Notes, including pasted images, can be saved as .docx.",
+   "tagline": "Three Spring Boot backends: multivendor platform, JWT finance app, vendor management.",
+   "summary": "Each project is a standalone Maven app with its full commit history merged in. Secrets come only from environment variables.",
    "problem": "",
    "pipeline": [],
    "specs": [
     {
-     "label": "UI",
-     "value": "PyQt5, frameless, translucent, always on top",
+     "label": "Multivendor platform",
+     "value": "Admin / vendor / customer portals · Spring Boot 3.2.5 · Java 17 · PostgreSQL · Docker",
      "source": "verified"
     },
     {
-     "label": "Export",
-     "value": ".docx via python-docx, images embedded",
+     "label": "Finance",
+     "value": "JWT register/login · Spring Boot 3.5 · Java 21 · MySQL",
      "source": "verified"
     },
     {
-     "label": "Packaging",
-     "value": "PyInstaller spec (main.spec)",
+     "label": "Vendor system",
+     "value": "Onboarding, suppliers, procurement · Spring Security · Thymeleaf · PostgreSQL",
+     "source": "verified"
+    },
+    {
+     "label": "Secrets",
+     "value": "DB_PASSWORD, JWT_SECRET (≥ 64 chars) from environment",
      "source": "verified"
     }
    ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "PyQt5",
-    "python-docx",
-    "Pillow",
-    "PyInstaller"
+   "metrics": [
+    {
+     "label": "Services",
+     "value": "3"
+    }
    ],
-   "hardware": "Windows desktop",
+   "stack": [
+    "Java 17/21",
+    "Spring Boot 3",
+    "Spring Security",
+    "Thymeleaf",
+    "PostgreSQL",
+    "MySQL",
+    "Docker",
+    "Maven"
+   ],
+   "hardware": null,
    "status": "shipped",
    "facts": [],
    "languages": [
     {
-     "name": "Python",
-     "pct": 100.0
+     "name": "Java",
+     "pct": 83.5
+    },
+    {
+     "name": "HTML",
+     "pct": 14.7
+    },
+    {
+     "name": "CSS",
+     "pct": 0.9
+    },
+    {
+     "name": "JavaScript",
+     "pct": 0.6
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
-   "files": 5,
+   "commits": 28,
+   "files": 134,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/GLASSIFYNOTES.md",
+   "created_at": "2026-11-04T04:30:56Z",
+   "pushed_at": "2026-11-29T13:02:31Z",
+   "recent_commits": [
+    {
+     "message": "README: list the environment variables each project needs",
+     "date": "2026-11-29T12:58:35Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
+     "sha": "0153b49"
+    },
+    {
+     "message": "README: backend reads DB_PASSWORD from the environment",
+     "date": "2026-11-29T12:54:18Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/ba02035ddeb0d29e2b8b8b77d9ce107b2508b55b",
+     "sha": "ba02035"
+    },
+    {
+     "message": "Organise merged projects: root README, shared .gitignore, drop build output, fix missing AuthResponse import in finance",
+     "date": "2026-11-29T12:52:35Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/3a8c05d5211405562e37a1628d199adc3ead8fb8",
+     "sha": "3a8c05d"
+    }
+   ],
+   "doc": "data/docs/spring-boot-learning.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -747,22 +994,395 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 73.8
+     "pct": 73.3
     },
     {
      "name": "TypeScript",
-     "pct": 26.2
+     "pct": 26.0
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 38,
    "files": 113,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2026-11-21T15:03:25Z",
+   "pushed_at": "2026-11-25T17:52:03Z",
+   "recent_commits": [
+    {
+     "message": "docs(plan): mark step 27 done; LEARNING entry on migrations; status now 193 tests",
+     "date": "2026-11-25T17:52:01Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/3ccc412aaaf71199d2d1e1205b09c829ef61fec9",
+     "sha": "3ccc412"
+    },
+    {
+     "message": "docs: how to change the database with Alembic migrations (step 27)",
+     "date": "2026-11-25T17:51:48Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/27c65f5c81bca3f80dd8f76efedfb443db6f0e07",
+     "sha": "27c65f5"
+    },
+    {
+     "message": "ci: fail the build when models change without a migration (step 27)",
+     "date": "2026-11-25T17:51:39Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/08cff167db695891bfeaa49e4afd8c64c08bf29d",
+     "sha": "08cff16"
+    }
+   ],
    "doc": "data/docs/NearbyConnect.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "clawbot_agent",
+   "title": "ClawBot Agent",
+   "url": "https://github.com/Achyut0617/clawbot_agent",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "A text-and-voice AI assistant on OpenClaw where a policy engine decides what may run.",
+   "summary": "ClawBot is the control layer around OpenClaw orchestration: it owns user interaction, a capability registry, authorization and execution policies, and local persistence. Text works without voice services; voice input and output are planned.",
+   "problem": "",
+   "pipeline": [
+    "Text / voice input",
+    "Request normalization",
+    "OpenClaw plan",
+    "Plan validation",
+    "Authorization engine",
+    "Sandboxed execution"
+   ],
+   "specs": [
+    {
+     "label": "Orchestration",
+     "value": "OpenClaw via its integration interface",
+     "source": "verified"
+    },
+    {
+     "label": "Security model",
+     "value": "Capability registry + authorization engine + execution policies",
+     "source": "verified"
+    },
+    {
+     "label": "Interaction",
+     "value": "Text first; voice (STT/TTS) planned",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "Orchestrator, safety and store tests",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "OpenClaw",
+    "SQLite",
+    "pytest"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 95.9
+    },
+    {
+     "name": "Shell",
+     "pct": 3.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 40,
+   "files": 87,
+   "release": null,
+   "created_at": "2026-10-31T08:57:59Z",
+   "pushed_at": "2026-11-20T18:09:48Z",
+   "recent_commits": [
+    {
+     "message": "Implement OpenClawSkillAdapter with skill discovery",
+     "date": "2026-11-20T18:09:48Z",
+     "url": "https://github.com/Achyut0617/clawbot_agent/commit/1a3c3359122928bdea76fb84522fb62c7019fae2",
+     "sha": "1a3c335"
+    },
+    {
+     "message": "Add retry mechanism and CheckpointStore class",
+     "date": "2026-11-20T18:09:30Z",
+     "url": "https://github.com/Achyut0617/clawbot_agent/commit/6f91931cd10cd7cfa872b1f96dec6bd3a85bd129",
+     "sha": "6f91931"
+    },
+    {
+     "message": "Add Task and TaskResult dataclasses",
+     "date": "2026-11-20T18:09:11Z",
+     "url": "https://github.com/Achyut0617/clawbot_agent/commit/f57d3b084b8f8966df5bf410214177d267bbc145",
+     "sha": "f57d3b0"
+    }
+   ],
+   "doc": "data/docs/clawbot_agent.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "StealthLedger-v1",
+   "title": "StealthLedger",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "security",
+   "tagline": "Hides data inside images and chains every record in a tamper-evident SQLite ledger.",
+   "summary": "Structured data is serialized to JSON and embedded into JPEG or BMP images with Steghide. Each resulting image is stored as a SHA-256 hash-linked block, so an altered payload or broken link is detected on read.",
+   "problem": "",
+   "pipeline": [
+    "JSON payload",
+    "Steghide + passphrase",
+    "Stego image bytes",
+    "SHA-256 linked block",
+    "SQLite ledger"
+   ],
+   "specs": [
+    {
+     "label": "Formats",
+     "value": "JPEG, BMP",
+     "source": "verified"
+    },
+    {
+     "label": "Integrity",
+     "value": "Per-ledger SHA-256 hash chain; detects altered payloads and broken links",
+     "source": "verified"
+    },
+    {
+     "label": "Access check",
+     "value": "Salted scrypt passcode verifier",
+     "source": "verified"
+    },
+    {
+     "label": "Hardening",
+     "value": "Parameterized SQL; no pickle deserialization",
+     "source": "verified"
+    },
+    {
+     "label": "Quality",
+     "value": "Unit tests, dataset benchmarks, GitHub Actions CI",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "Steghide",
+    "SQLite",
+    "scrypt",
+    "bcrypt",
+    "Vite"
+   ],
+   "hardware": null,
+   "status": "prototype",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 54.1
+    },
+    {
+     "name": "JavaScript",
+     "pct": 45.2
+    },
+    {
+     "name": "HTML",
+     "pct": 0.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 8,
+   "files": 69,
+   "release": null,
+   "created_at": "2026-11-03T18:09:10Z",
+   "pushed_at": "2026-11-03T18:28:32Z",
+   "recent_commits": [
+    {
+     "message": "feat: upgrade StealthLedger security and blockchain architecture",
+     "date": "2026-11-03T18:26:11Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/4e7ddba2090fc504ecb4a3a8d90632c314b31f85",
+     "sha": "4e7ddba"
+    },
+    {
+     "message": "Delete StealthLedger-React-Finance-UI directory",
+     "date": "2026-11-03T18:25:02Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/0596c339c5372bc979dfb6108625fa18d4d5bffd",
+     "sha": "0596c33"
+    },
+    {
+     "message": "Delete src directory",
+     "date": "2026-11-03T18:24:28Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/8be000a6f11d71ff92269ea68986e5819c28c2cd",
+     "sha": "8be000a"
+    }
+   ],
+   "doc": "data/docs/StealthLedger-v1.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "cuda-signal-processing",
+   "title": "CUDA Signal Processing",
+   "url": "https://github.com/Achyut0617/cuda-signal-processing",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "edge",
+   "tagline": "A CUDA moving-average kernel filtering 5 million samples, one thread per sample.",
+   "summary": "500 CSV signals of 10,000 samples each, mixing sinusoids and Gaussian noise, are filtered on the GPU. Each CUDA thread averages its sample's neighbours within the window, in blocks of 256 threads.",
+   "problem": "",
+   "pipeline": [
+    "500 CSV signals",
+    "Host → device copy",
+    "Moving-average kernel",
+    "Device → host",
+    "Filtered CSVs"
+   ],
+   "specs": [
+    {
+     "label": "Workload",
+     "value": "500 signals × 10,000 samples = 5,000,000",
+     "source": "verified"
+    },
+    {
+     "label": "Kernel",
+     "value": "Moving average, window 5, one thread per sample",
+     "source": "verified"
+    },
+    {
+     "label": "Launch",
+     "value": "256 threads per block",
+     "source": "verified"
+    },
+    {
+     "label": "Build",
+     "value": "CUDA Toolkit, C++17, Makefile",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Samples",
+     "value": "5,000,000"
+    },
+    {
+     "label": "Threads/block",
+     "value": "256"
+    }
+   ],
+   "stack": [
+    "CUDA",
+    "C++17",
+    "Make",
+    "Bash"
+   ],
+   "hardware": "NVIDIA GPU",
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Cuda",
+     "pct": 93.6
+    },
+    {
+     "name": "Shell",
+     "pct": 3.3
+    },
+    {
+     "name": "Makefile",
+     "pct": 3.1
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 1,
+   "files": 10,
+   "release": null,
+   "created_at": "2026-10-03T18:07:39Z",
+   "pushed_at": "2026-10-03T18:08:12Z",
+   "recent_commits": [
+    {
+     "message": "Initial CUDA signal processing project",
+     "date": "2026-10-03T18:06:26Z",
+     "url": "https://github.com/Achyut0617/cuda-signal-processing/commit/e08f3f52202cfc88d0321e9dfae9e810c3ab4269",
+     "sha": "e08f3f5"
+    }
+   ],
+   "doc": "data/docs/cuda-signal-processing.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "botleague-assignment",
+   "title": "BotLeague Landing Page",
+   "url": "https://github.com/Achyut0617/botleague-assignment",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "A responsive, frontend-only recreation of the BotLeague robotics-competition landing page.",
+   "summary": "Every section is a typed React component; sign-up forms are simulated in browser state with no backend.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Stack",
+     "value": "React, TypeScript, Tailwind CSS, Vite, lucide-react",
+     "source": "verified"
+    },
+    {
+     "label": "Scope",
+     "value": "Frontend only: no backend, database or API calls",
+     "source": "verified"
+    },
+    {
+     "label": "Layout",
+     "value": "Responsive mobile → tablet → desktop",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite"
+   ],
+   "hardware": null,
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "pct": 94.8
+    },
+    {
+     "name": "CSS",
+     "pct": 4.3
+    },
+    {
+     "name": "HTML",
+     "pct": 0.9
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 1,
+   "files": 28,
+   "release": null,
+   "created_at": "2026-07-10T12:07:16Z",
+   "pushed_at": "2026-07-10T12:07:20Z",
+   "recent_commits": [
+    {
+     "message": "BotLeague frontend assignment",
+     "date": "2026-07-10T11:58:55Z",
+     "url": "https://github.com/Achyut0617/botleague-assignment/commit/359e19c6a689069acd6e9f35ccad48b1d4e55082",
+     "sha": "359e19c"
+    }
+   ],
+   "doc": "data/docs/botleague-assignment.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -837,393 +1457,90 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
+   "commits": 1,
    "files": 15,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
+   "created_at": "2026-05-03T07:22:19Z",
+   "pushed_at": "2026-05-03T07:31:50Z",
+   "recent_commits": [
+    {
+     "message": "final project",
+     "date": "2026-05-03T07:23:04Z",
+     "url": "https://github.com/Achyut0617/PneumoniaDetection-DistributedML/commit/f1da939b812829c31d9c56d93c764b271c88462f",
+     "sha": "f1da939"
+    }
+   ],
    "doc": "data/docs/PneumoniaDetection-DistributedML.md",
    "generated_by": "readme-mapper"
   },
   {
-   "name": "StealthLedger-v1",
-   "title": "StealthLedger",
-   "url": "https://github.com/Achyut0617/StealthLedger-v1",
+   "name": "GLASSIFYNOTES",
+   "title": "GlassifyNotes",
+   "url": "https://github.com/Achyut0617/GLASSIFYNOTES",
    "homepage": null,
    "fork": false,
    "featured": false,
-   "category": "security",
-   "tagline": "Hides data inside images and chains every record in a tamper-evident SQLite ledger.",
-   "summary": "Structured data is serialized to JSON and embedded into JPEG or BMP images with Steghide. Each resulting image is stored as a SHA-256 hash-linked block, so an altered payload or broken link is detected on read.",
+   "category": "apps",
+   "tagline": "A frameless, always-on-top transparent note-taking window that saves to Word.",
+   "summary": "A PyQt5 desktop note app with a translucent, frameless window that stays above other apps. Notes, including pasted images, can be saved as .docx.",
    "problem": "",
-   "pipeline": [
-    "JSON payload",
-    "Steghide + passphrase",
-    "Stego image bytes",
-    "SHA-256 linked block",
-    "SQLite ledger"
-   ],
+   "pipeline": [],
    "specs": [
     {
-     "label": "Formats",
-     "value": "JPEG, BMP",
+     "label": "UI",
+     "value": "PyQt5, frameless, translucent, always on top",
      "source": "verified"
     },
     {
-     "label": "Integrity",
-     "value": "Per-ledger SHA-256 hash chain; detects altered payloads and broken links",
+     "label": "Export",
+     "value": ".docx via python-docx, images embedded",
      "source": "verified"
     },
     {
-     "label": "Access check",
-     "value": "Salted scrypt passcode verifier",
-     "source": "verified"
-    },
-    {
-     "label": "Hardening",
-     "value": "Parameterized SQL; no pickle deserialization",
-     "source": "verified"
-    },
-    {
-     "label": "Quality",
-     "value": "Unit tests, dataset benchmarks, GitHub Actions CI",
+     "label": "Packaging",
+     "value": "PyInstaller spec (main.spec)",
      "source": "verified"
     }
    ],
    "metrics": [],
    "stack": [
     "Python",
-    "Steghide",
-    "SQLite",
-    "scrypt",
-    "bcrypt",
-    "Vite"
+    "PyQt5",
+    "python-docx",
+    "Pillow",
+    "PyInstaller"
    ],
-   "hardware": null,
-   "status": "prototype",
+   "hardware": "Windows desktop",
+   "status": "shipped",
    "facts": [],
    "languages": [
     {
      "name": "Python",
-     "pct": 42.4
-    },
-    {
-     "name": "JavaScript",
-     "pct": 35.5
-    },
-    {
-     "name": "CSS",
-     "pct": 21.6
-    },
-    {
-     "name": "HTML",
-     "pct": 0.5
+     "pct": 100.0
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 0,
-   "files": 69,
+   "commits": 2,
+   "files": 5,
    "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/StealthLedger-v1.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "botleague-assignment",
-   "title": "BotLeague Landing Page",
-   "url": "https://github.com/Achyut0617/botleague-assignment",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "apps",
-   "tagline": "A responsive, frontend-only recreation of the BotLeague robotics-competition landing page.",
-   "summary": "Every section is a typed React component; sign-up forms are simulated in browser state with no backend.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
+   "created_at": "2026-02-22T17:40:29Z",
+   "pushed_at": "2026-02-22T17:41:50Z",
+   "recent_commits": [
     {
-     "label": "Stack",
-     "value": "React, TypeScript, Tailwind CSS, Vite, lucide-react",
-     "source": "verified"
+     "message": "Add files via upload",
+     "date": "2026-02-22T17:41:49Z",
+     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/76b765591b52508e56b3b8e393f15c28a3572d7d",
+     "sha": "76b7655"
     },
     {
-     "label": "Scope",
-     "value": "Frontend only: no backend, database or API calls",
-     "source": "verified"
-    },
-    {
-     "label": "Layout",
-     "value": "Responsive mobile → tablet → desktop",
-     "source": "verified"
+     "message": "Initial commit",
+     "date": "2026-02-22T17:40:38Z",
+     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/ab8336abcf2f007eaff91f5eeecd7bb22a7f9c2e",
+     "sha": "ab8336a"
     }
    ],
-   "metrics": [],
-   "stack": [
-    "React",
-    "TypeScript",
-    "Tailwind CSS",
-    "Vite"
-   ],
-   "hardware": null,
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "pct": 94.8
-    },
-    {
-     "name": "CSS",
-     "pct": 4.3
-    },
-    {
-     "name": "HTML",
-     "pct": 0.9
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 0,
-   "files": 28,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/botleague-assignment.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "clawbot_agent",
-   "title": "ClawBot Agent",
-   "url": "https://github.com/Achyut0617/clawbot_agent",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "A text-and-voice AI assistant on OpenClaw where a policy engine decides what may run.",
-   "summary": "ClawBot is the control layer around OpenClaw orchestration: it owns user interaction, a capability registry, authorization and execution policies, and local persistence. Text works without voice services; voice input and output are planned.",
-   "problem": "",
-   "pipeline": [
-    "Text / voice input",
-    "Request normalization",
-    "OpenClaw plan",
-    "Plan validation",
-    "Authorization engine",
-    "Sandboxed execution"
-   ],
-   "specs": [
-    {
-     "label": "Orchestration",
-     "value": "OpenClaw via its integration interface",
-     "source": "verified"
-    },
-    {
-     "label": "Security model",
-     "value": "Capability registry + authorization engine + execution policies",
-     "source": "verified"
-    },
-    {
-     "label": "Interaction",
-     "value": "Text first; voice (STT/TTS) planned",
-     "source": "verified"
-    },
-    {
-     "label": "Tests",
-     "value": "Orchestrator, safety and store tests",
-     "source": "verified"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "OpenClaw",
-    "SQLite",
-    "pytest"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 96.3
-    },
-    {
-     "name": "Shell",
-     "pct": 3.7
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 0,
-   "files": 87,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/clawbot_agent.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "cuda-signal-processing",
-   "title": "CUDA Signal Processing",
-   "url": "https://github.com/Achyut0617/cuda-signal-processing",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "edge",
-   "tagline": "A CUDA moving-average kernel filtering 5 million samples, one thread per sample.",
-   "summary": "500 CSV signals of 10,000 samples each, mixing sinusoids and Gaussian noise, are filtered on the GPU. Each CUDA thread averages its sample's neighbours within the window, in blocks of 256 threads.",
-   "problem": "",
-   "pipeline": [
-    "500 CSV signals",
-    "Host → device copy",
-    "Moving-average kernel",
-    "Device → host",
-    "Filtered CSVs"
-   ],
-   "specs": [
-    {
-     "label": "Workload",
-     "value": "500 signals × 10,000 samples = 5,000,000",
-     "source": "verified"
-    },
-    {
-     "label": "Kernel",
-     "value": "Moving average, window 5, one thread per sample",
-     "source": "verified"
-    },
-    {
-     "label": "Launch",
-     "value": "256 threads per block",
-     "source": "verified"
-    },
-    {
-     "label": "Build",
-     "value": "CUDA Toolkit, C++17, Makefile",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Samples",
-     "value": "5,000,000"
-    },
-    {
-     "label": "Threads/block",
-     "value": "256"
-    }
-   ],
-   "stack": [
-    "CUDA",
-    "C++17",
-    "Make",
-    "Bash"
-   ],
-   "hardware": "NVIDIA GPU",
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Cuda",
-     "pct": 96.6
-    },
-    {
-     "name": "Shell",
-     "pct": 3.4
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 0,
-   "files": 10,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/cuda-signal-processing.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "spring-boot-learning",
-   "title": "Spring Boot Projects",
-   "url": "https://github.com/Achyut0617/spring-boot-learning",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "apps",
-   "tagline": "Three Spring Boot backends: multivendor platform, JWT finance app, vendor management.",
-   "summary": "Each project is a standalone Maven app with its full commit history merged in. Secrets come only from environment variables.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Multivendor platform",
-     "value": "Admin / vendor / customer portals · Spring Boot 3.2.5 · Java 17 · PostgreSQL · Docker",
-     "source": "verified"
-    },
-    {
-     "label": "Finance",
-     "value": "JWT register/login · Spring Boot 3.5 · Java 21 · MySQL",
-     "source": "verified"
-    },
-    {
-     "label": "Vendor system",
-     "value": "Onboarding, suppliers, procurement · Spring Security · Thymeleaf · PostgreSQL",
-     "source": "verified"
-    },
-    {
-     "label": "Secrets",
-     "value": "DB_PASSWORD, JWT_SECRET (≥ 64 chars) from environment",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Services",
-     "value": "3"
-    }
-   ],
-   "stack": [
-    "Java 17/21",
-    "Spring Boot 3",
-    "Spring Security",
-    "Thymeleaf",
-    "PostgreSQL",
-    "MySQL",
-    "Docker",
-    "Maven"
-   ],
-   "hardware": null,
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Java",
-     "pct": 81.6
-    },
-    {
-     "name": "HTML",
-     "pct": 17.2
-    },
-    {
-     "name": "CSS",
-     "pct": 0.7
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 0,
-   "files": 134,
-   "release": null,
-   "created_at": null,
-   "pushed_at": null,
-   "recent_commits": [],
-   "doc": "data/docs/spring-boot-learning.md",
+   "doc": "data/docs/GLASSIFYNOTES.md",
    "generated_by": "readme-mapper"
   }
  ]

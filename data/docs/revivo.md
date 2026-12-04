@@ -1,5 +1,5 @@
 # revivo
-*Make a slow Android phone fast again from your laptop.*
+*One-click health check, safe fix and undo for Android phones over ADB (no root)*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 **Verified facts**
@@ -135,6 +135,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python, Rust, JavaScript, CSS, tauri, serde.workspace, serde_json.workspace, revivo-core, fastapi, uvicorn, httpx, jsonschema |
 | Files | 154 |
+| Commits | 94 |
 
 Run:
 ```bash

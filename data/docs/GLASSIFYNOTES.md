@@ -1,5 +1,5 @@
 # GLASSIFYNOTES
-
+*Transperent note taking app !!!*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -47,6 +47,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python |
 | Files | 5 |
+| Commits | 2 |
 
 ## 15 · Checkpoint questions
 _Generated with the full AETHER pass._

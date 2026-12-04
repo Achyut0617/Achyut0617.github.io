@@ -142,6 +142,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | TypeScript, CSS, HTML, lucide-react, react, react-dom, react-router-dom |
 | Files | 28 |
+| Commits | 1 |
 
 Run:
 ```bash

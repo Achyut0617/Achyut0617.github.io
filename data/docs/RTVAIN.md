@@ -1,5 +1,5 @@
 # RTVAIN
-*An AI-powered football video understanding and narration pipeline that combines object detection, temporal…*
+*RTVAIN — Real-Time Vision AI Narration | An AI-powered football analysis system that combines YOLOv11…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 **Verified facts**
@@ -1636,6 +1636,7 @@ The following roadmap describes possible future improvements, not features curre
 |---|---|
 | Stack | Python |
 | Files | 13 |
+| Commits | 2 |
 
 Run:
 ```bash

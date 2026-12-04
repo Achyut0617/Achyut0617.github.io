@@ -1,5 +1,5 @@
 # Smartscholar
-*SmartScholar is a document-grounded study and research assistant.*
+*Document-grounded RAG study assistant: index your PDF, DOCX and TXT files locally with Qdrant and BGE…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -153,6 +153,7 @@ Enable and test the query classifier, or remove it. Add integration tests for Qd
 |---|---|
 | Stack | Python, PyMuPDF, python-docx, langchain-text-splitters, tiktoken, sentence-transformers, numpy, qdrant-client, torch |
 | Files | 43 |
+| Commits | 90 |
 
 Run:
 ```bash

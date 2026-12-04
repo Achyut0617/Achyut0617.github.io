@@ -1,5 +1,5 @@
 # rehab-motion-evaluator
-*An offline-capable, edge-AI physiotherapy exercise monitoring prototype built for NVIDIA Jetson Orin Nano.*
+*Real-time rehab exercise motion evaluator using pose estimation (MediaPipe/YOLOv8-pose) on Jetson Orin Nano*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 ## 01 · Introduction
@@ -164,8 +164,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Python, HTML, JavaScript, CSS, Flask, numpy, opencv-python, mediapipe, ultralytics, python-dotenv, pytest |
+| Stack | Python, JavaScript, HTML, CSS, Flask, numpy, opencv-python, mediapipe, ultralytics, python-dotenv, pytest |
 | Files | 59 |
+| Commits | 14 |
 
 Run:
 ```bash

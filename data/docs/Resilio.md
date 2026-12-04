@@ -1,5 +1,5 @@
 # Resilio
-*Resilio is an experimental LLM evaluation pipeline that compares clean-prompt baselines with model…*
+*An experimental framework for evaluating LLM robustness under prompt drift, comparing task performance,…*
 > This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
 
 **Verified facts**
@@ -732,6 +732,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Jupyter Notebook |
 | Files | 306 |
+| Commits | 39 |
 
 Run:
 ```bash
