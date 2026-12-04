@@ -100,6 +100,9 @@ h2 { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 4.6vw
 .chips button:hover { color: var(--ink); }
 .chips button[aria-pressed="true"] { color: #1d1405; background: var(--needle); border-color: var(--needle); }
 .chips .n { font: 12px var(--mono); opacity: .7; margin-left: 4px; }
+.search input { width: 240px; background: var(--panel-2); color: var(--ink); border: 1px solid var(--rule); border-radius: 8px; padding: 7px 12px; font: inherit; font-size: 14px; }
+.search input:focus { border-color: var(--cyan); outline: none; }
+.empty { grid-column: 1 / -1; padding: 28px; border: 1px dashed var(--rule); border-radius: 14px; color: var(--dim); }
 .sort { display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--dim); }
 .sort select { background: var(--panel-2); color: var(--ink); border: 1px solid var(--rule); border-radius: 8px; padding: 6px 10px; font: inherit; }
 

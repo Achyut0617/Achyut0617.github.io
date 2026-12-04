@@ -21,7 +21,7 @@
     return `${Math.floor(s / u[0])} ${u[1]} ago`;
   };
 
-  let data = null, filter = 'all', sort = 'featured';
+  let data = null, filter = 'all', sort = 'featured', query = '';
 
   async function getJSON(url) {
     const r = await fetch(url, { cache: 'no-cache' });
@@ -90,11 +90,16 @@
     const list = [...data.projects];
     if (sort === 'recent') list.sort((a, b) => new Date(b.pushed_at || 0) - new Date(a.pushed_at || 0));
     if (sort === 'commits') list.sort((a, b) => (b.commits || 0) - (a.commits || 0));
-    return list.filter(p => filter === 'all' || p.category === filter);
+    const words = query.toLowerCase().split(/\s+/).filter(Boolean);
+    const text = p => [p.title, p.name, p.tagline, p.summary, ...(p.stack || []), ...(p.pipeline || []),
+      ...(p.specs || []).map(s => s.label + ' ' + s.value), p.hardware].join(' ').toLowerCase();
+    return list.filter(p => (filter === 'all' || p.category === filter) && words.every(w => text(p).includes(w)));
   }
 
   function render() {
-    $('cards').innerHTML = ordered().map(card).join('');
+    const list = ordered();
+    $('cards').innerHTML = list.length ? list.map(card).join('')
+      : `<p class="empty">No project matches “${esc(query)}”. Try a tool name such as TensorRT, Qdrant or CUDA.</p>`;
     $('cards').querySelectorAll('.card').forEach(wire);
   }
 
@@ -143,6 +148,7 @@
     const n = focusables[Math.max(0, Math.min(focusables.length - 1, i + (['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : -1)))];
     n?.focus(); n?.closest('.card')?.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
   });
+  $('search').addEventListener('input', e => { query = e.target.value.trim(); render(); });
   $('sort').addEventListener('change', e => { sort = e.target.value; render(); });
 
   // Live layer: on every visit, ask GitHub for fresh push times, stars and any brand-new repo.
