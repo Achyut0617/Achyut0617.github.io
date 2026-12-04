@@ -69,7 +69,8 @@
     const hw = p.hardware && !(p.specs || []).some(s => /runs on/i.test(s.label)) ? `<div><dt>Runs on</dt><dd>${esc(p.hardware)}</dd></div>` : '';
     const detail = `<div class="specs" id="specs-${esc(p.name)}"><div>${specs.replace('</dl>', hw + '</dl>')}${stack}${commits}</div></div>`;
     const links = `<div class="links">
-        ${fields.has('doc') && !p.isNew ? `<a class="btn small go" href="project.html?p=${encodeURIComponent(p.name)}">AETHER doc</a>` : ''}
+        ${fields.has('doc') && !p.isNew ? `<a class="btn small go" href="project.html?p=${encodeURIComponent(p.name)}">AETHER doc</a>
+          <span class="docsrc" title="${(p.generated_by || '').startsWith('gemini') ? 'Full 15-stage doc written by Gemini from the repository' : 'Doc assembled from the README; the full version is generated once Gemini is on'}">${(p.generated_by || '').startsWith('gemini') ? 'full · Gemini' : 'from README'}</span>` : ''}
         <a class="btn small" href="${esc(p.url)}" target="_blank" rel="noopener">Code</a>
         ${p.homepage ? `<a class="btn small" href="${esc(p.homepage)}" target="_blank" rel="noopener">Live</a>` : ''}
       </div>`;

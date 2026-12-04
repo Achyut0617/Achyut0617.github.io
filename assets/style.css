@@ -163,6 +163,7 @@ h2 { font-family: var(--display); font-weight: 800; font-size: clamp(32px, 4.6vw
 .commits li { padding: 5px 0; border-top: 1px dashed var(--rule); color: var(--dim); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .commits code { font: 12px var(--mono); color: var(--violet); margin-right: 6px; }
 
+.docsrc { align-self: center; font: 11.5px var(--mono); color: var(--faint); }
 .links { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 18px; }
 .card.feature .links { margin-top: 18px; }
 
