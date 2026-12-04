@@ -538,10 +538,9 @@ Return only one JSON object with these keys and nothing else:
 class ChatLLM:
     """Small client for OpenAI-style /chat/completions endpoints.
 
-    GitHub Models needs no API key inside GitHub Actions: the workflow's GITHUB_TOKEN
-    with `permissions: models: read` is enough. Its free tier has small per-request
-    token limits, so each project uses three short requests instead of one long one:
-    the card JSON, AETHER stages 01-08, and stages 09-15.
+    Used for Groq's free plan. Free plans have small per-minute token limits, so each
+    project uses three short requests instead of one long one: the card JSON,
+    AETHER stages 01-08, and stages 09-15.
     """
 
     def __init__(self, name: str, url: str, token: str, models: list, cfg: dict, catalog: str | None = None):
@@ -556,8 +555,6 @@ class ChatLLM:
     def _http(self, url, payload=None):
         headers = {"Content-Type": "application/json", "Accept": "application/json",
                    "Authorization": f"Bearer {self.token}", "User-Agent": "portfolio-builder"}
-        if "github" in url:
-            headers.update({"Accept": "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28"})
         req = urllib.request.Request(url, data=json.dumps(payload).encode() if payload is not None else None,
                                      headers=headers, method="POST" if payload is not None else "GET")
         with urllib.request.urlopen(req, timeout=180) as r:
@@ -617,9 +614,9 @@ class ChatLLM:
         raw = re.sub(r"^```(?:json)?|```$", "", raw.strip(), flags=re.M).strip()
         info = json.loads(raw)
         part1 = self.chat(doc_system, ev + "\n\nWRITE NOW: the level-1 title, the italic tagline line, "
-                          "then AETHER stages 01 to 08 only.", want_json=False, max_tokens=3800)
+                          "then AETHER stages 01 to 08 only.", want_json=False, max_tokens=self.cfg.get("max_output_tokens", 3800))
         part2 = self.chat(doc_system, ev + "\n\nWRITE NOW: AETHER stages 09 to 15 only. "
-                          "No title, start directly with '## 09 · Experiments & results'.", want_json=False, max_tokens=3800)
+                          "No title, start directly with '## 09 · Experiments & results'.", want_json=False, max_tokens=self.cfg.get("max_output_tokens", 3800))
         strip = lambda t: re.sub(r"^```(?:markdown|md)?\s*\n|\n```\s*$", "", t.strip())
         info["aether_markdown"] = strip(part1) + "\n\n" + strip(part2)
         return info
@@ -630,13 +627,10 @@ def make_llm(cfg: dict):
     l = cfg["llm"]
     for prov in l.get("providers", ["gemini"]):
         try:
-            if prov == "github" and os.environ.get("GITHUB_TOKEN") and os.environ.get("GITHUB_ACTIONS"):
-                return ChatLLM("github", "https://models.github.ai/inference/chat/completions",
-                               os.environ["GITHUB_TOKEN"], l["github_models"], l,
-                               catalog="https://models.github.ai/catalog/models")
-            if prov == "groq" and os.environ.get("GROQ_API_KEY"):
+            if prov == "groq" and os.environ.get("GROQ_API_KEY", "").strip():
+                g = {**l, **l.get("groq", {})}
                 return ChatLLM("groq", "https://api.groq.com/openai/v1/chat/completions",
-                               os.environ["GROQ_API_KEY"], l["groq_models"], l)
+                               os.environ["GROQ_API_KEY"].strip(), g["models"], g)
             if prov == "gemini" and os.environ.get(l["api_key_secret"]):
                 return Gemini(os.environ[l["api_key_secret"]].strip(), l)
         except Exception as e:  # never fail the whole build over the LLM
@@ -690,12 +684,12 @@ def main():
         if cached and cached.get("hash") == ev_hash and not args.force_llm and \
                 (cached.get("generated_by") != "readme-mapper" or not gem):
             info = cached["info"]
-        elif gem and llm_calls >= cfg["llm"].get("max_projects_per_run", 14):
+        elif gem and llm_calls >= getattr(gem, "cfg", cfg["llm"]).get("max_projects_per_run", 14):
             log(f"[llm] call budget reached; {name} keeps its previous doc until the next run")
             info = cached["info"] if cached else None
         elif gem:
             try:
-                if llm_calls:
+                if llm_calls and not isinstance(gem, ChatLLM):
                     time.sleep(cfg["llm"]["seconds_between_calls"])
                 info = generate_checked(gem, prompt, ev)
                 info["generated_by"] = f"{getattr(gem, 'name', 'gemini')}:{gem.model}"
@@ -791,7 +785,7 @@ def write_summary(out: dict, llm_calls: int, key_present: bool):
     path = os.environ.get("GITHUB_STEP_SUMMARY")
     if not path:
         return
-    llm = out["llm"] or "off (no provider available: GitHub Models needs `permissions: models: read`)"
+    llm = out["llm"] or "off (add a free GROQ_API_KEY repository secret to turn it on)"
     lines = [f"### Portfolio data refresh", "",
              f"- Projects: **{out['totals']['projects']}** · commits: **{out['totals']['commits']}**",
              f"- LLM: **{llm}** · projects written this run: **{llm_calls}**", "",

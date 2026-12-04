@@ -92,17 +92,10 @@
   },
   "llm": {
     "providers": [
-      "github",
       "groq",
       "gemini"
     ],
-    "_providers_note": "First one that works is used. github = GitHub Models via the Actions token (free, no key). groq needs a GROQ_API_KEY secret. gemini needs a GEMINI_API_KEY secret.",
-    "github_models": [
-      "openai/gpt-4.1",
-      "openai/gpt-4o",
-      "openai/gpt-4.1-mini",
-      "openai/gpt-4o-mini"
-    ],
+    "_providers_note": "First one that works is used. groq needs a free GROQ_API_KEY repository secret (console.groq.com, no card). gemini needs a GEMINI_API_KEY secret on a project with billing or free tier.",
     "groq_models": [
       "openai/gpt-oss-120b",
       "llama-3.3-70b-versatile"
@@ -120,7 +113,18 @@
     "max_tree_paths": 150,
     "seconds_between_calls": 7,
     "max_projects_per_run": 14,
-    "regenerate_only_when_repo_changes": true
+    "regenerate_only_when_repo_changes": true,
+    "groq": {
+      "models": [
+        "openai/gpt-oss-120b",
+        "llama-3.3-70b-versatile"
+      ],
+      "seconds_between_calls": 62,
+      "max_evidence_chars": 10000,
+      "max_output_tokens": 3000,
+      "max_projects_per_run": 6,
+      "_note": "Free plan is about 8K tokens per minute and 200K per day, so each run writes 6 projects with a minute between requests; the 3-hourly schedule finishes all 14 within a day."
+    }
   },
   "pinned": {
     "_comment": "Verified card fields. These override the LLM on the card; the LLM still writes the AETHER doc.",
