@@ -39,7 +39,7 @@
     const cats = [['all', 'All'], ...Object.entries(data.categories)].filter(([k]) => counts[k]);
     $('chips').innerHTML = cats.map(([k, label]) =>
       `<button type="button" data-f="${k}" aria-pressed="${k === filter}">${esc(label)}<span class="n">${counts[k]}</span></button>`).join('');
-    $('chips').querySelectorAll('button').forEach(b => b.onclick = () => { filter = b.dataset.f; chips(); render(); });
+    $('chips').querySelectorAll('button').forEach(b => b.onclick = () => { filter = b.dataset.f; chips(); render(); syncURL(); });
   }
 
   function card(p) {
@@ -83,7 +83,7 @@
     const body = feature
       ? `<div>${head}${pipe}${metrics}${langs}${stats}${links}</div><div class="side">${detail}</div>`
       : `${head}${pipe}${metrics}${langs}${stats}${toggle}${detail}${links}`;
-    return `<article class="card${feature ? ' feature' : ''}" data-name="${esc(p.name)}" data-k="${esc(p.category)}"><span class="glare" aria-hidden="true"></span>${body}</article>`;
+    return `<article class="card${feature ? ' feature' : ''}" id="p-${esc(p.name)}" data-name="${esc(p.name)}" data-k="${esc(p.category)}"><span class="glare" aria-hidden="true"></span>${body}</article>`;
   }
 
   function ordered() {
@@ -148,8 +148,30 @@
     const n = focusables[Math.max(0, Math.min(focusables.length - 1, i + (['ArrowRight', 'ArrowDown'].includes(e.key) ? 1 : -1)))];
     n?.focus(); n?.closest('.card')?.scrollIntoView({ block: 'nearest', behavior: reduce ? 'auto' : 'smooth' });
   });
-  $('search').addEventListener('input', e => { query = e.target.value.trim(); render(); });
-  $('sort').addEventListener('change', e => { sort = e.target.value; render(); });
+  $('search').addEventListener('input', e => { query = e.target.value.trim(); render(); syncURL(); });
+  $('sort').addEventListener('change', e => { sort = e.target.value; render(); syncURL(); });
+
+  // Shareable state: ?filter=edge&sort=recent&q=jetson#p-revivo
+  function syncURL() {
+    const u = new URL(location);
+    [['filter', filter, 'all'], ['sort', sort, 'featured'], ['q', query, '']].forEach(([k, v, d]) =>
+      v && v !== d ? u.searchParams.set(k, v) : u.searchParams.delete(k));
+    history.replaceState(null, '', u);
+  }
+  function readURL() {
+    const q = new URLSearchParams(location.search);
+    filter = q.get('filter') || 'all'; sort = q.get('sort') || 'featured'; query = q.get('q') || '';
+    $('sort').value = sort; $('search').value = query;
+  }
+  function openFromHash() {
+    const m = location.hash.match(/^#p-(.+)$/);
+    if (!m) return;
+    const el = [...$('cards').querySelectorAll('.card')].find(c => c.dataset.name === decodeURIComponent(m[1]));
+    if (!el) return;
+    if (!el.classList.contains('open') && el.querySelector('.specs-toggle')) el.querySelector('.specs-toggle').click();
+    el.scrollIntoView({ block: 'center' });
+  }
+  addEventListener('hashchange', openFromHash);
 
   // Live layer: on every visit, ask GitHub for fresh push times, stars and any brand-new repo.
   async function live() {
@@ -188,7 +210,7 @@
   load().then(d => {
     data = d;
     $('sync-text').innerHTML = `${data.projects.length} projects · data built <b>${ago(data.generated_at)}</b>`;
-    chips(); render(); feed(); live();
+    readURL(); chips(); render(); feed(); openFromHash(); live();
   }).catch(() => {
     $('sync-text').textContent = 'Could not load projects. See them on GitHub.';
   });
