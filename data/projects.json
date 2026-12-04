@@ -1,0 +1,1230 @@
+{
+ "generated_at": "2026-12-04T17:13:26+00:00",
+ "user": "Achyut0617",
+ "categories": {
+  "edge": "Edge AI & GPU",
+  "ai": "AI, LLMs & agents",
+  "apps": "Apps & backends",
+  "security": "Security"
+ },
+ "card_fields": [
+  "tagline",
+  "pipeline",
+  "specs",
+  "metrics",
+  "languages",
+  "stack",
+  "activity",
+  "doc"
+ ],
+ "show_new_repos_automatically": true,
+ "known_excluded": [
+  "Achyut0617.github.io",
+  "cold-storage-edge-ai"
+ ],
+ "included_forks": [
+  "Resilio",
+  "RTVAIN"
+ ],
+ "llm": null,
+ "totals": {
+  "projects": 14,
+  "commits": 0,
+  "stars": 0
+ },
+ "activity": [],
+ "projects": [
+  {
+   "name": "revivo",
+   "title": "Revivo",
+   "url": "https://github.com/Achyut0617/revivo",
+   "homepage": null,
+   "fork": false,
+   "featured": true,
+   "category": "apps",
+   "tagline": "A desktop app that checks, fixes and deep-cleans a slow Android phone over ADB, no root needed.",
+   "summary": "Revivo connects to a phone over USB or Wi-Fi debugging, scores its health out of 100, and offers a checklist of app removals and speed-ups. Every change is backed up first and can be undone. An offline advisor ranks fixes and learns from which ones actually moved the score.",
+   "problem": "",
+   "pipeline": [
+    "ADB connect",
+    "CHECK · score /100",
+    "Advisor ranks fixes",
+    "FIX with backup",
+    "UNDO / DEEP CLEAN"
+   ],
+   "specs": [
+    {
+     "label": "Platforms",
+     "value": "Windows 10/11, macOS 11+ (Apple Silicon), Linux .deb / AppImage",
+     "source": "verified"
+    },
+    {
+     "label": "Phones",
+     "value": "12 brand families; tested on Redmi Note 11T 5G",
+     "source": "verified"
+    },
+    {
+     "label": "Root required",
+     "value": "No, ADB over USB or Wi-Fi (Android 11+)",
+     "source": "verified"
+    },
+    {
+     "label": "Health score",
+     "value": "0–100 from storage, RAM, battery, heat, throttling",
+     "source": "verified"
+    },
+    {
+     "label": "Safety",
+     "value": "Backup before every change; calls, SMS, camera, Play Store never offered",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "28 test files, CI on every push",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Release",
+     "value": "v1.0.0"
+    },
+    {
+     "label": "Brand families",
+     "value": "12"
+    },
+    {
+     "label": "Platforms",
+     "value": "3"
+    }
+   ],
+   "stack": [
+    "Rust",
+    "Tauri",
+    "Python engine",
+    "ADB",
+    "HTML/CSS/JS",
+    "GitHub Actions"
+   ],
+   "hardware": "Any Android phone + Windows/macOS/Linux laptop",
+   "status": "shipped",
+   "facts": [
+    "v1.0.0 installers for Windows, macOS and Linux"
+   ],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 61.3
+    },
+    {
+     "name": "Rust",
+     "pct": 22.4
+    },
+    {
+     "name": "JavaScript",
+     "pct": 11.9
+    },
+    {
+     "name": "CSS",
+     "pct": 2.9
+    },
+    {
+     "name": "HTML",
+     "pct": 1.4
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 154,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/revivo.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "rehab-motion-evaluator",
+   "title": "Rehab Motion Evaluator",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator",
+   "homepage": null,
+   "fork": false,
+   "featured": true,
+   "category": "edge",
+   "tagline": "Offline physiotherapy-exercise monitoring on a Jetson Orin Nano, from a phone camera.",
+   "summary": "Live video from an Android IP camera goes through 3D pose estimation on the Jetson, joint angles are smoothed with an EMA, and a state machine counts reps against per-patient targets. Everything, including the dashboard and its charts, runs without internet.",
+   "problem": "",
+   "pipeline": [
+    "IP camera stream",
+    "Pose: MediaPipe 3D / YOLOv8-Pose",
+    "Joint angles + EMA",
+    "Rep state machine",
+    "SQLite + CSV log",
+    "Local dashboard"
+   ],
+   "specs": [
+    {
+     "label": "Target device",
+     "value": "NVIDIA Jetson Orin Nano",
+     "source": "verified"
+    },
+    {
+     "label": "Pose backends",
+     "value": "MediaPipe 3D world landmarks · YOLOv8n-Pose · TensorRT FP16 engine",
+     "source": "verified"
+    },
+    {
+     "label": "Exercises",
+     "value": "Knee extension, bicep curl, sit-to-stand",
+     "source": "verified"
+    },
+    {
+     "label": "Calibration",
+     "value": "3-second resting pose; left / right / both sides",
+     "source": "verified"
+    },
+    {
+     "label": "Telemetry",
+     "value": "tegrastats CPU %, GPU %, RAM, °C, W streamed via /api/telemetry",
+     "source": "verified"
+    },
+    {
+     "label": "Logging",
+     "value": "Per-frame angles, velocity, stages → SQLite session_frames + CSV",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Precision",
+     "value": "FP16 TensorRT"
+    },
+    {
+     "label": "Exercises",
+     "value": "3"
+    },
+    {
+     "label": "Internet needed",
+     "value": "None"
+    }
+   ],
+   "stack": [
+    "Python",
+    "Flask",
+    "MediaPipe",
+    "YOLOv8-Pose",
+    "TensorRT",
+    "ONNX",
+    "SQLite",
+    "Chart.js"
+   ],
+   "hardware": "Jetson Orin Nano + Android phone as IP camera",
+   "status": "prototype",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 44.5
+    },
+    {
+     "name": "HTML",
+     "pct": 41.7
+    },
+    {
+     "name": "JavaScript",
+     "pct": 10.4
+    },
+    {
+     "name": "CSS",
+     "pct": 2.7
+    },
+    {
+     "name": "Shell",
+     "pct": 0.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 59,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/rehab-motion-evaluator.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "RTVAIN",
+   "title": "RTVAIN",
+   "url": "https://github.com/Achyut0617/RTVAIN",
+   "homepage": null,
+   "fork": true,
+   "featured": true,
+   "category": "ai",
+   "tagline": "Turns football video into live spoken commentary: detection, event reasoning, LLM, speech.",
+   "summary": "YOLOv11 detects players and the ball frame by frame, a temporal context engine turns motion across a sliding window into events such as a kick or a goal, and an LLM narrates them through Edge TTS. The Domain-Adaptive Context Engine feeds the LLM constrained JSON instead of raw detections.",
+   "problem": "",
+   "pipeline": [
+    "OpenCV frames",
+    "YOLOv11 detection",
+    "Motion + sliding window",
+    "Event recognition",
+    "DACE → JSON",
+    "Llama 3.1 → Edge TTS"
+   ],
+   "specs": [
+    {
+     "label": "Detector",
+     "value": "YOLOv11, custom-trained on football objects",
+     "source": "verified"
+    },
+    {
+     "label": "Narration LLM",
+     "value": "Llama 3.1 via Groq API",
+     "source": "verified"
+    },
+    {
+     "label": "Speech",
+     "value": "Edge TTS",
+     "source": "verified"
+    },
+    {
+     "label": "Context engine",
+     "value": "DACE: detections → constrained JSON before prompting",
+     "source": "verified"
+    },
+    {
+     "label": "Runs on",
+     "value": "CPU only",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Event accuracy",
+     "value": "91.2%"
+    },
+    {
+     "label": "End-to-end latency",
+     "value": "< 1.3 s"
+    },
+    {
+     "label": "Throughput",
+     "value": "8.6 FPS (CPU)"
+    },
+    {
+     "label": "Hallucinated narration",
+     "value": "−67%"
+    }
+   ],
+   "stack": [
+    "Python",
+    "YOLOv11",
+    "OpenCV",
+    "Llama 3.1",
+    "Groq",
+    "Edge TTS"
+   ],
+   "hardware": "CPU only",
+   "status": "prototype",
+   "facts": [
+    "Built in 2024 with Vedant Barhate; not published",
+    "91.2% event-detection accuracy",
+    "Under 1.3 s end-to-end latency at 8.6 FPS on CPU only",
+    "Domain-Adaptive Context Engine (DACE) converts detections to constrained JSON before prompting the LLM, cutting hallucinated narration by 67%"
+   ],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 13,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/RTVAIN.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "Resilio",
+   "title": "Resilio",
+   "url": "https://github.com/Achyut0617/Resilio",
+   "homepage": null,
+   "fork": true,
+   "featured": true,
+   "category": "ai",
+   "tagline": "Measures how quantized LLMs hold up when user prompts get noisy, informal or truncated.",
+   "summary": "Resilio perturbs 40 clean prompts into 600 drifted variants and runs them through three model families at three precisions. It scores each response against that model's own clean baseline with embedding similarity and an LLM-as-a-Judge, showing where quantization and prompt drift break the task.",
+   "problem": "",
+   "pipeline": [
+    "40 clean prompts",
+    "Perturbation → 600 drifted",
+    "9 model/precision configs",
+    "Embedding similarity",
+    "LLM-as-a-Judge",
+    "Baseline-relative scores"
+   ],
+   "specs": [
+    {
+     "label": "Models",
+     "value": "Llama-3-8B-Instruct · Phi-3-mini-4k · Mistral-7B-Instruct-v0.2",
+     "source": "verified"
+    },
+    {
+     "label": "Precisions",
+     "value": "FP16, 8-bit, 4-bit",
+     "source": "verified"
+    },
+    {
+     "label": "Prompt set",
+     "value": "40 clean + 600 perturbed = 640 per configuration",
+     "source": "verified"
+    },
+    {
+     "label": "Judge records",
+     "value": "5,760",
+     "source": "verified"
+    },
+    {
+     "label": "Published",
+     "value": "IJERT Vol. 15, Issue 04, April 2026",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Configurations",
+     "value": "9"
+    },
+    {
+     "label": "Perturbed prompts",
+     "value": "600"
+    },
+    {
+     "label": "Judge records",
+     "value": "5,760"
+    }
+   ],
+   "stack": [
+    "Python",
+    "Hugging Face Transformers",
+    "bitsandbytes",
+    "sentence embeddings",
+    "Jupyter"
+   ],
+   "hardware": null,
+   "status": "shipped",
+   "facts": [
+    "Published: IJERT Vol. 15, Issue 04, April 2026 (co-author)",
+    "Studies robustness of quantized LLMs under prompt drift"
+   ],
+   "languages": [
+    {
+     "name": "Jupyter Notebook",
+     "pct": 99.8
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 306,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/Resilio.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "showcase-studio",
+   "title": "Showcase Studio",
+   "url": "https://github.com/Achyut0617/showcase-studio",
+   "homepage": null,
+   "fork": false,
+   "featured": true,
+   "category": "ai",
+   "tagline": "A multi-agent pipeline that turns a codebase into docs, a tutorial and a narrated demo video.",
+   "summary": "A fixed orchestrator runs eleven agent stages that talk only through files in a per-job folder, so any stage can be re-run on its own. The analyze and write_docs stages work today; the others are stubs, and nothing is published until the author approves.",
+   "problem": "",
+   "pipeline": [
+    "analyze",
+    "write_docs",
+    "run in sandbox",
+    "record + script",
+    "voice clone",
+    "review → publish"
+   ],
+   "specs": [
+    {
+     "label": "Stages",
+     "value": "11, resumable, file-based hand-off",
+     "source": "verified"
+    },
+    {
+     "label": "Working now",
+     "value": "analyze (file tree, code map, call graph) + write_docs",
+     "source": "verified"
+    },
+    {
+     "label": "Outputs",
+     "value": "README, SETUP, ARCHITECTURE, TUTORIAL, Mermaid dependency graph",
+     "source": "verified"
+    },
+    {
+     "label": "Safety",
+     "value": "Docker sandbox; approval gate before publish",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "14 test files",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Agent stages",
+     "value": "11"
+    },
+    {
+     "label": "Test files",
+     "value": "14"
+    }
+   ],
+   "stack": [
+    "Python",
+    "Docker",
+    "AST call graphs",
+    "Mermaid",
+    "CLI"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 40,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/showcase-studio.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "Smartscholar",
+   "title": "SmartScholar",
+   "url": "https://github.com/Achyut0617/Smartscholar",
+   "homepage": null,
+   "fork": false,
+   "featured": true,
+   "category": "ai",
+   "tagline": "Chat with your own PDFs and notes through a fully local RAG pipeline.",
+   "summary": "Documents are chunked by tokens, embedded with BGE and stored in a local Qdrant database. Answers come from a local Ollama model, built from retrieved passages that a cross-encoder re-ranks, and cite their sources.",
+   "problem": "",
+   "pipeline": [
+    "PDF / DOCX / TXT",
+    "500-token chunks",
+    "BGE embeddings",
+    "Qdrant search ≥ 0.6",
+    "Cross-encoder re-rank",
+    "Ollama answer + citations"
+   ],
+   "specs": [
+    {
+     "label": "Chunking",
+     "value": "500 tokens, 50 overlap, tiktoken cl100k_base",
+     "source": "verified"
+    },
+    {
+     "label": "Embeddings",
+     "value": "BAAI/bge-base-en-v1.5, 768-d, normalized",
+     "source": "verified"
+    },
+    {
+     "label": "Vector store",
+     "value": "Qdrant, cosine, score threshold 0.6",
+     "source": "verified"
+    },
+    {
+     "label": "Re-ranker",
+     "value": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+     "source": "verified"
+    },
+    {
+     "label": "Context window",
+     "value": "Up to 4,096 tokens",
+     "source": "verified"
+    },
+    {
+     "label": "LLM",
+     "value": "Local via Ollama (phi)",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Embedding dim",
+     "value": "768"
+    },
+    {
+     "label": "Context",
+     "value": "4,096 tokens"
+    },
+    {
+     "label": "Cloud calls",
+     "value": "0"
+    }
+   ],
+   "stack": [
+    "Python",
+    "Qdrant",
+    "sentence-transformers",
+    "LangChain splitter",
+    "Ollama",
+    "CustomTkinter",
+    "SQLite"
+   ],
+   "hardware": "Laptop, runs offline",
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 43,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/Smartscholar.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "GLASSIFYNOTES",
+   "title": "GlassifyNotes",
+   "url": "https://github.com/Achyut0617/GLASSIFYNOTES",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "A frameless, always-on-top transparent note-taking window that saves to Word.",
+   "summary": "A PyQt5 desktop note app with a translucent, frameless window that stays above other apps. Notes, including pasted images, can be saved as .docx.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "UI",
+     "value": "PyQt5, frameless, translucent, always on top",
+     "source": "verified"
+    },
+    {
+     "label": "Export",
+     "value": ".docx via python-docx, images embedded",
+     "source": "verified"
+    },
+    {
+     "label": "Packaging",
+     "value": "PyInstaller spec (main.spec)",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "PyQt5",
+    "python-docx",
+    "Pillow",
+    "PyInstaller"
+   ],
+   "hardware": "Windows desktop",
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 5,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/GLASSIFYNOTES.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "NearbyConnect",
+   "title": "NearbyConnect",
+   "url": "https://github.com/Achyut0617/NearbyConnect",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "Location-aware networking with a privacy-first area-trends and profiling data pipeline.",
+   "summary": "Ranks real nearby places from OpenStreetMap against your interests and matches opted-in users by shared interests at rough distance only. A data pipeline derives area keywords from Wikipedia, Wikidata and OSM and reports Reddit and YouTube topics in aggregate only.",
+   "problem": "",
+   "pipeline": [
+    "Place → OSM / Wikidata",
+    "Area keywords",
+    "Reddit + YouTube topics",
+    "k-author threshold ≥ 20",
+    "Aggregate trends"
+   ],
+   "specs": [
+    {
+     "label": "Backend",
+     "value": "FastAPI, SQLAlchemy, SQLite dev / PostgreSQL prod",
+     "source": "verified"
+    },
+    {
+     "label": "App",
+     "value": "React Native, Expo SDK 58, Expo Router, TypeScript",
+     "source": "verified"
+    },
+    {
+     "label": "Privacy rule",
+     "value": "A topic appears only if ≥ 20 distinct accounts used it",
+     "source": "verified"
+    },
+    {
+     "label": "Profiling model",
+     "value": "scikit-learn occupation classifier, consent only, synthetic training data",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "160+ backend tests; CI runs tests, typecheck and Docker build",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Tests",
+     "value": "160+"
+    },
+    {
+     "label": "k-threshold",
+     "value": "20 accounts"
+    }
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "React Native",
+    "Expo",
+    "scikit-learn",
+    "Docker"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 73.8
+    },
+    {
+     "name": "TypeScript",
+     "pct": 26.2
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 113,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/NearbyConnect.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "PneumoniaDetection-DistributedML",
+   "title": "Pneumonia Detection, Distributed",
+   "url": "https://github.com/Achyut0617/PneumoniaDetection-DistributedML",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "One pneumonia X-ray CNN trained three ways: data parallel, model parallel and federated.",
+   "summary": "A 3-block CNN classifies 128×128 grayscale chest X-rays as normal or pneumonia. The same task is trained with data parallelism, model parallelism and federated learning, and the three saved models are compared side by side.",
+   "problem": "",
+   "pipeline": [
+    "Chest X-ray 128×128",
+    "Conv 32 → 64 → 128",
+    "FC 128 → 2",
+    "Data / model / federated training",
+    "Compare models"
+   ],
+   "specs": [
+    {
+     "label": "Input",
+     "value": "1-channel 128×128 X-ray",
+     "source": "verified"
+    },
+    {
+     "label": "Network",
+     "value": "3 × (Conv3×3 + ReLU + MaxPool), 32/64/128 filters → FC 128 → 2",
+     "source": "verified"
+    },
+    {
+     "label": "Training modes",
+     "value": "Data parallel, model parallel, federated",
+     "source": "verified"
+    },
+    {
+     "label": "Saved models",
+     "value": "data_parallel.pth, model_parallel.pth, fl_model.pth",
+     "source": "verified"
+    },
+    {
+     "label": "UI",
+     "value": "Streamlit app (currently commented out)",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Training modes",
+     "value": "3"
+    },
+    {
+     "label": "Classes",
+     "value": "2"
+    }
+   ],
+   "stack": [
+    "Python",
+    "PyTorch",
+    "Federated learning",
+    "Streamlit"
+   ],
+   "hardware": "CUDA GPU if available, else CPU",
+   "status": "prototype",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 15,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/PneumoniaDetection-DistributedML.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "StealthLedger-v1",
+   "title": "StealthLedger",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "security",
+   "tagline": "Hides data inside images and chains every record in a tamper-evident SQLite ledger.",
+   "summary": "Structured data is serialized to JSON and embedded into JPEG or BMP images with Steghide. Each resulting image is stored as a SHA-256 hash-linked block, so an altered payload or broken link is detected on read.",
+   "problem": "",
+   "pipeline": [
+    "JSON payload",
+    "Steghide + passphrase",
+    "Stego image bytes",
+    "SHA-256 linked block",
+    "SQLite ledger"
+   ],
+   "specs": [
+    {
+     "label": "Formats",
+     "value": "JPEG, BMP",
+     "source": "verified"
+    },
+    {
+     "label": "Integrity",
+     "value": "Per-ledger SHA-256 hash chain; detects altered payloads and broken links",
+     "source": "verified"
+    },
+    {
+     "label": "Access check",
+     "value": "Salted scrypt passcode verifier",
+     "source": "verified"
+    },
+    {
+     "label": "Hardening",
+     "value": "Parameterized SQL; no pickle deserialization",
+     "source": "verified"
+    },
+    {
+     "label": "Quality",
+     "value": "Unit tests, dataset benchmarks, GitHub Actions CI",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "Steghide",
+    "SQLite",
+    "scrypt",
+    "bcrypt",
+    "Vite"
+   ],
+   "hardware": null,
+   "status": "prototype",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 42.4
+    },
+    {
+     "name": "JavaScript",
+     "pct": 35.5
+    },
+    {
+     "name": "CSS",
+     "pct": 21.6
+    },
+    {
+     "name": "HTML",
+     "pct": 0.5
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 69,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/StealthLedger-v1.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "botleague-assignment",
+   "title": "BotLeague Landing Page",
+   "url": "https://github.com/Achyut0617/botleague-assignment",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "A responsive, frontend-only recreation of the BotLeague robotics-competition landing page.",
+   "summary": "Every section is a typed React component; sign-up forms are simulated in browser state with no backend.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Stack",
+     "value": "React, TypeScript, Tailwind CSS, Vite, lucide-react",
+     "source": "verified"
+    },
+    {
+     "label": "Scope",
+     "value": "Frontend only: no backend, database or API calls",
+     "source": "verified"
+    },
+    {
+     "label": "Layout",
+     "value": "Responsive mobile → tablet → desktop",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Vite"
+   ],
+   "hardware": null,
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "pct": 94.8
+    },
+    {
+     "name": "CSS",
+     "pct": 4.3
+    },
+    {
+     "name": "HTML",
+     "pct": 0.9
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 28,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/botleague-assignment.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "clawbot_agent",
+   "title": "ClawBot Agent",
+   "url": "https://github.com/Achyut0617/clawbot_agent",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "A text-and-voice AI assistant on OpenClaw where a policy engine decides what may run.",
+   "summary": "ClawBot is the control layer around OpenClaw orchestration: it owns user interaction, a capability registry, authorization and execution policies, and local persistence. Text works without voice services; voice input and output are planned.",
+   "problem": "",
+   "pipeline": [
+    "Text / voice input",
+    "Request normalization",
+    "OpenClaw plan",
+    "Plan validation",
+    "Authorization engine",
+    "Sandboxed execution"
+   ],
+   "specs": [
+    {
+     "label": "Orchestration",
+     "value": "OpenClaw via its integration interface",
+     "source": "verified"
+    },
+    {
+     "label": "Security model",
+     "value": "Capability registry + authorization engine + execution policies",
+     "source": "verified"
+    },
+    {
+     "label": "Interaction",
+     "value": "Text first; voice (STT/TTS) planned",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "Orchestrator, safety and store tests",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "OpenClaw",
+    "SQLite",
+    "pytest"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 96.3
+    },
+    {
+     "name": "Shell",
+     "pct": 3.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 87,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/clawbot_agent.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "cuda-signal-processing",
+   "title": "CUDA Signal Processing",
+   "url": "https://github.com/Achyut0617/cuda-signal-processing",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "edge",
+   "tagline": "A CUDA moving-average kernel filtering 5 million samples, one thread per sample.",
+   "summary": "500 CSV signals of 10,000 samples each, mixing sinusoids and Gaussian noise, are filtered on the GPU. Each CUDA thread averages its sample's neighbours within the window, in blocks of 256 threads.",
+   "problem": "",
+   "pipeline": [
+    "500 CSV signals",
+    "Host → device copy",
+    "Moving-average kernel",
+    "Device → host",
+    "Filtered CSVs"
+   ],
+   "specs": [
+    {
+     "label": "Workload",
+     "value": "500 signals × 10,000 samples = 5,000,000",
+     "source": "verified"
+    },
+    {
+     "label": "Kernel",
+     "value": "Moving average, window 5, one thread per sample",
+     "source": "verified"
+    },
+    {
+     "label": "Launch",
+     "value": "256 threads per block",
+     "source": "verified"
+    },
+    {
+     "label": "Build",
+     "value": "CUDA Toolkit, C++17, Makefile",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Samples",
+     "value": "5,000,000"
+    },
+    {
+     "label": "Threads/block",
+     "value": "256"
+    }
+   ],
+   "stack": [
+    "CUDA",
+    "C++17",
+    "Make",
+    "Bash"
+   ],
+   "hardware": "NVIDIA GPU",
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Cuda",
+     "pct": 96.6
+    },
+    {
+     "name": "Shell",
+     "pct": 3.4
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 10,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/cuda-signal-processing.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "spring-boot-learning",
+   "title": "Spring Boot Projects",
+   "url": "https://github.com/Achyut0617/spring-boot-learning",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "Three Spring Boot backends: multivendor platform, JWT finance app, vendor management.",
+   "summary": "Each project is a standalone Maven app with its full commit history merged in. Secrets come only from environment variables.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Multivendor platform",
+     "value": "Admin / vendor / customer portals · Spring Boot 3.2.5 · Java 17 · PostgreSQL · Docker",
+     "source": "verified"
+    },
+    {
+     "label": "Finance",
+     "value": "JWT register/login · Spring Boot 3.5 · Java 21 · MySQL",
+     "source": "verified"
+    },
+    {
+     "label": "Vendor system",
+     "value": "Onboarding, suppliers, procurement · Spring Security · Thymeleaf · PostgreSQL",
+     "source": "verified"
+    },
+    {
+     "label": "Secrets",
+     "value": "DB_PASSWORD, JWT_SECRET (≥ 64 chars) from environment",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Services",
+     "value": "3"
+    }
+   ],
+   "stack": [
+    "Java 17/21",
+    "Spring Boot 3",
+    "Spring Security",
+    "Thymeleaf",
+    "PostgreSQL",
+    "MySQL",
+    "Docker",
+    "Maven"
+   ],
+   "hardware": null,
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Java",
+     "pct": 81.6
+    },
+    {
+     "name": "HTML",
+     "pct": 17.2
+    },
+    {
+     "name": "CSS",
+     "pct": 0.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 0,
+   "files": 134,
+   "release": null,
+   "created_at": null,
+   "pushed_at": null,
+   "recent_commits": [],
+   "doc": "data/docs/spring-boot-learning.md",
+   "generated_by": "readme-mapper"
+  }
+ ]
+}

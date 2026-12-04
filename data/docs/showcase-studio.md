@@ -1,0 +1,135 @@
+# showcase-studio
+*A hybrid multi-agent system that turns any codebase into a full technical showcase: a deep explanation,…*
+> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+
+## 01 · Introduction
+_Not covered in the README yet._
+
+## 02 · Motivation
+_Not covered in the README yet._
+
+## 03 · First principles
+_Not covered in the README yet._
+
+## 04 · Mechanism
+### How it works
+A fixed backbone (the **Orchestrator**) runs eleven stages in order. Each stage is an
+agent that reasons and retries inside its own job, and agents talk only through files
+in a per-job folder, so any stage can be re-run on its own.
+
+```
+analyze → research_style → write_docs → run → plan_demo → record
+        → write_script → voice → edit_video → review → publish (needs approval)
+```
+
+```
+jobs/<project>-<YYYYMMDD-HHMMSS>/
+  job.json  input/  clips/  narration/  video/  docs/  publish/  logs/
+```
+### Project Showcase Studio
+A hybrid multi-agent system that turns any codebase into a full technical showcase:
+a deep explanation, documentation, a step-by-step tutorial, and a narrated demo video
+in the author's own (cloned) voice — published only after the author approves it.
+
+> **Status:** Stage 1 — Understand + Write, in progress. The orchestrator, job folder,
+> resumable pipeline, approval gate and Docker sandbox are in place. The `analyze` stage
+> fetches the project and writes `ingest.json` (file tree, languages, manifests, sensitive
+> files) and `code_map.json` (symbols, dependency graph, Python call graph, entry points,
+> hub modules). With an LLM configured it also writes `brief.json` / `brief.md`; until the
+> provider is chosen (decision D-001) that step is skipped. The `write_docs` stage turns
+> that analysis into `docs/README.md`, `SETUP.md`, `ARCHITECTURE.md` and `TUTORIAL.md`:
+> folder tree, Mermaid dependency graph, install/run/test steps that cite their manifest,
+> env var names from `.env.example`, and a guided read of the code in the order it runs.
+> Anything only the LLM brief could say is left as a visible `TODO (author)`. Every other
+> agent is still a stub.
+### Commit convention
+Commit messages start with the tracker ID so progress updates itself every night:
+
+| Message | Meaning |
+| --- | --- |
+| `T1.3: add call-graph builder (2h)` | worked on task T1.3, 2 hours |
+| `T1.3 done` | task T1.3 finished |
+| `E-001: Docker build fails on WSL` | an error occurred (full write-up in the Error & Decision Log) |
+| `D-002: chose open-source voice model` | a design decision was made |
+### Project documents
+- Design: [`docs/superpowers/specs/`](docs/superpowers/specs/) (living version linked inside)
+- Current plan: [`docs/superpowers/plans/`](docs/superpowers/plans/)
+- Voice sample guide: [`docs/voice-recording-guide.md`](docs/voice-recording-guide.md)
+
+## 05 · Architecture
+_Not covered in the README yet._
+
+## 06 · Mathematics & key formulas
+_Not covered in the README yet._
+
+## 07 · Diagram
+```mermaid
+flowchart LR
+  n0["analyze"] --> n1
+  n1["research_style"] --> n2
+  n2["write_docs"] --> n3
+  n3["run"] --> n4
+  n4["plan_demo"] --> n5
+  n5["record"]
+```
+
+## 08 · Implementation
+### Quick start
+```bash
+pip install -e .[dev]
+
+showcase run https://github.com/Achyut0617/NearbyConnect   # walks all stages, stops before publish
+showcase status jobs/nearbyconnect-<timestamp>
+showcase approve jobs/nearbyconnect-<timestamp>             # --by <name> to record the reviewer
+showcase resume jobs/nearbyconnect-<timestamp>              # finishes publish
+showcase docs jobs/nearbyconnect-<timestamp>                # re-write the docs pages only
+showcase list                                               # every job and where it stopped
+showcase --version
+```
+
+`status` prints the job's source, each stage's state and how long each finished stage took.
+
+Build the sandbox image (untrusted projects only ever run inside it, with no network,
+no capabilities and a read-only root filesystem):
+
+```bash
+docker build -t showcase-sandbox:base sandbox/
+```
+
+## 09 · Experiments & results
+_Not covered in the README yet._
+
+## 10 · Applications
+_Not covered in the README yet._
+
+## 11 · Comparisons
+_Not covered in the README yet._
+
+## 12 · Trade-offs & limitations
+_Not covered in the README yet._
+
+## 13 · Research & next steps
+### Roadmap
+| Stage | Dates | Result |
+| --- | --- | --- |
+| S0 Foundations | 30 Nov – 6 Dec 2026 | Skeleton, sandbox, voice samples |
+| S1 Understand + Write | 7 – 27 Dec 2026 | README, architecture page, tutorial for any repo |
+| S2 Run + Record | 28 Dec 2026 – 24 Jan 2027 | Automatic demo recording |
+| S3 Narrate + Edit | 25 Jan – 21 Feb 2027 | Narrated walkthrough in the author's voice |
+| S4 Style + Publish | 22 Feb – 14 Mar 2027 | One-click approve and publish |
+| S5 Harden + Buffer | 15 – 28 Mar 2027 | Stable v1 |
+
+## 14 · Quick reference
+| Item | Value |
+|---|---|
+| Stack | Python |
+| Files | 40 |
+
+Run:
+```bash
+analyze → research_style → write_docs → run → plan_demo → record
+        → write_script → voice → edit_video → review → publish (needs approval)
+```
+
+## 15 · Checkpoint questions
+_Generated with the full AETHER pass._

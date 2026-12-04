@@ -1,0 +1,36 @@
+{
+ "hash": "ffb2162020b8961e",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "This project implements GPU-accelerated signal processing using CUDA.",
+  "summary": "This project implements GPU-accelerated signal processing using CUDA.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Cuda (96.6%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "10",
+    "source": "tree"
+   },
+   {
+    "label": "Dependency files",
+    "value": "Makefile",
+    "source": "manifest"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Cuda",
+   "Shell"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# cuda-signal-processing\n*This project implements GPU-accelerated signal processing using CUDA.*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n## 01 · Introduction\n### Project Description\nThis project implements GPU-accelerated signal processing using CUDA.\n\nThe application processes a large collection of CSV-based signals using a\nCUDA moving-average filtering kernel. Each signal contains 10,000 samples,\nand the application processes 500 signals, resulting in 5,000,000 samples.\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Requirements\n- NVIDIA GPU\n- CUDA Toolkit\n- C++17 compatible compiler\n### Lessons Learned\nThis project provided practical experience with CUDA kernel development,\nGPU memory allocation, host-to-device and device-to-host memory transfers,\nCUDA thread organization, GPU timing, and processing large collections of\ndata.\n\nOne important observation was that total application execution time was\nhigher than kernel execution time because the application also performs\nCSV file I/O and host-side processing.\n### Error Handling\nCUDA API calls are checked using CUDA error checking. Kernel launch errors\nare also checked to help identify GPU execution problems.\n\n## 05 · Architecture\n### Project Structure\n```text\ncuda-signal-processing/\n├── src/\n│   ├── main.cu\n│   ├── signal_processor.cu\n│   └── signal_processor.cuh\n├── data/\n│   ├── input/\n│   └── output/\n├── results/\n├── screenshots/\n├── Makefile\n├── run.sh\n└── README.md\n```\n\n## 06 · Mathematics & key formulas\n### CUDA Implementation\nThe moving-average operation is implemented as a CUDA kernel.\n\nEach CUDA thread processes one signal sample. Threads are organized into\nblocks of 256 threads.\n\nFor every sample, the kernel calculates the average of neighboring samples\nwithin the specified window.\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"results\"]\n  n1[\"src\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n### Build\n```bash\nmake\n```\n\nOr:\n\n```bash\nnvcc -std=c++17 src/main.cu src/signal_processor.cu -o signal_processor\n```\n### Run\n```bash\n./signal_processor data/input data/output 5\n```\n\nThe final argument specifies the moving-average window size.\n\n## 09 · Experiments & results\n### Dataset\nThe test dataset contains:\n\n- 500 CSV signal files\n- 10,000 samples per signal\n- 5,000,000 total samples\n- Window size: 5\n\nThe signals consist of multiple sinusoidal components and Gaussian noise.\n### Example Result\n```text\n========================================\nCUDA SIGNAL PROCESSING\n========================================\nFiles processed: 500\nTotal samples: 5000000\nWindow size: 5\nCUDA threads/block: 256\nTotal GPU kernel time: 6.75738 ms\nTotal execution time: 4.72121 seconds\n========================================\n```\n### Results\nThe CUDA implementation successfully processed 500 signal files containing\n5 million total samples.\n\nThe GPU kernel execution time for the demonstrated run was approximately\n6.76 ms.\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Cuda, Shell |\n| Files | 10 |\n\nRun:\n```bash\n## Requirements\n\n- NVIDIA GPU\n- CUDA Toolkit\n- C++17 compatible compiler\n\n## Build\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

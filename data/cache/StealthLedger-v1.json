@@ -1,0 +1,56 @@
+{
+ "hash": "ab3f886f99e231ab",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "StealthLedger is a Python project that embeds structured data inside supported image files using Steghide,…",
+  "summary": "StealthLedger is a Python project that embeds structured data inside supported image files using Steghide, then stores the resulting steganographic image in a SQLite-backed, hash-linked ledger. A salted scrypt passcode verifier is stored alongside each record to verify access before extraction.",
+  "problem": "",
+  "pipeline": [
+   "identifier",
+   "scrypt passcode verification",
+   "ledger payload"
+  ],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Python (42.4%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "69",
+    "source": "tree"
+   },
+   {
+    "label": "Test files",
+    "value": "2",
+    "source": "tree"
+   },
+   {
+    "label": "CI",
+    "value": "GitHub Actions",
+    "source": "tree"
+   },
+   {
+    "label": "Dependency files",
+    "value": "package.json, requirements.txt",
+    "source": "manifest"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Python",
+   "JavaScript",
+   "CSS",
+   "Pillow",
+   "lucide-react",
+   "react",
+   "react-dom",
+   "recharts"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# StealthLedger-v1\n*StealthLedger is a Python project that embeds structured data inside supported image files using Steghide,…*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Core workflow\n```text\nStructured data\n      |\n      v\nJSON serialization\n      |\n      v\nSteghide + passphrase\n      |\n      v\nSteganographic image bytes\n      |\n      +------> SHA-256 linked block\n      |                |\n      |                v\n      |           SQLite ledger\n      |\n      v\nImage returned to caller\n\nRetrieval:\nidentifier -> scrypt passcode verification -> ledger payload\n           -> Steghide extraction -> JSON decoding\n```\n### Tamper-Evident Image Steganography & Secure Data Vault\nStealthLedger is a Python project that embeds structured data inside supported image files using **Steghide**, then stores the resulting steganographic image in a **SQLite-backed, hash-linked ledger**. A salted scrypt passcode verifier is stored alongside each record to verify access before extraction.\n\n> **Scope clarification:** This is a local, single-database, tamper-evident record chain. It is not a decentralized blockchain, distributed consensus network, or a replacement for a cryptographic key-management system.\n### Prerequisites\n1. Python 3.10 or newer.\n2. Steghide installed and available on `PATH`.\n3. JPEG or BMP cover images.\n4. Windows, Linux, or macOS (Steghide installation differs by OS).\n\nCheck the executable:\n\n```bash\nsteghide --version\n```\n\nInstall Python dependencies:\n\n```bash\npython -m venv .venv\n```\n\nWindows PowerShell:\n\n```powershell\n.venv\\Scripts\\Activate.ps1\npython -m pip install --upgrade pip\npip install -r requirements.txt\n```\n\nLinux/macOS:\n\n```bash\nsource .venv/bin/activate\npython -m pip install --upgrade pip\npip install -r requirements.txt\n```\n### Important compatibility note\nThis upgraded version uses a new SQLite schema in `stealthledger.db` and JSON payload serialization. It does not automatically migrate the original `database.db` records. Back up any existing database before upgrading. Legacy records serialized with pickle should only be migrated in an isolated, trusted environment after inspection.\n\n## 05 · Architecture\n### Repository layout\n```text\nStealthLedger-v1/\n├── .github/workflows/python-ci.yml\n├── tests/\n│   ├── test_blockchain.py\n│   └── test_stealthledger.py\n├── test_dataset_3/\n│   ├── data_to_hide/       # Demonstration payloads\n│   ├── images/             # Cover images\n│   └── passwords/          # DEMO ONLY; never use real passwords\n├── blockchain.py\n├── steganography.py\n├── stealthledger.py\n├── test2.py\n├── requirements.txt\n├── .gitignore\n└── README.md\n```\n### Database design\nRecords are stored in a single SQLite table, partitioned by `ledger_name`.\n\n| Field | Purpose |\n|---|---|\n| ledger_name | Logical ledger identifier |\n| block_index | Sequential index within a ledger |\n| identifier | Unique record identifier within a ledger |\n| payload | Steganographic image bytes |\n| passcode_hash | bcrypt hash used for access verification |\n| previous_hash | Hash of the preceding block |\n| timestamp | Block creation time |\n| block_hash | SHA-256 hash of canonical block metadata and payload digest |\n\nThe hash chain makes accidental or unauthorized payload changes detectable when the chain is verified. It does not prevent an attacker who can rewrite the entire database and recompute all hashes. Stronger tamper evidence requires an externally anchored signature or hash.\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"identifier\"] --> n1\n  n1[\"scrypt passcode verification\"] --> n2\n  n2[\"ledger payload\"]\n```\n\n## 08 · Implementation\n### Technology\n| Component | Technology |\n|---|---|\n| Language | Python 3.10+ |\n| Image processing | Pillow |\n| Steganography | Steghide command-line utility |\n| Passcode hashing | Python scrypt (stdlib) |\n| Ledger persistence | SQLite |\n| Block integrity | SHA-256 |\n| Serialization | JSON |\n| Testing | unittest |\n| CI | GitHub Actions |\n### Quick start\nUse a cover image you own or are authorized to modify:\n\n```bash\npython stealthledger.py --image path/to/cover.jpg --identifier demo-001 --ledger my-ledger\n```\n\nThe program asks for a passphrase without echoing it in the terminal. The output steganographic image is written to `stego-output/`, and ledger metadata is stored in `stealthledger.db`.\n\nThe Python API:\n\n```python\nfrom stealthledger import StealthLedger\n\nledger = StealthLedger(\"personal-vault\", \"jpg\")\n\ntry:\n    ledger.add_node(\n        {\"note\": \"Confidential demonstration\", \"version\": 1},\n        \"cover.jpg\",\n        \"record-001\",\n        \"use-a-long-demo-passphrase\",\n    )\n\n    recovered = ledger.retrieve_from_node(\n        \"record-001\",\n        \"use-a-long-demo-passphrase\",\n    )\n    print(recovered)\nfinally:\n    ledger.close()\n```\n\nPayloads must be JSON-serializable. Supported examples include strings, numbers, lists, dictionaries, booleans, and `None`.\n### Run tests\n```bash\npython -m unittest discover -s tests -v\n```\n\nThe unit tests mock the external Steghide operation where appropriate. They test ledger persistence, tamper detection, passcode checks, and JSON serialization without requiring a real cover image.\n### Run the dataset benchmark\nThe included dataset is a demonstration dataset. It contains sample passcodes and must never be used for real secrets.\n\n```bash\npython test2.py --dataset test_dataset_3 --ledger benchmark-run --format jpg --db benchmark.db\n```\n\nResults and generated images are written under:\n\n```text\ntest_dataset_3/benchmark_output/\n```\n\nThe benchmark checks that each retrieved payload matches its original text and reports average embedding and retrieval times.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n### Features\n- Hide JSON-compatible values or text inside JPEG/BMP images.\n- Extract embedded payloads using a passphrase.\n- Verify passphrases with bcrypt hashes.\n- Persist records in SQLite.\n- Maintain a per-ledger SHA-256 hash chain.\n- Detect payload alteration and broken hash links.\n- Use parameterized SQL statements.\n- Avoid unsafe `pickle` deserialization.\n- Run repeatable dataset benchmarks.\n- Automated unit tests and GitHub Actions CI.\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n### Security notes and limitations\n- **Never use `pickle.loads` on untrusted data.** This implementation uses JSON for payload serialization.\n- Steghide receives the passphrase as a command-line argument. Depending on the operating system, process inspection may expose command arguments to other local users. Use this tool only in a trusted environment.\n- scrypt protects the stored verifier; it does not replace Steghide encryption.\n- The included benchmark password files are public demo fixtures. Do not reuse them.\n- SQLite is local storage, not a distributed ledger.\n- A local attacker with full database access may alter the database and recompute the chain. Consider externally signing or anchoring the latest block hash for stronger auditability.\n- Back up the database securely. Protect the cover images and passphrases.\n- Steganography does not guarantee that hidden content is undetectable.\n- Do not embed credentials, payment secrets, or other high-impact data without a formal threat model and appropriate key management.\n\n## 13 · Research & next steps\n### Roadmap\n- [x] Replace pickle payload serialization with JSON.\n- [x] Parameterize database queries and avoid dynamic table names.\n- [x] Persist and verify a SHA-256 hash-linked record chain.\n- [x] Add bcrypt passcode verification.\n- [x] Add bounded Steghide subprocess execution and error handling.\n- [x] Add repeatable benchmark runner.\n- [x] Add automated unit tests and CI.\n- [ ] Add a signed external chain checkpoint.\n- [ ] Add encrypted database backup and restore.\n- [ ] Add a desktop/web user interface.\n- [ ] Add payload size and image-capacity preflight checks.\n- [ ] Add structured logging and benchmark visualization.\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python, JavaScript, CSS, HTML, Pillow, lucide-react, react, react-dom, recharts |\n| Files | 69 |\n\nRun:\n```bash\n## Features\n\n- Hide JSON-compatible values or text inside JPEG/BMP images.\n- Extract embedded payloads using a passphrase.\n- Verify passphrases with bcrypt hashes.\n- Persist records in SQLite.\n- Maintain a per-ledger SHA-256 hash chain.\n- Detect payload alteration and broken hash links.\n- Use parameterized SQL statements.\n- Avoid unsafe `pickle` deserialization.\n- Run repeatable dataset benchmarks.\n- Automated unit tests and GitHub Actions CI.\n\n## Technology\n\n| Component | Technology |\n|---|---|\n| Language | Python 3.10+ |\n| Image processing | Pillow |\n| Steganography | Steghide command-line u\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

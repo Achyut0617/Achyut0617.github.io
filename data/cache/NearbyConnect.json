@@ -1,0 +1,46 @@
+{
+ "hash": "59d44201da475974",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "Location-aware networking + an area-intelligence and author-profiling data pipeline.",
+  "summary": "Location-aware networking + an area-intelligence and author-profiling data pipeline. Built step by step; every step is tested.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Python (73.8%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "113",
+    "source": "tree"
+   },
+   {
+    "label": "Test files",
+    "value": "21",
+    "source": "tree"
+   },
+   {
+    "label": "CI",
+    "value": "GitHub Actions",
+    "source": "tree"
+   },
+   {
+    "label": "Containers",
+    "value": "Docker",
+    "source": "tree"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Python",
+   "TypeScript"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# NearbyConnect\n*Location-aware networking + an area-intelligence and author-profiling data pipeline.*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Data pipeline (Phase 4)\n- **Stage A — Place intelligence:** given a place (e.g. \"Loni Kalbhor, Pune\"),\n  pull trusted facts (Wikipedia/Wikidata/OSM) and derive area keywords/hashtags.\n- **Stage B — Area trends (aggregate only):** search those terms on Reddit and\n  YouTube and report **topics and counts**, never individuals. A topic appears\n  only if ≥ 20 distinct accounts used it.\n- **Stage C — Author profiling (consent/benchmark only):** a scikit-learn model\n  that estimates occupation (student / teacher / researcher / industry / other)\n  with probabilities and plain-English reasons. Trained and measured on\n  **synthetic labelled data**; usable on a user's **own** account with consent.\n### NearbyConnect\nLocation-aware networking + an area-intelligence and author-profiling data\npipeline. Built step by step; every step is tested.\n\n- **Backend:** Python 3.12, FastAPI, SQLAlchemy (SQLite dev / PostgreSQL prod)\n- **Mobile/web app:** React Native (Expo SDK 58, Expo Router, TypeScript)\n- **Data/ML:** OpenStreetMap, Wikipedia/Wikidata, Reddit & YouTube (official\n  APIs), scikit-learn for the occupation-profiling model\n### Core app (Phases 13)\n- `/nearby`: ranks real nearby places against your interests (OpenStreetMap).\n- Opt-in people matching **among registered users only** — share location, see\n  others with shared interests (rough distance only), send/accept connect\n  requests, get push notifications.\n### Backend (local, SQLite)\n```bash\ncd src/backend\npython -m venv venv                   # optional: keep packages separate\npip install -r requirements.txt\nuvicorn main:app --reload             # http://localhost:8000  (docs at /docs)\npytest -q                             # run the test suite\n```\n### Backend (Docker  PostgreSQL)\n```bash\ndocker compose up --build             # API on http://localhost:8000\n```\n### App\n```bash\ncd src/mobile\nnpm install\nnpx expo start                        # press w for web, or scan the QR in Expo Go\n```\n### Train / evaluate the profiling model\n```bash\ncd src/backend\npython -m scripts.train_profiling --n 5000\n### and saves the trained model for /me/analyze to use\n```\n### API keys\nStage B (Reddit/YouTube) is optional and free. Setup steps: `docs/API_KEYS.md`.\nWithout keys, those sources are simply skipped.\n\n## 05 · Architecture\n### Project layout\n```\nsrc/backend/\n  main.py                 FastAPI app\n  routers/                HTTP endpoints (nearby, profile, people, connect,\n                          sharing, push, area, profiling)\n  services/               logic: osm_client, clean, scoring, matching, push\n    place_intel, keywords, trends, sources/   (Stage A+B)\n    profiling/            (Stage C: synthetic, features, estimate, model)\n  scripts/train_profiling.py\n  tests/                  160+ tests\nsrc/mobile/               Expo app (src/app = screens, src/lib = logic)\n.github/workflows/ci.yml  backend tests + mobile typecheck + docker build\n```\n\nSee `PLAN.md` for the step-by-step build log and `DECISIONS.md` for why things\nare the way they are.\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"docs\"]\n  n1[\"src\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n_Not covered in the README yet._\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n### Privacy boundaries (enforced in code, see DECISIONS.md)\n- No scraping or profiling of specific non-consenting people.\n- Area analytics are aggregate-only (k-author threshold).\n- No raw location history; coordinates never logged; tokens stored hashed.\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python, TypeScript |\n| Files | 113 |\n\nRun:\n```bash\ncd src/backend\npython -m venv venv                   # optional: keep packages separate\npip install -r requirements.txt\nuvicorn main:app --reload             # http://localhost:8000  (docs at /docs)\npytest -q                             # run the test suite\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

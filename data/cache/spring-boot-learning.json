@@ -1,0 +1,42 @@
+{
+ "hash": "7234abfc8850335b",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "A consolidated repository containing my Spring Boot learning projects, hands-on exercises, and…",
+  "summary": "A consolidated repository containing my Spring Boot learning projects, hands-on exercises, and microservices applications.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Java (81.6%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "134",
+    "source": "tree"
+   },
+   {
+    "label": "Test files",
+    "value": "2",
+    "source": "tree"
+   },
+   {
+    "label": "Containers",
+    "value": "Docker",
+    "source": "tree"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Java",
+   "HTML",
+   "CSS"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# spring-boot-learning\n*A consolidated repository containing my Spring Boot learning projects, hands-on exercises, and…*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### spring-boot-learning\nA consolidated repository containing my Spring Boot learning projects, hands-on exercises, and microservices applications.\n\nEach project is a standalone Maven app in its own folder, merged here with its full commit history.\n\n| Folder | Project | Stack | Database | Original repo |\n|---|---|---|---|---|\n| [`backend/`](backend) | Multivendor platform (admin / vendor / customer portals) | Spring Boot 3.2.5, Java 17, Docker | PostgreSQL | [backend](https://github.com/Achyut0617/backend) |\n| [`finance/`](finance) | Finance app with JWT register/login | Spring Boot 3.5, Java 21 | MySQL | [finance](https://github.com/Achyut0617/finance) |\n| [`vendorsystem/`](vendorsystem) | Vendor Management System (onboarding, suppliers, procurement) | Spring Boot 3.5, Java 21, Spring Security, Thymeleaf | PostgreSQL | [vendorsystem](https://github.com/Achyut0617/vendorsystem) |\n### Secrets come from environment variables\nNo passwords or keys are stored in this repo. Set these before running:\n\n| Project | Variables |\n|---|---|\n| `backend/` | `DB_PASSWORD` (Supabase/PostgreSQL), `JWT_SECRET` (at least 64 characters) |\n| `finance/` | `DB_PASSWORD` (MySQL) |\n| `vendorsystem/` | `DB_PASSWORD` if you enable one of the PostgreSQL blocks in `application.properties` |\n\nPowerShell: `$env:DB_PASSWORD = \"...\"` · Docker: `docker run -e DB_PASSWORD=... -e JWT_SECRET=... backend`\n\n## 05 · Architecture\n_Not covered in the README yet._\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"backend\"]\n  n1[\"finance\"]\n  n2[\"vendorsystem\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n### Run a project\n```\ncd finance          # or vendorsystem\n./mvnw spring-boot:run\n```\n`backend/` has no Maven wrapper: use `mvn spring-boot:run`, or `docker build -t backend backend/`.\n\nSet database settings in each project's `src/main/resources/application.properties`\n(or as environment variables) before running.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Java, HTML, CSS |\n| Files | 134 |\n\nRun:\n```bash\ncd finance          # or vendorsystem\n./mvnw spring-boot:run\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

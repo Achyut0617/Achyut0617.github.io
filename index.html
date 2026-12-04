@@ -3,254 +3,30 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Achyut Yesare — AI, edge and vehicle-data engineering</title>
-  <meta name="description" content="Achyut Yesare: B.Tech CSE (AI & Edge Computing) student and graduate intern at Tata Motors, building ML systems, edge AI and developer tools.">
+  <title>Achyut Yesare — edge AI and ML systems</title>
+  <meta name="description" content="Achyut Yesare builds edge-AI and machine-learning systems: Jetson pose estimation, quantized-LLM robustness research, local RAG, CUDA, and shipped desktop tools. Projects sync live from GitHub.">
   <meta name="author" content="Achyut Yesare">
   <meta name="theme-color" content="#0F1922">
-  <meta property="og:title" content="Achyut Yesare — AI, edge and vehicle-data engineering">
-  <meta property="og:description" content="Graduate intern at Tata Motors. Edge AI, ML systems, open-source contributions and shipped tools.">
+  <meta property="og:title" content="Achyut Yesare — edge AI and ML systems">
+  <meta property="og:description" content="Edge AI, ML systems and shipped tools. Every project card syncs from GitHub and links to a full technical document.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://achyut0617.github.io/">
   <link rel="canonical" href="https://achyut0617.github.io/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1922'/%3E%3Cpath d='M4 20h6l3-9 4 13 3-8h8' fill='none' stroke='%23F2B544' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230F1922'/%3E%3Ccircle cx='8' cy='10' r='2.6' fill='%2363C7D6'/%3E%3Ccircle cx='8' cy='22' r='2.6' fill='%2363C7D6'/%3E%3Ccircle cx='16' cy='16' r='2.6' fill='%23F2B544'/%3E%3Ccircle cx='24' cy='16' r='2.6' fill='%23F2B544'/%3E%3Cpath d='M8 10L16 16M8 22L16 16M16 16H24' stroke='%2393A5B3' stroke-width='1.3'/%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-  <style>
-    :root {
-      --panel: #0F1922;
-      --panel-2: #15232F;
-      --panel-3: #1B2C3A;
-      --ink: #E6EEF2;
-      --dim: #93A5B3;
-      --rule: #253847;
-      --needle: #F2B544;   /* live signal, current things */
-      --cyan: #63C7D6;     /* links and telemetry */
-      --display: 'Bricolage Grotesque', system-ui, sans-serif;
-      --body: 'IBM Plex Sans', system-ui, sans-serif;
-      --mono: 'IBM Plex Mono', ui-monospace, monospace;
-      --w: 1120px;
-    }
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; scroll-padding-top: 80px; }
-    body {
-      background: var(--panel);
-      color: var(--ink);
-      font: 16px/1.65 var(--body);
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: var(--cyan); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-    a:hover { color: var(--ink); }
-    :focus-visible { outline: 2px solid var(--needle); outline-offset: 3px; border-radius: 4px; }
-    .wrap { width: min(var(--w), calc(100% - 48px)); margin: 0 auto; }
-    .skip { position: absolute; left: 16px; top: -50px; background: var(--needle); color: #1a1204; padding: 8px 14px; z-index: 99; }
-    .skip:focus { top: 12px; }
-
-    /* Nav */
-    nav {
-      position: sticky; top: 0; z-index: 40;
-      background: rgba(15, 25, 34, .88);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--rule);
-    }
-    nav .wrap { display: flex; align-items: center; justify-content: space-between; min-height: 64px; gap: 20px; }
-    .brand { font-family: var(--display); font-weight: 800; font-size: 19px; color: var(--ink); text-decoration: none; letter-spacing: -.01em; }
-    .brand span { color: var(--needle); }
-    .nav-links { display: flex; gap: 26px; list-style: none; }
-    .nav-links a { color: var(--dim); text-decoration: none; font-size: 14px; }
-    .nav-links a:hover { color: var(--ink); }
-
-    /* Hero */
-    .hero { padding: 84px 0 0; }
-    .status {
-      display: inline-flex; align-items: center; gap: 10px;
-      padding: 6px 14px 6px 10px; border: 1px solid var(--rule); border-radius: 999px;
-      color: var(--dim); font-size: 14px; background: var(--panel-2);
-    }
-    .status i { width: 8px; height: 8px; border-radius: 50%; background: var(--needle); box-shadow: 0 0 0 4px rgba(242,181,68,.18); }
-    h1 {
-      margin-top: 28px;
-      font-family: var(--display); font-weight: 800;
-      font-size: clamp(54px, 10.5vw, 132px);
-      line-height: .92; letter-spacing: -.045em;
-    }
-    .hero-lede { max-width: 640px; margin-top: 28px; font-size: clamp(17px, 2vw, 20px); color: var(--dim); }
-    .hero-lede strong { color: var(--ink); font-weight: 500; }
-    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 34px; }
-    .btn {
-      display: inline-flex; align-items: center; min-height: 46px; padding: 0 20px;
-      border-radius: 10px; border: 1px solid var(--rule); background: var(--panel-2);
-      color: var(--ink); font-weight: 500; font-size: 15px; text-decoration: none;
-      transition: border-color .2s, background .2s;
-    }
-    .btn:hover { border-color: var(--cyan); color: var(--ink); }
-    .btn.go { background: var(--needle); border-color: var(--needle); color: #1d1405; font-weight: 600; }
-    .btn.go:hover { background: #f7c460; }
-
-    /* Telemetry trace: the one loud element */
-    .scope {
-      margin-top: 64px; position: relative;
-      border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule);
-      background:
-        linear-gradient(var(--rule) 1px, transparent 1px) 0 0 / 100% 40px,
-        linear-gradient(90deg, rgba(37,56,71,.55) 1px, transparent 1px) 0 0 / 40px 100%,
-        var(--panel);
-    }
-    .scope canvas { display: block; width: 100%; height: 240px; }
-    .readouts {
-      position: absolute; top: 14px; left: max(24px, calc((100% - var(--w)) / 2));
-      display: flex; flex-wrap: wrap; gap: 8px 22px; pointer-events: none;
-      font-family: var(--mono); font-size: 12.5px; color: var(--dim);
-    }
-    .readouts b { font-weight: 500; }
-    .readouts .c1 b { color: var(--needle); }
-    .readouts .c2 b { color: var(--cyan); }
-    .readouts .c3 b { color: #B79CF0; }
-    .scope-toggle {
-      position: absolute; right: max(24px, calc((100% - var(--w)) / 2)); bottom: 12px;
-      font: 12.5px var(--mono); color: var(--dim); background: var(--panel-2);
-      border: 1px solid var(--rule); border-radius: 6px; padding: 4px 10px; cursor: pointer;
-    }
-    .scope-toggle:hover { color: var(--ink); }
-
-    /* Sections */
-    section { padding: 96px 0; }
-    section + section { border-top: 1px solid var(--rule); }
-    h2 {
-      font-family: var(--display); font-weight: 800;
-      font-size: clamp(34px, 5vw, 54px); line-height: 1.02; letter-spacing: -.035em;
-      max-width: 14ch;
-    }
-    .intro { max-width: 620px; margin-top: 16px; color: var(--dim); font-size: 17px; }
-    .head { display: grid; grid-template-columns: 1fr auto; align-items: end; gap: 24px; margin-bottom: 48px; }
-
-    /* Experience timeline (a real sequence, so it is dated) */
-    .timeline { list-style: none; border-left: 2px solid var(--rule); margin-left: 6px; }
-    .stop { position: relative; padding: 0 0 54px 36px; }
-    .stop:last-child { padding-bottom: 0; }
-    .stop::before {
-      content: ''; position: absolute; left: -8px; top: 8px; width: 14px; height: 14px;
-      border-radius: 50%; background: var(--panel); border: 2px solid var(--dim);
-    }
-    .stop.now::before { border-color: var(--needle); background: var(--needle); box-shadow: 0 0 0 6px rgba(242,181,68,.15); }
-    .when { font-family: var(--mono); font-size: 13px; color: var(--dim); }
-    .stop.now .when { color: var(--needle); }
-    .stop h3 { font-family: var(--display); font-size: 26px; font-weight: 600; letter-spacing: -.02em; line-height: 1.2; margin-top: 4px; }
-    .stop .org { color: var(--dim); }
-    .stop > p { max-width: 640px; margin-top: 10px; color: var(--dim); }
-
-    .workstreams { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 26px; }
-    .ws { padding: 22px; background: var(--panel-2); border: 1px solid var(--rule); border-radius: 14px; }
-    .ws h4 { font-family: var(--display); font-weight: 600; font-size: 19px; letter-spacing: -.01em; line-height: 1.25; }
-    .ws p { margin-top: 8px; color: var(--dim); font-size: 14.5px; }
-    .chain { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-top: 14px; font: 12px var(--mono); color: var(--cyan); }
-    .chain span { padding: 3px 8px; border: 1px solid var(--rule); border-radius: 6px; background: var(--panel); }
-    .chain em { font-style: normal; color: var(--dim); }
-
-    /* Projects */
-    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-    .filters button {
-      font: 500 14px var(--body); color: var(--dim); background: transparent;
-      border: 1px solid var(--rule); border-radius: 999px; padding: 7px 15px; cursor: pointer;
-    }
-    .filters button:hover { color: var(--ink); }
-    .filters button[aria-pressed="true"] { color: #1d1405; background: var(--needle); border-color: var(--needle); }
-
-    .grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; }
-    .proj {
-      grid-column: span 2; display: flex; flex-direction: column;
-      padding: 24px; border-radius: 14px; background: var(--panel-2); border: 1px solid var(--rule);
-    }
-    .proj.wide { grid-column: span 3; }
-    .proj.flagship {
-      grid-column: span 6; display: grid; grid-template-columns: 1.25fr 1fr; gap: 40px;
-      padding: 36px; background: var(--panel-3); border-color: #34506a;
-    }
-    .proj[hidden] { display: none; }
-    .proj .kind { flex: none; margin-top: 0; font-size: 13px; color: var(--cyan); }
-    .proj h3 { font-family: var(--display); font-weight: 600; font-size: 23px; letter-spacing: -.02em; line-height: 1.2; margin-top: 6px; }
-    .proj.flagship h3 { font-size: clamp(34px, 4.5vw, 48px); font-weight: 800; letter-spacing: -.035em; }
-    .proj p { margin-top: 10px; color: var(--dim); font-size: 15px; flex: 1; }
-    .proj.flagship p { font-size: 17px; }
-    .proj.flagship .kind { font-size: 14px; }
-    .proj.flagship .stack { font-size: 13px; flex: none; }
-    .proj .stack { flex: none; margin-top: 16px; font: 12.5px var(--mono); color: var(--dim); }
-    .proj .repo { margin-top: 14px; font-size: 14px; font-weight: 500; }
-    .release {
-      align-self: start; display: inline-block; margin-top: 14px; padding: 3px 10px; border-radius: 6px;
-      font: 500 12.5px var(--mono); color: #1d1405; background: var(--needle);
-    }
-    .verbs { list-style: none; display: grid; gap: 12px; align-content: start; }
-    .verbs li { display: grid; grid-template-columns: 96px 1fr; gap: 14px; padding: 14px 0; border-top: 1px solid var(--rule); color: var(--dim); font-size: 15px; }
-    .verbs li b { font-family: var(--mono); font-weight: 500; color: var(--needle); }
-
-    /* Open source */
-    .orgs { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
-    .org-card { padding: 26px; border-radius: 14px; border: 1px solid var(--rule); background: var(--panel-2); }
-    .org-card header { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
-    .org-card h3 { font-family: var(--display); font-weight: 600; font-size: 22px; letter-spacing: -.02em; }
-    .org-card .upstream { font: 12.5px var(--mono); color: var(--dim); }
-    .org-card p { margin-top: 8px; color: var(--dim); font-size: 15px; }
-    .prs { list-style: none; margin-top: 14px; }
-    .prs li { padding: 9px 0; border-top: 1px dashed var(--rule); font-size: 14.5px; }
-    .prs code { font: 12.5px var(--mono); color: var(--cyan); }
-
-    /* Research + skills */
-    .split { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
-    .paper { margin-top: 28px; padding: 28px; border-left: 3px solid var(--needle); background: var(--panel-2); border-radius: 0 14px 14px 0; }
-    .paper h3 { font-family: var(--display); font-weight: 600; font-size: 26px; letter-spacing: -.02em; }
-    .paper .venue { margin-top: 4px; color: var(--needle); font-size: 14px; }
-    .paper p { margin-top: 12px; color: var(--dim); }
-    .kit { margin-top: 28px; display: grid; gap: 0; }
-    .kit div { display: grid; grid-template-columns: 150px 1fr; gap: 18px; padding: 14px 0; border-top: 1px solid var(--rule); }
-    .kit dt { color: var(--ink); font-weight: 500; font-size: 15px; }
-    .kit dd { color: var(--dim); font-size: 15px; }
-
-    /* Contact */
-    .contact h2 { max-width: 16ch; font-size: clamp(40px, 7vw, 84px); }
-    .contact .actions { margin-top: 36px; }
-    footer { border-top: 1px solid var(--rule); padding: 26px 0 40px; color: var(--dim); font-size: 13.5px; }
-    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
-
-    /* Responsive */
-    @media (max-width: 920px) {
-      .workstreams { grid-template-columns: 1fr; }
-      .grid { grid-template-columns: repeat(2, 1fr); }
-      .proj, .proj.wide { grid-column: span 1; }
-      .proj.flagship { grid-column: span 2; grid-template-columns: 1fr; gap: 24px; padding: 28px; }
-      .orgs, .split { grid-template-columns: 1fr; }
-      .split { gap: 72px; }
-      .head { grid-template-columns: 1fr; }
-    }
-    @media (max-width: 640px) {
-      .wrap { width: calc(100% - 32px); }
-      .nav-links { display: none; }
-      .hero { padding-top: 56px; }
-      section { padding: 72px 0; }
-      .grid { grid-template-columns: 1fr; }
-      .proj, .proj.wide, .proj.flagship { grid-column: span 1; }
-      .scope canvas { height: 190px; }
-      .readouts { font-size: 11.5px; left: 16px; }
-      .scope-toggle { right: 16px; }
-      .kit div, .verbs li { grid-template-columns: 1fr; gap: 4px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      * { transition: none !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="assets/style.css">
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <nav aria-label="Main">
+  <nav class="top" aria-label="Main">
     <div class="wrap">
       <a class="brand" href="#top">Achyut Yesare<span>.</span></a>
       <ul class="nav-links">
-        <li><a href="#experience">Experience</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#open-source">Open source</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#research">Research</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -259,277 +35,133 @@
 
   <main id="main">
     <header class="hero" id="top">
-      <div class="wrap">
-        <p class="status"><i aria-hidden="true"></i>Graduate intern at Tata Motors, working on vehicle data</p>
-        <h1>Achyut<br>Yesare</h1>
-        <p class="hero-lede">
-          I build machine-learning systems that run outside the notebook:
-          <strong>vehicle telemetry at Tata Motors</strong>, edge AI on a Jetson,
-          a desktop app that repairs Android phones, and fixes sent upstream to
-          OpenVINO and HSBC's open-source code.
-        </p>
-        <div class="actions">
-          <a class="btn go" href="#projects">See my projects</a>
-          <a class="btn" href="https://github.com/Achyut0617" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="https://www.linkedin.com/in/achyut-yesare-a5754a31b" target="_blank" rel="noopener">LinkedIn</a>
+      <div class="wrap hero-grid">
+        <div>
+          <h1>Achyut<br>Yesare</h1>
+          <p class="lede">
+            I build <strong>AI that runs at the edge</strong>: pose estimation on a Jetson,
+            quantized LLMs tested until they break, local RAG with no cloud, and CUDA kernels.
+            Final-year B.Tech, AI &amp; Edge Computing.
+          </p>
+          <div class="actions">
+            <a class="btn go" href="#projects">Browse projects</a>
+            <a class="btn" href="https://github.com/Achyut0617" target="_blank" rel="noopener">GitHub</a>
+            <a class="btn" href="https://www.linkedin.com/in/achyut-yesare-a5754a31b" target="_blank" rel="noopener">LinkedIn</a>
+          </div>
         </div>
-      </div>
 
-      <div class="scope" role="img" aria-label="An animated vehicle-telemetry trace with three signal channels">
-        <canvas id="trace"></canvas>
-        <div class="readouts" aria-hidden="true">
-          <span class="c1">speed <b id="r1">0</b> km/h</span>
-          <span class="c2">torque (derived) <b id="r2">0</b> Nm</span>
-          <span class="c3">CAN frame <b id="r3">0x18FECA00</b></span>
-        </div>
-        <button class="scope-toggle" id="scopeToggle" type="button" aria-pressed="false">Pause trace</button>
+        <figure class="lab" aria-labelledby="lab-title">
+          <div class="lab-head">
+            <h2 id="lab-title">Edge inference lab</h2>
+            <p>Move or drag on the network</p>
+          </div>
+          <canvas id="lab" aria-describedby="lab-help"></canvas>
+          <div class="lab-controls">
+            <div class="seg" role="group" aria-label="Weight precision">
+              <button type="button" data-bits="32" aria-pressed="true">FP32</button>
+              <button type="button" data-bits="16" aria-pressed="false">FP16</button>
+              <button type="button" data-bits="8" aria-pressed="false">INT8</button>
+              <button type="button" data-bits="4" aria-pressed="false">INT4</button>
+              <button type="button" data-bits="2" aria-pressed="false">INT2</button>
+            </div>
+            <div class="readout" aria-live="polite">
+              <span>weights <b id="ro-mem">—</b></span>
+              <span>drift vs FP32 <b id="ro-drift">—</b></span>
+              <span>prediction <b id="ro-top">—</b></span>
+            </div>
+          </div>
+          <figcaption class="lab-note" id="lab-help">
+            A small pose classifier runs live in your browser. Your cursor feeds its inputs.
+            Lower the precision to quantize every weight and watch the output drift from FP32:
+            the same trade-off Resilio measures on real LLMs and TensorRT FP16 makes on the Jetson.
+          </figcaption>
+        </figure>
       </div>
     </header>
 
-    <section id="experience">
+    <section class="block" id="projects">
       <div class="wrap">
         <div class="head">
           <div>
-            <h2>Where I've worked</h2>
-            <p class="intro">I'm finishing a B.Tech in Computer Science (AI &amp; Edge Computing) and spending my final year inside an automaker's data team.</p>
+            <h2>Projects</h2>
+            <p class="intro">Every card syncs from GitHub. Tap a card for its full spec sheet, or open its AETHER doc for the 15-stage deep dive.</p>
           </div>
         </div>
 
-        <ol class="timeline">
-          <li class="stop now">
+        <div class="sync" id="sync" role="status">
+          <span class="dot" aria-hidden="true"></span>
+          <span id="sync-text">Loading projects…</span>
+          <span class="feed" id="feed"></span>
+        </div>
+
+        <div class="toolbar">
+          <div class="chips" id="chips" role="group" aria-label="Filter projects"></div>
+          <label class="sort">Sort
+            <select id="sort">
+              <option value="featured">Featured first</option>
+              <option value="recent">Recently pushed</option>
+              <option value="commits">Most commits</option>
+            </select>
+          </label>
+        </div>
+
+        <div class="cards" id="cards" aria-live="polite"></div>
+        <noscript><p class="intro">Turn on JavaScript to load projects, or browse them on <a href="https://github.com/Achyut0617?tab=repositories">GitHub</a>.</p></noscript>
+      </div>
+    </section>
+
+    <section class="block" id="experience">
+      <div class="wrap">
+        <div class="head"><div><h2>Experience</h2></div></div>
+        <div class="roles">
+          <article class="role">
+            <p class="when">Jun – Jul 2025 · remote</p>
+            <h3>Software Engineering Intern <span class="org">· Envirotech Consultants and Engineers</span></h3>
+            <ul>
+              <li>Built a <b>production project-tracking PWA</b> in React.js and TypeScript, spanning 3+ modules.</li>
+              <li>Cut <b>initial load time by 20%</b>.</li>
+              <li>Integrated <b>10+ REST API endpoints</b> with JWT authentication and role-based access control.</li>
+            </ul>
+          </article>
+          <article class="role now">
             <p class="when">Jul 2026 – Jan 2027</p>
-            <h3>B.Tech graduate intern <span class="org">· Tata Motors</span></h3>
-            <p>Telematics, vehicle data and software-defined-vehicle work. I turn raw signals from trucks and test rigs into models that engineers and service teams can act on.</p>
-
-            <div class="workstreams">
-              <article class="ws">
-                <h4>Vehicle fault diagnostics</h4>
-                <p>Reads CAN / J1939 fault codes, maps them to standard P-codes, and answers "what's wrong and what will it cost" using retrieval over service documents. It can then book a service ticket.</p>
-                <div class="chain"><span>CAN</span><em>›</em><span>P-code</span><em>›</em><span>RAG</span><em>›</em><span>cost model</span><em>›</em><span>ticket</span></div>
-              </article>
-              <article class="ws">
-                <h4>Design-model validation</h4>
-                <p>Product-life analysis from road-load acquisition and field data. Torque isn't measured directly, so I estimate it from hundreds of recorded channels.</p>
-                <div class="chain"><span>RLDA</span><em>›</em><span>feature eng.</span><em>›</em><span>torque estimate</span><em>›</em><span>life analysis</span></div>
-              </article>
-              <article class="ws">
-                <h4>Telematics &amp; SDV data</h4>
-                <p>Cleaning and structuring connected-vehicle telemetry so it can feed ML models and dashboards for software-defined-vehicle work.</p>
-                <div class="chain"><span>telemetry</span><em>›</em><span>pipelines</span><em>›</em><span>models</span></div>
-              </article>
-            </div>
-          </li>
-          <li class="stop">
-            <p class="when">Jun – Jul 2025</p>
-            <h3>Software engineering intern <span class="org">· Envirotech Consultants</span></h3>
-            <p>My first industry internship, on the software engineering team.</p>
-          </li>
-          <li class="stop">
-            <p class="when">2023 – 2027</p>
-            <h3>B.Tech, Computer Science &amp; Engineering <span class="org">· MIT ADT University, Pune</span></h3>
-            <p>Specialising in AI &amp; Edge Computing. CGPA 8.5. Graduating mid-2027.</p>
-          </li>
-        </ol>
+            <h3>Graduate Intern <span class="org">· Tata Motors</span></h3>
+            <p>Machine learning on vehicle telematics and connected-vehicle data.</p>
+          </article>
+        </div>
+        <p class="edu"><b>B.Tech, Computer Science &amp; Engineering (AI &amp; Edge Computing)</b>, MIT ADT University, Pune · CGPA 8.5 · graduating 2027</p>
       </div>
     </section>
 
-    <section id="projects">
-      <div class="wrap">
-        <div class="head">
-          <div>
-            <h2>Things I've built</h2>
-            <p class="intro">Each one links to its code. Filter by the kind of work you care about.</p>
-          </div>
-          <div class="filters" role="group" aria-label="Filter projects">
-            <button type="button" data-f="all" aria-pressed="true">All</button>
-            <button type="button" data-f="edge">Edge &amp; GPU</button>
-            <button type="button" data-f="ai">AI &amp; agents</button>
-            <button type="button" data-f="apps">Apps &amp; backends</button>
-            <button type="button" data-f="security">Security</button>
-          </div>
-        </div>
-
-        <div class="grid">
-          <article class="proj flagship" data-k="apps">
-            <div>
-              <p class="kind">Desktop app · shipped</p>
-              <h3>Revivo</h3>
-              <p>A free desktop app that checks, fixes and cleans Android phones over ADB, with no root needed. One click gives a health score; every fix is backed up and can be undone.</p>
-              <span class="release">v1.0.0 · Windows, macOS, Linux</span>
-              <p class="stack">Rust · Tauri · Python engine · HTML/CSS/JS · GitHub Actions</p>
-              <a class="repo" href="https://github.com/Achyut0617/revivo" target="_blank" rel="noopener">github.com/Achyut0617/revivo</a>
-            </div>
-            <ul class="verbs">
-              <li><b>Check</b>Health score out of 100 across storage, RAM, battery and heat.</li>
-              <li><b>Fix</b>Removes bloat and applies speed-ups, backing up first.</li>
-              <li><b>Undo</b>Reverts any fix it made.</li>
-              <li><b>Clean</b>Clears junk files; History charts your score over time.</li>
-            </ul>
-          </article>
-
-          <article class="proj wide" data-k="edge ai">
-            <p class="kind">Edge AI · healthcare</p>
-            <h3>Rehab Motion Evaluator</h3>
-            <p>Offline physiotherapy-exercise monitoring on an NVIDIA Jetson Orin Nano. Tracks joint angles live from a phone camera with MediaPipe or YOLOv8-Pose on TensorRT FP16, calibrates on a resting pose, and logs sessions locally.</p>
-            <p class="stack">Python · MediaPipe · YOLOv8-Pose · TensorRT · SQLite · CI</p>
-            <a class="repo" href="https://github.com/Achyut0617/rehab-motion-evaluator" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj wide" data-k="ai">
-            <p class="kind">Multi-agent system</p>
-            <h3>Showcase Studio</h3>
-            <p>Point it at a codebase and an 11-stage agent pipeline maps the code, writes docs and a tutorial, and plans a narrated demo video in the author's own voice. Nothing is published until the author approves it.</p>
-            <p class="stack">Python · agent orchestration · Docker sandbox · call graphs</p>
-            <a class="repo" href="https://github.com/Achyut0617/showcase-studio" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="ai">
-            <p class="kind">RAG · local LLM</p>
-            <h3>SmartScholar</h3>
-            <p>Chat with your own PDFs, DOCX and notes. Indexes them into Qdrant with BGE embeddings, re-ranks with a cross-encoder, and answers with cited sources from a local Ollama model.</p>
-            <p class="stack">Python · Qdrant · sentence-transformers · Ollama</p>
-            <a class="repo" href="https://github.com/Achyut0617/Smartscholar" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="apps ai">
-            <p class="kind">Mobile app · data pipeline</p>
-            <h3>NearbyConnect</h3>
-            <p>Location-aware networking: ranks nearby places against your interests and matches opted-in users. Includes an aggregate-only area-trends pipeline with privacy limits enforced in code.</p>
-            <p class="stack">FastAPI · React Native (Expo) · PostgreSQL · scikit-learn</p>
-            <a class="repo" href="https://github.com/Achyut0617/NearbyConnect" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="ai security">
-            <p class="kind">AI agent</p>
-            <h3>ClawBot Agent</h3>
-            <p>A cross-platform text and voice assistant built on OpenClaw. A capability registry and an authorisation engine decide exactly what the agent is allowed to run.</p>
-            <p class="stack">Python · OpenClaw · policy engine</p>
-            <a class="repo" href="https://github.com/Achyut0617/clawbot_agent" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="edge">
-            <p class="kind">GPU computing</p>
-            <h3>CUDA Signal Processing</h3>
-            <p>A moving-average filter written as a CUDA kernel, run over 500 signals and 5 million samples, one thread per sample.</p>
-            <p class="stack">CUDA · C++17 · Make</p>
-            <a class="repo" href="https://github.com/Achyut0617/cuda-signal-processing" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="edge ai">
-            <p class="kind">IoT · anomaly alerts</p>
-            <h3>Cold-Storage Edge AI</h3>
-            <p>Simulates cold-storage sensors, trains a model on the readings and raises alerts at the edge before stock spoils.</p>
-            <p class="stack">Python · scikit-learn · dashboard</p>
-            <a class="repo" href="https://github.com/Achyut0617/cold-storage-edge-ai" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj" data-k="security">
-            <p class="kind">Security</p>
-            <h3>StealthLedger</h3>
-            <p>Hides structured data inside images with Steghide and stores each image in a SHA-256 hash-linked SQLite ledger, so any tampering is detectable.</p>
-            <p class="stack">Python · Steghide · scrypt · SQLite · CI</p>
-            <a class="repo" href="https://github.com/Achyut0617/StealthLedger-v1" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj wide" data-k="ai edge">
-            <p class="kind">Distributed ML · medical imaging</p>
-            <h3>Pneumonia Detection, Distributed</h3>
-            <p>Chest X-ray classification trained three ways: data parallel, model parallel and federated. Results are compared and served through a small web app.</p>
-            <p class="stack">Python · PyTorch · federated learning</p>
-            <a class="repo" href="https://github.com/Achyut0617/PneumoniaDetection-DistributedML" target="_blank" rel="noopener">View code</a>
-          </article>
-
-          <article class="proj wide" data-k="apps">
-            <p class="kind">Backend</p>
-            <h3>Spring Boot projects</h3>
-            <p>Three Java backends in one repo: a multivendor platform with admin, vendor and customer portals, a finance app with JWT login, and a vendor-management system. Secrets come only from environment variables.</p>
-            <p class="stack">Java 17/21 · Spring Boot 3 · Spring Security · PostgreSQL · MySQL · Docker</p>
-            <a class="repo" href="https://github.com/Achyut0617/spring-boot-learning" target="_blank" rel="noopener">View code</a>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="open-source">
-      <div class="wrap">
-        <div class="head">
-          <div>
-            <h2>Upstream contributions</h2>
-            <p class="intro">Pull requests I've sent to other people's projects, from Intel's AI inference toolkit to HSBC's credit-ratings library.</p>
-          </div>
-        </div>
-
-        <div class="orgs">
-          <article class="org-card">
-            <header><h3>OpenVINO</h3><span class="upstream">Intel · openvinotoolkit/openvino</span></header>
-            <p>Fixes and documentation for the Python API of Intel's inference toolkit.</p>
-            <ul class="prs">
-              <li><code>Constant</code> handling when the dtype is <code>None</code></li>
-              <li>Positional <code>name</code> argument support</li>
-              <li>Documented missing op parameters</li>
-              <li><code>GRUSequence</code> docstring corrections</li>
-            </ul>
-            <p><a href="https://github.com/openvinotoolkit/openvino/pulls?q=is%3Apr+author%3AAchyut0617" target="_blank" rel="noopener">See my OpenVINO PRs</a></p>
-          </article>
-
-          <article class="org-card">
-            <header><h3>pyratings</h3><span class="upstream">HSBC · hsbc/pyratings</span></header>
-            <p>Performance work on HSBC's credit-ratings library: replacing row-by-row loops with vectorised pandas/NumPy code.</p>
-            <ul class="prs">
-              <li>Vectorised short-term scores → ratings</li>
-              <li>Vectorised WARF → scores</li>
-            </ul>
-            <p><a href="https://github.com/hsbc/pyratings/pulls?q=is%3Apr+author%3AAchyut0617" target="_blank" rel="noopener">See my pyratings PRs</a></p>
-          </article>
-
-          <article class="org-card">
-            <header><h3>Gambit · gtdraw</h3><span class="upstream">gambitproject/gtdraw</span></header>
-            <p>A game-theory drawing tool from the Gambit project, a Google Summer of Code organisation.</p>
-            <ul class="prs">
-              <li><a href="https://github.com/gambitproject/gtdraw/pull/113" target="_blank" rel="noopener">#113</a> Port option for the GUI server</li>
-            </ul>
-          </article>
-
-          <article class="org-card">
-            <header><h3>JabRef</h3><span class="upstream">JabRef/user-documentation</span></header>
-            <p>The open-source reference manager, also a Google Summer of Code organisation.</p>
-            <ul class="prs">
-              <li><a href="https://github.com/JabRef/user-documentation/pull/395" target="_blank" rel="noopener">#395</a> Corrected log-file paths in the docs</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section id="research">
+    <section class="block" id="research">
       <div class="wrap split">
         <div>
           <h2>Research</h2>
           <article class="paper">
             <h3>Resilio</h3>
             <p class="venue">IJERT, Vol. 15, Issue 04 · April 2026</p>
-            <p>How robust are quantized LLMs when the prompt drifts? Resilio measures task accuracy, response consistency and semantic similarity across quantization settings, showing where smaller models stop being dependable.</p>
-            <p><a href="https://github.com/Achyut0617/Resilio" target="_blank" rel="noopener">Code and notebooks</a></p>
+            <p>Llama-3-8B, Phi-3-mini and Mistral-7B, each at FP16, 8-bit and 4-bit, run against 40 clean prompts and 600 drifted variants. The paper measures where quantization and prompt noise stop a model from doing the task.</p>
+            <p><a href="project.html?p=Resilio">Read the AETHER doc</a></p>
           </article>
         </div>
         <div>
           <h2>Toolkit</h2>
           <dl class="kit">
-            <div><dt>Languages</dt><dd>Python, C/C++, CUDA, Java, Rust, TypeScript/JavaScript, SQL</dd></div>
-            <div><dt>ML &amp; AI</dt><dd>PyTorch, scikit-learn, Hugging Face, RAG, Qdrant, Ollama, LLM evaluation</dd></div>
-            <div><dt>Edge &amp; vision</dt><dd>Jetson Orin, TensorRT, ONNX Runtime, OpenVINO, MediaPipe, YOLO, OpenCV</dd></div>
-            <div><dt>Vehicle data</dt><dd>CAN / J1939, telematics, road-load data, fault codes</dd></div>
-            <div><dt>Backend &amp; apps</dt><dd>FastAPI, Spring Boot, Tauri, React Native, PostgreSQL, SQLite</dd></div>
-            <div><dt>Shipping</dt><dd>Docker, GitHub Actions, Linux, Git, cross-platform installers</dd></div>
+            <div><dt>Edge &amp; GPU</dt><dd>Jetson Orin Nano, TensorRT FP16, ONNX, CUDA, OpenVINO, quantization</dd></div>
+            <div><dt>Vision</dt><dd>YOLOv8/11, MediaPipe Pose, OpenCV</dd></div>
+            <div><dt>LLMs &amp; RAG</dt><dd>Hugging Face, Ollama, Qdrant, BGE embeddings, cross-encoders, LLM-as-a-Judge, Gemini</dd></div>
+            <div><dt>ML</dt><dd>PyTorch, scikit-learn, distributed and federated training</dd></div>
+            <div><dt>Languages</dt><dd>Python, C/C++, CUDA, Rust, Java, TypeScript, SQL</dd></div>
+            <div><dt>Shipping</dt><dd>Tauri, FastAPI, Flask, Spring Boot, React, Docker, GitHub Actions</dd></div>
           </dl>
         </div>
       </div>
     </section>
 
-    <section id="contact" class="contact">
+    <section class="block contact" id="contact">
       <div class="wrap">
-        <h2>Hiring for AI, edge or automotive software?</h2>
-        <p class="intro">I graduate in mid-2027 and I'm looking for roles where models meet real hardware. The quickest way to reach me is LinkedIn.</p>
+        <h2>Building AI for real hardware?</h2>
+        <p class="intro">I graduate in 2027 and want to work where models meet devices: edge AI, inference optimization, embedded ML.</p>
         <div class="actions">
           <a class="btn go" href="https://www.linkedin.com/in/achyut-yesare-a5754a31b" target="_blank" rel="noopener">Message me on LinkedIn</a>
           <a class="btn" href="mailto:achyutyesare886@gmail.com">Email me</a>
@@ -542,88 +174,11 @@
   <footer>
     <div class="wrap">
       <span>© 2026 Achyut Yesare · Thane, India</span>
-      <span>Hand-built in HTML, CSS and a little JavaScript</span>
+      <span id="foot-sync">Projects sync from GitHub every 3 hours, and live on each visit.</span>
     </div>
   </footer>
 
-  <script>
-    // Project filter
-    (() => {
-      const buttons = document.querySelectorAll('.filters button');
-      const cards = document.querySelectorAll('.proj');
-      buttons.forEach(b => b.addEventListener('click', () => {
-        buttons.forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
-        const f = b.dataset.f;
-        cards.forEach(c => { c.hidden = !(f === 'all' || c.dataset.k.split(' ').includes(f)); });
-      }));
-    })();
-
-    // Telemetry trace
-    (() => {
-      const cv = document.getElementById('trace');
-      const ctx = cv.getContext('2d');
-      const toggle = document.getElementById('scopeToggle');
-      const r1 = document.getElementById('r1'), r2 = document.getElementById('r2'), r3 = document.getElementById('r3');
-      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-      let w = 0, h = 0, t = 0, running = !reduce, last = 0;
-      const ids = ['0x18FECA00', '0x0CF00400', '0x18FEF100', '0x18FEEE00', '0x18FEF200'];
-
-      function size() {
-        const dpr = Math.min(devicePixelRatio || 1, 2);
-        w = cv.clientWidth; h = cv.clientHeight;
-        cv.width = w * dpr; cv.height = h * dpr;
-        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-      }
-      const speed = x => 0.55 + 0.22 * Math.sin(x * 0.006) + 0.08 * Math.sin(x * 0.031) + 0.03 * Math.sin(x * 0.11);
-      const torque = x => 0.5 + 0.28 * Math.sin(x * 0.009 + 1.3) * Math.cos(x * 0.0021) + 0.06 * Math.sin(x * 0.07);
-      const can = x => (Math.floor(x / 14) * 2654435761 % 97) > 45 ? 1 : 0;
-
-      function line(fn, color, top, span, width, glow) {
-        ctx.beginPath();
-        for (let px = 0; px <= w; px += 2) {
-          const y = top + span * (1 - fn(px + t));
-          px ? ctx.lineTo(px, y) : ctx.moveTo(px, y);
-        }
-        ctx.strokeStyle = color; ctx.lineWidth = width;
-        ctx.shadowColor = color; ctx.shadowBlur = glow;
-        ctx.stroke(); ctx.shadowBlur = 0;
-      }
-      function bus(top) {
-        ctx.beginPath();
-        let prev = null;
-        for (let px = 0; px <= w; px += 2) {
-          const v = can(px + t), y = top + (v ? 0 : 14);
-          if (prev === null) ctx.moveTo(px, y);
-          else { if (v !== prev) ctx.lineTo(px, top + (prev ? 0 : 14)); ctx.lineTo(px, y); }
-          prev = v;
-        }
-        ctx.strokeStyle = '#B79CF0'; ctx.lineWidth = 1.4; ctx.stroke();
-      }
-      function draw() {
-        ctx.clearRect(0, 0, w, h);
-        line(speed, '#F2B544', h * 0.18, h * 0.5, 2.2, 10);
-        line(torque, '#63C7D6', h * 0.25, h * 0.5, 1.6, 6);
-        bus(h - 34);
-        const probe = w * 0.72;
-        ctx.strokeStyle = 'rgba(230,238,242,.25)'; ctx.setLineDash([4, 5]);
-        ctx.beginPath(); ctx.moveTo(probe, 0); ctx.lineTo(probe, h); ctx.stroke(); ctx.setLineDash([]);
-        r1.textContent = Math.round(speed(probe + t) * 110);
-        r2.textContent = Math.round(torque(probe + t) * 2200);
-        r3.textContent = ids[Math.floor((probe + t) / 140) % ids.length];
-      }
-      function loop(ts) {
-        if (running) { t += Math.min(ts - last || 16, 40) * 0.09; draw(); }
-        last = ts; requestAnimationFrame(loop);
-      }
-      toggle.addEventListener('click', () => {
-        running = !running;
-        toggle.textContent = running ? 'Pause trace' : 'Play trace';
-        toggle.setAttribute('aria-pressed', String(!running));
-      });
-      if (reduce) toggle.textContent = 'Play trace';
-      addEventListener('resize', () => { size(); draw(); });
-      size(); draw(); requestAnimationFrame(loop);
-    })();
-  </script>
+  <script src="assets/lab.js" defer></script>
+  <script src="assets/app.js" defer></script>
 </body>
 </html>

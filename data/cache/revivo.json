@@ -1,0 +1,57 @@
+{
+ "hash": "6cef6e7dfc208efb",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "Make a slow Android phone fast again from your laptop.",
+  "summary": "Make a slow Android phone fast again from your laptop. Revivo checks the phone's health, fixes what slows it down, can undo every change, and deep cleans junk files — over USB, with no root and no bootloader unlock.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Python (61.3%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "154",
+    "source": "tree"
+   },
+   {
+    "label": "Test files",
+    "value": "44",
+    "source": "tree"
+   },
+   {
+    "label": "CI",
+    "value": "GitHub Actions",
+    "source": "tree"
+   },
+   {
+    "label": "Dependency files",
+    "value": "app/src-tauri/Cargo.toml, engine/requirements.txt",
+    "source": "manifest"
+   }
+  ],
+  "metrics": [
+   {
+    "label": "",
+    "value": "v1.0.0 installers for Windows, macOS and Linux"
+   }
+  ],
+  "stack": [
+   "Python",
+   "Rust",
+   "JavaScript",
+   "tauri",
+   "serde.workspace",
+   "serde_json.workspace",
+   "revivo-core",
+   "fastapi"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# revivo\n*Make a slow Android phone fast again from your laptop.*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n**Verified facts**\n\n- v1.0.0 installers for Windows, macOS and Linux\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Revivo  Phone Doctor\nMake a slow Android phone fast again from your laptop. Revivo **checks** the phone's health, **fixes**\nwhat slows it down, can **undo** every change, and **deep cleans** junk files — over USB, with no root\nand no bootloader unlock.\n\nWorks on Windows, macOS and Linux, with phones from 12 brand families.\n### The four buttons\n| Button | What it does |\n|---|---|\n| **CHECK** | Storage, RAM, battery (charge, heat, capacity left), heat throttling, animations, removable apps, biggest apps and a score out of 100. Below that, **Advice** lists the problems it found and the best fixes first. Each check is saved as a text report. |\n| **FIX** | A checklist of apps to remove and speed-ups to apply. Recommended items are already ticked. Nothing changes until you confirm. Every change is backed up first. |\n| **UNDO** | Puts back every app and setting FIX changed. |\n| **DEEP CLEAN** | Finds caches, thumbnails, logs and leftovers, shows their sizes and deletes only what you keep ticked. It never touches photos, videos, WhatsApp media, Download, Documents or Music. These deletions can't be undone. |\n| History | The score of every CHECK as a chart, plus storage, free RAM, battery capacity and removable apps over time. |\n| Reports | Every CHECK, FIX, UNDO and DEEP CLEAN is saved. Read them here, **Copy report** to share one, or **Open folder**. |\n\nShortcuts: **Alt+C** CHECK, **Alt+F** FIX, **Alt+U** UNDO, **Alt+D** DEEP CLEAN, **Alt+H** History, **Alt+R** Reports.\n\n**No cable?** Press **Wi-Fi** (Android 11+): on the phone turn on Developer options → **Wireless debugging**, pair once\nwith the 6-digit code, then connect. **Several phones plugged in?** Pick one in the header; it shows each model.\n\n**Safety rules built in:**\n- Only the main user is changed. Work profiles and second spaces are left alone.\n- Calls, SMS, contacts, camera, settings, Play Store, launcher, keyboard and system UI are never offered.\n- An app that another app depends on is never pre-ticked and shows a ⚠.\n### Supported phones\n| Brand family | Status |\n|---|---|\n| Xiaomi / Redmi / POCO (HyperOS, MIUI) | **Tested** on a Redmi Note 11T 5G |\n| Samsung, Oppo / Realme, Vivo / iQOO, OnePlus, Motorola, Google Pixel, Nothing, Tecno / Infinix / itel, Nokia, Lava, Honor | Community lists from UAD-ng; not yet run on a real phone by this project |\n| Anything else | Generic lists only; nothing is pre-ticked |\n### Advice that learns (stays on your computer)\nAfter each CHECK the advisor ranks fixes for the problems it found, each with a one-line reason. After a FIX,\nthe next CHECK measures what actually helped (and shows your score change, e.g. \"+28 since 2 Dec\"), and\n👍 / 👎 on a suggestion tells it what you found useful.\nIt only suggests actions from Revivo's own catalog. It runs offline and stores no phone serial number.\n### Where your data is\nReports, backups (for UNDO), ADB and the advisor's notes are kept in:\n\n- Windows: `%LOCALAPPDATA%\\Revivo`\n- macOS: `~/Library/Application Support/Revivo`\n- Linux: `~/.local/share/revivo`\n\nDelete `.revivo/ai/` in that folder to reset what the advisor learned.\n\nFound a problem, or tried Revivo on a phone that isn't Xiaomi? Please\n[open an issue](https://github.com/Achyut0617/revivo/issues/new/choose) and pick **Phone report**.\n### Not covered\nCamera quality, OS rollback and root-only tweaks. Software can't fix a worn battery; CHECK tells you when it's worn.\n\n## 05 · Architecture\n### Project layout\n```\nrevivo/\n├── app/        Desktop app: Rust + Tauri shell, plain HTML/CSS/JS screens\n├── engine/     Python engine: checks, fixes, undo, deep clean, advisor, local API\n│   └── rulebook/   Brand profiles, app lists, protected list, action catalog (data, not code)\n├── scripts/    Build the engine into one program and smoke-test it\n└── docs/       Status, developer guide, API, design history\n```\n\n- [CHANGELOG.md](CHANGELOG.md): what changed in each version\n- [docs/STATUS.md](docs/STATUS.md): what works and what's still open\n- [docs/DEVELOP.md](docs/DEVELOP.md): running from source, tests, building installers, releasing\n- [docs/API.md](docs/API.md): the engine's local API\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"app\"]\n  n1[\"docs\"]\n  n2[\"engine\"]\n  n3[\"scripts\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n### Install\nDownload the installer for your computer from **[Releases](https://github.com/Achyut0617/revivo/releases)**:\n\n| Computer | File | Notes |\n|---|---|---|\n| Windows 10 / 11 | `Revivo_1.0.0_x64-setup.exe` | Installs for your user only, no admin needed. Windows may warn about an unknown publisher: click **More info → Run anyway**. |\n| macOS 11+ (Apple Silicon) | `Revivo_1.0.0_aarch64.dmg` | Drag Revivo to Applications. First open: right-click → **Open**. |\n| Linux | `.deb` (Ubuntu / Debian) or `.AppImage` (any distro) | `sudo apt install ./Revivo_1.0.0_amd64.deb`, or make the AppImage executable and run it. |\n\nEverything is inside the installer. Python isn't needed.\n### First run\n1. **On the phone:** Settings → About phone → tap **Build number** 7 times (Xiaomi: **OS version**).\n   Then Developer options → **USB debugging** ON (Xiaomi also: **USB debugging (Security settings)**).\n2. **Plug in** with a data cable, set USB to **File transfer**, unlock the phone and tap **Allow**.\n3. **Open Revivo.** If it says ADB isn't installed, click **Get ADB**. Revivo downloads Google's\n   official platform-tools (~7 MB) once.\n4. Press **CHECK**. If something is wrong (the phone is waiting for **Allow**, is offline, or Linux needs USB\n   permissions), the start screen says what to do.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python, Rust, JavaScript, CSS, tauri, serde.workspace, serde_json.workspace, revivo-core, fastapi, uvicorn, httpx, jsonschema |\n| Files | 154 |\n\nRun:\n```bash\nrevivo/\n├── app/        Desktop app: Rust + Tauri shell, plain HTML/CSS/JS screens\n├── engine/     Python engine: checks, fixes, undo, deep clean, advisor, local API\n│   └── rulebook/   Brand profiles, app lists, protected list, action catalog (data, not code)\n├── scripts/    Build the engine into one program and smoke-test it\n└── docs/       Status, developer guide, API, design history\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}
