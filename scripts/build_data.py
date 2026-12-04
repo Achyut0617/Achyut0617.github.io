@@ -651,6 +651,17 @@ def main():
     (DATA / "projects.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     log(f"[done] {len(projects)} projects, {llm_calls} Gemini calls")
     write_summary(out, llm_calls, key_present=bool(key))
+    write_sitemap(out)
+
+
+def write_sitemap(out: dict):
+    site = f"https://{out['user'].lower()}.github.io/"
+    day = out["generated_at"][:10]
+    urls = [site] + [f"{site}project.html?p={p['name']}" for p in out["projects"]]
+    body = "".join(f"  <url><loc>{u}</loc><lastmod>{day}</lastmod></url>\n" for u in urls)
+    (ROOT / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n'
+                                      '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      f"{body}</urlset>\n", encoding="utf-8")
 
 
 def write_summary(out: dict, llm_calls: int, key_present: bool):
