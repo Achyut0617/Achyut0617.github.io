@@ -1,0 +1,22 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    paths-ignore: ["data/**", "sitemap.xml"]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Config is valid JSON
+        run: python -c "import json; json.load(open('config/site-config.json'))"
+      - name: JavaScript parses
+        run: for f in assets/*.js; do node --check "$f"; done
