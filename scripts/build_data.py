@@ -472,6 +472,26 @@ def missing_stages(md: str) -> list:
     return [h for h in AETHER_HEADINGS if h not in found]
 
 
+def numbers_in(text: str) -> set:
+    return {n.replace(",", "") for n in re.findall(r"\d[\d,]*\.?\d*", text or "")}
+
+
+def drop_unsupported_numbers(info: dict, evidence: str) -> dict:
+    """Remove metrics and specs whose numbers do not appear anywhere in the evidence."""
+    known = numbers_in(evidence)
+
+    def ok(item):
+        nums = numbers_in(item.get("value", ""))
+        return all(n.rstrip(".") in known or n.rstrip(".").rstrip("0").rstrip(".") in known for n in nums)
+
+    for key in ("metrics", "specs"):
+        kept = [m for m in info.get(key) or [] if ok(m)]
+        if len(kept) != len(info.get(key) or []):
+            log(f"[guard] dropped {len(info.get(key) or []) - len(kept)} unsupported {key}")
+        info[key] = kept
+    return info
+
+
 def generate_checked(gem, prompt: str, evidence: str) -> dict:
     """Ask Gemini, and ask once more if the AETHER doc skips any of the 15 stages."""
     info = gem.generate(prompt, evidence)
@@ -480,7 +500,7 @@ def generate_checked(gem, prompt: str, evidence: str) -> dict:
         log(f"[gemini] doc missing {len(gaps)} stage(s); asking again")
         info = gem.generate(prompt, evidence + "\n\nYOUR PREVIOUS ANSWER WAS MISSING THESE AETHER STAGES. "
                             "Include every one of the 15 level-2 headings exactly as written:\n" + "\n".join(gaps))
-    return info
+    return drop_unsupported_numbers(info, evidence)
 
 
 def evidence_text(repo, det, facts, llm_cfg) -> str:
