@@ -650,6 +650,24 @@ def main():
     }
     (DATA / "projects.json").write_text(json.dumps(out, indent=1, ensure_ascii=False))
     log(f"[done] {len(projects)} projects, {llm_calls} Gemini calls")
+    write_summary(out, llm_calls, key_present=bool(key))
+
+
+def write_summary(out: dict, llm_calls: int, key_present: bool):
+    """Write a table to the GitHub Actions run page, if running in Actions."""
+    path = os.environ.get("GITHUB_STEP_SUMMARY")
+    if not path:
+        return
+    llm = out["llm"] or ("key set but no usable model" if key_present else "off (no GEMINI_API_KEY secret)")
+    lines = [f"### Portfolio data refresh", "",
+             f"- Projects: **{out['totals']['projects']}** · commits: **{out['totals']['commits']}**",
+             f"- Gemini: **{llm}** · calls this run: **{llm_calls}**", "",
+             "| Project | Category | Commits | Last push | Doc written by |", "|---|---|---|---|---|"]
+    for p in out["projects"]:
+        lines.append(f"| [{p['title']}]({p['url']}) | {p['category']} | {p['commits']} | "
+                     f"{(p['pushed_at'] or '')[:10]} | {p['generated_by']} |")
+    with open(path, "a", encoding="utf-8") as f:
+        f.write("\n".join(lines) + "\n")
 
 
 if __name__ == "__main__":
