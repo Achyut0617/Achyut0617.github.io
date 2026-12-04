@@ -464,6 +464,25 @@ class Gemini:
         raise RuntimeError("unreachable")
 
 
+AETHER_HEADINGS = [s for s, _ in STAGES]
+
+
+def missing_stages(md: str) -> list:
+    found = {re.sub(r"\s+", " ", h.strip()) for h in re.findall(r"^##\s+(.+)$", md or "", re.M)}
+    return [h for h in AETHER_HEADINGS if h not in found]
+
+
+def generate_checked(gem, prompt: str, evidence: str) -> dict:
+    """Ask Gemini, and ask once more if the AETHER doc skips any of the 15 stages."""
+    info = gem.generate(prompt, evidence)
+    gaps = missing_stages(info.get("aether_markdown", ""))
+    if gaps:
+        log(f"[gemini] doc missing {len(gaps)} stage(s); asking again")
+        info = gem.generate(prompt, evidence + "\n\nYOUR PREVIOUS ANSWER WAS MISSING THESE AETHER STAGES. "
+                            "Include every one of the 15 level-2 headings exactly as written:\n" + "\n".join(gaps))
+    return info
+
+
 def evidence_text(repo, det, facts, llm_cfg) -> str:
     meta = {k: repo.get(k) for k in ("name", "description", "stargazers_count", "forks_count",
                                      "created_at", "pushed_at", "topics", "homepage")}
@@ -533,7 +552,7 @@ def main():
             try:
                 if llm_calls:
                     time.sleep(cfg["llm"]["seconds_between_calls"])
-                info = gem.generate(prompt, ev)
+                info = generate_checked(gem, prompt, ev)
                 info["generated_by"] = f"gemini:{gem.model}"
                 llm_calls += 1
             except Exception as e:
