@@ -568,6 +568,9 @@ def main():
         if cached and cached.get("hash") == ev_hash and not args.force_llm and \
                 (cached.get("generated_by") != "readme-mapper" or not gem):
             info = cached["info"]
+        elif gem and llm_calls >= cfg["llm"].get("max_calls_per_run", 20):
+            log(f"[gemini] call budget reached; {name} keeps its previous doc until the next run")
+            info = cached["info"] if cached else None
         elif gem:
             try:
                 if llm_calls:

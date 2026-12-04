@@ -103,7 +103,8 @@
     "max_readme_chars": 40000,
     "max_tree_paths": 400,
     "seconds_between_calls": 8,
-    "regenerate_only_when_repo_changes": true
+    "regenerate_only_when_repo_changes": true,
+    "max_calls_per_run": 20
   },
   "pinned": {
     "_comment": "Verified card fields. These override the LLM on the card; the LLM still writes the AETHER doc.",
