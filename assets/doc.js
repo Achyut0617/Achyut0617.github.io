@@ -52,8 +52,27 @@
 
   // Stage navigation
   const heads = [...doc.querySelectorAll('h2')];
-  heads.forEach((h, i) => { h.id = 'stage-' + (i + 1); });
-  $('toc').innerHTML = '<p>AETHER stages</p>' + heads.map(h => `<a href="#${h.id}">${esc(h.textContent)}</a>`).join('');
+  heads.forEach((h, i) => {
+    h.id = 'stage-' + (i + 1);
+    const a = document.createElement('a');
+    a.href = '#' + h.id; a.className = 'anchor'; a.textContent = '#';
+    a.setAttribute('aria-label', 'Copy link to this stage');
+    a.addEventListener('click', () => navigator.clipboard?.writeText(location.href.split('#')[0] + '#' + h.id));
+    h.appendChild(a);
+  });
+
+  // Reading progress
+  const bar = document.createElement('div');
+  bar.className = 'progress'; bar.setAttribute('aria-hidden', 'true');
+  document.body.appendChild(bar);
+  const onScroll = () => {
+    const r = doc.getBoundingClientRect();
+    const done = Math.min(1, Math.max(0, -r.top / Math.max(1, r.height - innerHeight)));
+    bar.style.transform = `scaleX(${done})`;
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+  if (location.hash) document.querySelector(location.hash)?.scrollIntoView();
+  $('toc').innerHTML = '<p>AETHER stages</p>' + heads.map(h => `<a href="#${h.id}">${esc(h.textContent.replace(/#$/, ''))}</a>`).join('');
   const links = [...$('toc').querySelectorAll('a')];
   const io = new IntersectionObserver(entries => entries.forEach(e => {
     if (e.isIntersecting) links.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
