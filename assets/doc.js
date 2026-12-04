@@ -22,7 +22,9 @@
   $('doc-tagline').textContent = p.tagline || '';
   $('doc-links').innerHTML = `<a class="btn small" href="${esc(p.url)}" target="_blank" rel="noopener">Code on GitHub</a>` +
     (p.homepage ? `<a class="btn small" href="${esc(p.homepage)}" target="_blank" rel="noopener">Live</a>` : '') +
-    (p.release ? `<a class="btn small" href="${esc(p.release.url)}" target="_blank" rel="noopener">Release ${esc(p.release.tag)}</a>` : '');
+    (p.release ? `<a class="btn small" href="${esc(p.release.url)}" target="_blank" rel="noopener">Release ${esc(p.release.tag)}</a>` : '') +
+    `<button type="button" class="btn small" id="print">Save as PDF</button>`;
+  $('print').addEventListener('click', () => print());
   const specs = [...(p.metrics || []).map(m => ({ label: m.label, value: m.value })), ...(p.specs || [])];
   if (p.hardware) specs.push({ label: 'Runs on', value: p.hardware });
   $('doc-specs').innerHTML = specs.map(s => `<div><dt>${esc(s.label)}</dt><dd>${esc(s.value)}</dd></div>`).join('');

@@ -246,3 +246,18 @@ footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; g
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+/* print: AETHER docs export cleanly to PDF */
+@media print {
+  :root { --panel: #fff; --panel-2: #fff; --ink: #111; --dim: #444; --faint: #666; --rule: #ccc; }
+  body { background: #fff; color: #111; font-size: 11pt; }
+  nav.top, .toc, footer, .skip, .progress, .doc-head .back, .doc-head .actions, .prose h2 .anchor { display: none !important; }
+  .doc-layout { display: block; padding: 0; }
+  .doc-head { padding-top: 0; }
+  .prose { max-width: none; }
+  .prose p, .prose li { color: #111; font-size: 11pt; }
+  .prose h2 { break-after: avoid; border-top-color: #ccc; }
+  .prose pre, .prose table, .prose .mermaid, .doc-specs div { break-inside: avoid; }
+  .prose pre { background: #f5f5f5; }
+  a { color: #111; }
+}
