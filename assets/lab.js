@@ -158,6 +158,18 @@
     vx = nx - px; vy = ny - py; px = nx; py = ny; lastInput = performance.now();
     if (reduce) draw();
   }
+  // Keyboard: arrow keys move the input point, so the lab works without a mouse.
+  cv.tabIndex = 0;
+  cv.setAttribute('role', 'application');
+  cv.setAttribute('aria-label', 'Neural network input. Use arrow keys to move the input point.');
+  cv.addEventListener('keydown', e => {
+    const d = { ArrowLeft: [-0.05, 0], ArrowRight: [0.05, 0], ArrowUp: [0, -0.05], ArrowDown: [0, 0.05] }[e.key];
+    if (!d) return;
+    e.preventDefault();
+    const nx = Math.max(0, Math.min(1, px + d[0])), ny = Math.max(0, Math.min(1, py + d[1]));
+    vx = nx - px; vy = ny - py; px = nx; py = ny; lastInput = performance.now();
+    if (reduce) draw();
+  });
   cv.addEventListener('pointermove', point);
   cv.addEventListener('pointerdown', e => { cv.setPointerCapture(e.pointerId); point(e); });
 
