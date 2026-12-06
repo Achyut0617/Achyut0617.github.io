@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T11:55:54+00:00",
+ "generated_at": "2026-12-06T20:32:38+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,66 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 415,
+  "commits": 425,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "rehab-motion-evaluator",
+   "message": "test: geometry checks for joint angles, including degenerate points",
+   "date": "2026-12-06T17:04:44Z",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/ccd323c37f09a3520e0347d3407cb3b13119e2ab",
+   "sha": "ccd323c"
+  },
+  {
+   "repo": "rehab-motion-evaluator",
+   "message": "test: cover rep summaries, fatigue, symmetry and flex-direction target rules",
+   "date": "2026-12-06T17:04:38Z",
+   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/17e19b6373ed157af9f821b1cf239bd5877cb8c2",
+   "sha": "17e19b6"
+  },
+  {
+   "repo": "StealthLedger-v1",
+   "message": "ci: move frontend workflow into .github/workflows so it runs, build only",
+   "date": "2026-12-06T17:01:04Z",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/6d7057121c91d4280e42a64aa9db9eae03cf0796",
+   "sha": "6d70571"
+  },
+  {
+   "repo": "StealthLedger-v1",
+   "message": "build: commit package-lock.json, ignore node_modules and dist",
+   "date": "2026-12-06T17:01:04Z",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/a718a65de7b3aecff0df86a4062bba850c26be2e",
+   "sha": "a718a65"
+  },
+  {
+   "repo": "StealthLedger-v1",
+   "message": "fix(ui): remove stray closing brace that broke the build in 18 components",
+   "date": "2026-12-06T17:01:04Z",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/0a5d84f36bf7af8c004dcc6f5da2286265256fe0",
+   "sha": "0a5d84f"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "docs: CI badge, test install line and a tests/README",
+   "date": "2026-12-06T16:59:37Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/c691da98d0e4036774a3d062f5969e0c1b4b24d1",
+   "sha": "c691da9"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "ci: run unit tests on push and pull request",
+   "date": "2026-12-06T16:59:26Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/d592225da50898ca8078303c2bb9be003dd40e90",
+   "sha": "d592225"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "test(chunker): offline unit tests for sizes, metadata, hashing and JSON export",
+   "date": "2026-12-06T16:59:21Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/9e783127cb8ad4eef42732e4a74396332bfe34a6",
+   "sha": "9e78312"
+  },
   {
    "repo": "revivo",
    "message": "docs: CHANGELOG and STATUS for connection and history work",
@@ -60,62 +116,6 @@
    "date": "2026-11-29T12:58:35Z",
    "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
    "sha": "0153b49"
-  },
-  {
-   "repo": "spring-boot-learning",
-   "message": "README: backend reads DB_PASSWORD from the environment",
-   "date": "2026-11-29T12:54:18Z",
-   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/ba02035ddeb0d29e2b8b8b77d9ce107b2508b55b",
-   "sha": "ba02035"
-  },
-  {
-   "repo": "spring-boot-learning",
-   "message": "Organise merged projects: root README, shared .gitignore, drop build output, fix missing AuthResponse import in finance",
-   "date": "2026-11-29T12:52:35Z",
-   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/3a8c05d5211405562e37a1628d199adc3ead8fb8",
-   "sha": "3a8c05d"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "T1.6: run steps in subfolders as (cd dir && cmd) and pytest from the app folder",
-   "date": "2026-11-28T16:45:40Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/326620bafb3867be0aaa389d6f429070dd81ac1b",
-   "sha": "326620b"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "T1.6 done: write_docs also writes TUTORIAL.md, linked from the generated README",
-   "date": "2026-11-28T16:45:34Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/4ac2347de4208816c744c6af24d8fda58c54fe74",
-   "sha": "4ac2347"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "T1.6: render TUTORIAL.md - clone, install, configure, run, test, guided code read (2h)",
-   "date": "2026-11-28T16:45:01Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/0dea35fcc5fcbc98a66acc308ee1b44f71bbf1d0",
-   "sha": "0dea35f"
-  },
-  {
-   "repo": "rehab-motion-evaluator",
-   "message": "fix(ci): add project root to pytest pythonpath and update actions to Node 24 versions",
-   "date": "2026-11-26T15:34:00Z",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/243785b4110b564d137ff1622e00fbe1fc2ff9d0",
-   "sha": "243785b"
-  },
-  {
-   "repo": "rehab-motion-evaluator",
-   "message": "docs: add changelog for v1.0.0",
-   "date": "2026-11-26T15:33:08Z",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/4858459ab5bd37296c68e927a098aaef10b09ea4",
-   "sha": "4858459"
-  },
-  {
-   "repo": "rehab-motion-evaluator",
-   "message": "docs: overhaul README with badges, architecture diagram, structure and API reference",
-   "date": "2026-11-26T15:33:08Z",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/812bf1242b855c1f9d414d8e5a7b31e405e78de6",
-   "sha": "812bf12"
   }
  ],
  "projects": [
@@ -334,19 +334,19 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 74.3
+     "pct": 74.9
     },
     {
      "name": "JavaScript",
-     "pct": 13.5
+     "pct": 13.2
     },
     {
      "name": "HTML",
-     "pct": 6.6
+     "pct": 6.4
     },
     {
      "name": "CSS",
-     "pct": 4.5
+     "pct": 4.4
     },
     {
      "name": "Shell",
@@ -355,8 +355,8 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 14,
-   "files": 59,
+   "commits": 16,
+   "files": 61,
    "release": {
     "tag": "v1.0.0",
     "name": "v1.0.0",
@@ -364,25 +364,25 @@
     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/releases/tag/v1.0.0"
    },
    "created_at": "2026-11-26T15:29:49Z",
-   "pushed_at": "2026-11-26T15:38:43Z",
+   "pushed_at": "2026-12-06T17:04:47Z",
    "recent_commits": [
+    {
+     "message": "test: geometry checks for joint angles, including degenerate points",
+     "date": "2026-12-06T17:04:44Z",
+     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/ccd323c37f09a3520e0347d3407cb3b13119e2ab",
+     "sha": "ccd323c"
+    },
+    {
+     "message": "test: cover rep summaries, fatigue, symmetry and flex-direction target rules",
+     "date": "2026-12-06T17:04:38Z",
+     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/17e19b6373ed157af9f821b1cf239bd5877cb8c2",
+     "sha": "17e19b6"
+    },
     {
      "message": "fix(ci): add project root to pytest pythonpath and update actions to Node 24 versions",
      "date": "2026-11-26T15:34:00Z",
      "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/243785b4110b564d137ff1622e00fbe1fc2ff9d0",
      "sha": "243785b"
-    },
-    {
-     "message": "docs: add changelog for v1.0.0",
-     "date": "2026-11-26T15:33:08Z",
-     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/4858459ab5bd37296c68e927a098aaef10b09ea4",
-     "sha": "4858459"
-    },
-    {
-     "message": "docs: overhaul README with badges, architecture diagram, structure and API reference",
-     "date": "2026-11-26T15:33:08Z",
-     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/812bf1242b855c1f9d414d8e5a7b31e405e78de6",
-     "sha": "812bf12"
     }
    ],
    "doc": "data/docs/rehab-motion-evaluator.md",
@@ -794,32 +794,133 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 90,
-   "files": 43,
+   "commits": 95,
+   "files": 47,
    "release": null,
    "created_at": "2025-11-19T19:00:13Z",
-   "pushed_at": "2026-11-12T11:33:57Z",
+   "pushed_at": "2026-12-06T16:59:39Z",
    "recent_commits": [
     {
-     "message": "Create .env.example",
-     "date": "2026-11-12T11:33:57Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/a2548b4c4cd79ae986e353f5635cfaa6ffb29423",
-     "sha": "a2548b4"
+     "message": "docs: CI badge, test install line and a tests/README",
+     "date": "2026-12-06T16:59:37Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/c691da98d0e4036774a3d062f5969e0c1b4b24d1",
+     "sha": "c691da9"
     },
     {
-     "message": "Add .gitignore file for Python project",
-     "date": "2026-11-12T11:33:34Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/b9a9f47cf3c0ec2bb015d16b594db66d51e2c464",
-     "sha": "b9a9f47"
+     "message": "ci: run unit tests on push and pull request",
+     "date": "2026-12-06T16:59:26Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/d592225da50898ca8078303c2bb9be003dd40e90",
+     "sha": "d592225"
     },
     {
-     "message": "Create pyproject.toml for smartscholar project",
-     "date": "2026-11-12T11:26:57Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/6795a9bdec38a8d2b0ae7fe77f32267a768b90e6",
-     "sha": "6795a9b"
+     "message": "test(chunker): offline unit tests for sizes, metadata, hashing and JSON export",
+     "date": "2026-12-06T16:59:21Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/9e783127cb8ad4eef42732e4a74396332bfe34a6",
+     "sha": "9e78312"
     }
    ],
    "doc": "data/docs/Smartscholar.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "StealthLedger-v1",
+   "title": "StealthLedger",
+   "url": "https://github.com/Achyut0617/StealthLedger-v1",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "security",
+   "tagline": "Hides data inside images and chains every record in a tamper-evident SQLite ledger.",
+   "summary": "Structured data is serialized to JSON and embedded into JPEG or BMP images with Steghide. Each resulting image is stored as a SHA-256 hash-linked block, so an altered payload or broken link is detected on read.",
+   "problem": "",
+   "pipeline": [
+    "JSON payload",
+    "Steghide + passphrase",
+    "Stego image bytes",
+    "SHA-256 linked block",
+    "SQLite ledger"
+   ],
+   "specs": [
+    {
+     "label": "Formats",
+     "value": "JPEG, BMP",
+     "source": "verified"
+    },
+    {
+     "label": "Integrity",
+     "value": "Per-ledger SHA-256 hash chain; detects altered payloads and broken links",
+     "source": "verified"
+    },
+    {
+     "label": "Access check",
+     "value": "Salted scrypt passcode verifier",
+     "source": "verified"
+    },
+    {
+     "label": "Hardening",
+     "value": "Parameterized SQL; no pickle deserialization",
+     "source": "verified"
+    },
+    {
+     "label": "Quality",
+     "value": "Unit tests, dataset benchmarks, GitHub Actions CI",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "Steghide",
+    "SQLite",
+    "scrypt",
+    "bcrypt",
+    "Vite"
+   ],
+   "hardware": null,
+   "status": "prototype",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 54.1
+    },
+    {
+     "name": "JavaScript",
+     "pct": 45.2
+    },
+    {
+     "name": "HTML",
+     "pct": 0.7
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 11,
+   "files": 70,
+   "release": null,
+   "created_at": "2026-11-03T18:09:10Z",
+   "pushed_at": "2026-12-06T17:01:07Z",
+   "recent_commits": [
+    {
+     "message": "ci: move frontend workflow into .github/workflows so it runs, build only",
+     "date": "2026-12-06T17:01:04Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/6d7057121c91d4280e42a64aa9db9eae03cf0796",
+     "sha": "6d70571"
+    },
+    {
+     "message": "build: commit package-lock.json, ignore node_modules and dist",
+     "date": "2026-12-06T17:01:04Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/a718a65de7b3aecff0df86a4062bba850c26be2e",
+     "sha": "a718a65"
+    },
+    {
+     "message": "fix(ui): remove stray closing brace that broke the build in 18 components",
+     "date": "2026-12-06T17:01:04Z",
+     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/0a5d84f36bf7af8c004dcc6f5da2286265256fe0",
+     "sha": "0a5d84f"
+    }
+   ],
+   "doc": "data/docs/StealthLedger-v1.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -1120,107 +1221,6 @@
     }
    ],
    "doc": "data/docs/clawbot_agent.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "StealthLedger-v1",
-   "title": "StealthLedger",
-   "url": "https://github.com/Achyut0617/StealthLedger-v1",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "security",
-   "tagline": "Hides data inside images and chains every record in a tamper-evident SQLite ledger.",
-   "summary": "Structured data is serialized to JSON and embedded into JPEG or BMP images with Steghide. Each resulting image is stored as a SHA-256 hash-linked block, so an altered payload or broken link is detected on read.",
-   "problem": "",
-   "pipeline": [
-    "JSON payload",
-    "Steghide + passphrase",
-    "Stego image bytes",
-    "SHA-256 linked block",
-    "SQLite ledger"
-   ],
-   "specs": [
-    {
-     "label": "Formats",
-     "value": "JPEG, BMP",
-     "source": "verified"
-    },
-    {
-     "label": "Integrity",
-     "value": "Per-ledger SHA-256 hash chain; detects altered payloads and broken links",
-     "source": "verified"
-    },
-    {
-     "label": "Access check",
-     "value": "Salted scrypt passcode verifier",
-     "source": "verified"
-    },
-    {
-     "label": "Hardening",
-     "value": "Parameterized SQL; no pickle deserialization",
-     "source": "verified"
-    },
-    {
-     "label": "Quality",
-     "value": "Unit tests, dataset benchmarks, GitHub Actions CI",
-     "source": "verified"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "Steghide",
-    "SQLite",
-    "scrypt",
-    "bcrypt",
-    "Vite"
-   ],
-   "hardware": null,
-   "status": "prototype",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 54.1
-    },
-    {
-     "name": "JavaScript",
-     "pct": 45.2
-    },
-    {
-     "name": "HTML",
-     "pct": 0.7
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 8,
-   "files": 69,
-   "release": null,
-   "created_at": "2026-11-03T18:09:10Z",
-   "pushed_at": "2026-11-03T18:28:32Z",
-   "recent_commits": [
-    {
-     "message": "feat: upgrade StealthLedger security and blockchain architecture",
-     "date": "2026-11-03T18:26:11Z",
-     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/4e7ddba2090fc504ecb4a3a8d90632c314b31f85",
-     "sha": "4e7ddba"
-    },
-    {
-     "message": "Delete StealthLedger-React-Finance-UI directory",
-     "date": "2026-11-03T18:25:02Z",
-     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/0596c339c5372bc979dfb6108625fa18d4d5bffd",
-     "sha": "0596c33"
-    },
-    {
-     "message": "Delete src directory",
-     "date": "2026-11-03T18:24:28Z",
-     "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/8be000a6f11d71ff92269ea68986e5819c28c2cd",
-     "sha": "8be000a"
-    }
-   ],
-   "doc": "data/docs/StealthLedger-v1.md",
    "generated_by": "readme-mapper"
   },
   {

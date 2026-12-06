@@ -1,6 +1,6 @@
 # StealthLedger-v1
 *Privacy-focused personal finance and expense tracking application with automated transaction capture,…*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -242,8 +242,8 @@ _Not covered in the README yet._
 | Item | Value |
 |---|---|
 | Stack | Python, JavaScript, HTML, Pillow, lucide-react, react, react-dom, recharts |
-| Files | 69 |
-| Commits | 8 |
+| Files | 70 |
+| Commits | 11 |
 
 Run:
 ```bash

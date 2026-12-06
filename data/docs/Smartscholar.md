@@ -1,6 +1,6 @@
 # Smartscholar
 *Document-grounded RAG study assistant: index your PDF, DOCX and TXT files locally with Qdrant and BGE…*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -88,6 +88,7 @@ flowchart LR
   n3["models"]
   n4["scripts"]
   n5["src"]
+  n6["tests"]
 ```
 Top-level folders of the repository.
 
@@ -111,11 +112,11 @@ Start Ollama before querying (`ollama serve` if it is not already running as a s
 `data/datasets/query_classifier_dataset.csv` has 999 rows with the columns `query` and `category`. The category counts are: conceptual 266, technical 235, explanatory 223, general 160, factual 115. The origin and license of the data are not documented.
 ### Testing
 ```bash
-pip install pytest
+pip install pytest langchain-text-splitters tiktoken
 pytest
 ```
 
-The unit tests run without Qdrant, Ollama or downloaded models. Integration tests do not exist yet. See [tests/README.md](tests/README.md).
+The unit tests run without Qdrant, Ollama or downloaded models. They cover the chunker and run in GitHub Actions on every push. Integration tests do not exist yet. See [tests/README.md](tests/README.md).
 
 ## 10 · Applications
 ### Implemented features
@@ -152,8 +153,8 @@ Enable and test the query classifier, or remove it. Add integration tests for Qd
 | Item | Value |
 |---|---|
 | Stack | Python, PyMuPDF, python-docx, langchain-text-splitters, tiktoken, sentence-transformers, numpy, qdrant-client, torch |
-| Files | 43 |
-| Commits | 90 |
+| Files | 47 |
+| Commits | 95 |
 
 Run:
 ```bash

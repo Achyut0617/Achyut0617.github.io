@@ -1,6 +1,6 @@
 # rehab-motion-evaluator
 *Real-time rehab exercise motion evaluator using pose estimation (MediaPipe/YOLOv8-pose) on Jetson Orin Nano*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -165,8 +165,8 @@ _Not covered in the README yet._
 | Item | Value |
 |---|---|
 | Stack | Python, JavaScript, HTML, CSS, Flask, numpy, opencv-python, mediapipe, ultralytics, python-dotenv, pytest |
-| Files | 59 |
-| Commits | 14 |
+| Files | 61 |
+| Commits | 16 |
 
 Run:
 ```bash
