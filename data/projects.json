@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T20:32:38+00:00",
+ "generated_at": "2026-12-07T13:28:09+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 425,
+  "commits": 440,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "showcase-studio",
+   "message": "CI: test on Python 3.13 too and cancel runs superseded by a newer push",
+   "date": "2026-12-07T07:50:26Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/f164543bf3bcd15defb5bc0b9aa1ab9b560c749b",
+   "sha": "f164543"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "sandbox: point pip, npm and XDG caches at /tmp for the read-only root",
+   "date": "2026-12-07T07:50:15Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/3e7242f5b5d6d9e4f8dcf9f44c6dffa6aea04ee6",
+   "sha": "3e7242f"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "cli: status shows whether the job is approved, by whom and when",
+   "date": "2026-12-07T07:50:04Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/96e992d1d1a51449b3d05749644ecbfa2e5306f2",
+   "sha": "96e992d"
+  },
   {
    "repo": "rehab-motion-evaluator",
    "message": "test: geometry checks for joint angles, including degenerate points",
@@ -95,27 +116,6 @@
    "date": "2026-12-03T05:05:45Z",
    "url": "https://github.com/Achyut0617/revivo/commit/737798429c03b31193532f84e653c0dee20f8b1d",
    "sha": "7377984"
-  },
-  {
-   "repo": "revivo",
-   "message": "docs: API and README for phone choice, Wi-Fi, History, progress",
-   "date": "2026-12-03T05:05:10Z",
-   "url": "https://github.com/Achyut0617/revivo/commit/4c711e25ad6dc2fefb6ed80d0a179501f68d545d",
-   "sha": "4c711e2"
-  },
-  {
-   "repo": "revivo",
-   "message": "feat(desktop): start screen help that matches the phone's state",
-   "date": "2026-12-03T05:04:53Z",
-   "url": "https://github.com/Achyut0617/revivo/commit/8a2d279928d57aeb8d8052cedff784609c45f263",
-   "sha": "8a2d279"
-  },
-  {
-   "repo": "spring-boot-learning",
-   "message": "README: list the environment variables each project needs",
-   "date": "2026-11-29T12:58:35Z",
-   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
-   "sha": "0153b49"
   }
  ],
  "projects": [
@@ -676,34 +676,38 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 99.7
+     "pct": 99.5
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 57,
+   "commits": 72,
    "files": 40,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-11-28T16:45:41Z",
+   "pushed_at": "2026-12-07T07:50:32Z",
    "recent_commits": [
     {
-     "message": "T1.6: run steps in subfolders as (cd dir && cmd) and pytest from the app folder",
-     "date": "2026-11-28T16:45:40Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/326620bafb3867be0aaa389d6f429070dd81ac1b",
-     "sha": "326620b"
+     "message": "CI: test on Python 3.13 too and cancel runs superseded by a newer push",
+     "date": "2026-12-07T07:50:26Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/f164543bf3bcd15defb5bc0b9aa1ab9b560c749b",
+     "sha": "f164543"
     },
     {
-     "message": "T1.6 done: write_docs also writes TUTORIAL.md, linked from the generated README",
-     "date": "2026-11-28T16:45:34Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/4ac2347de4208816c744c6af24d8fda58c54fe74",
-     "sha": "4ac2347"
+     "message": "sandbox: point pip, npm and XDG caches at /tmp for the read-only root",
+     "date": "2026-12-07T07:50:15Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/3e7242f5b5d6d9e4f8dcf9f44c6dffa6aea04ee6",
+     "sha": "3e7242f"
     },
     {
-     "message": "T1.6: render TUTORIAL.md - clone, install, configure, run, test, guided code read (2h)",
-     "date": "2026-11-28T16:45:01Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/0dea35fcc5fcbc98a66acc308ee1b44f71bbf1d0",
-     "sha": "0dea35f"
+     "message": "cli: status shows whether the job is approved, by whom and when",
+     "date": "2026-12-07T07:50:04Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/96e992d1d1a51449b3d05749644ecbfa2e5306f2",
+     "sha": "96e992d"
     }
    ],
    "doc": "data/docs/showcase-studio.md",

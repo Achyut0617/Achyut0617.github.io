@@ -1,6 +1,6 @@
 # showcase-studio
 *Hybrid multi-agent system that turns any codebase into docs, a tutorial and a narrated demo video.*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -87,7 +87,8 @@ showcase list                                               # every job and wher
 showcase --version
 ```
 
-`status` prints the job's source, each stage's state and how long each finished stage took.
+Jobs go to `./jobs` unless `--jobs-dir` or the `SHOWCASE_JOBS_DIR` environment variable
+says otherwise. `status` prints the job's source, each stage's state and how long each finished stage took.
 
 Build the sandbox image (untrusted projects only ever run inside it, with no network,
 no capabilities and a read-only root filesystem):
@@ -122,9 +123,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Python |
+| Stack | Python, Dockerfile |
 | Files | 40 |
-| Commits | 57 |
+| Commits | 72 |
 
 Run:
 ```bash
