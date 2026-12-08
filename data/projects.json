@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T04:24:55+00:00",
+ "generated_at": "2026-12-08T18:28:40+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 440,
+  "commits": 455,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "CI: test on Python 3.13 too and cancel runs superseded by a newer push",
-   "date": "2026-12-07T07:50:26Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/f164543bf3bcd15defb5bc0b9aa1ab9b560c749b",
-   "sha": "f164543"
+   "message": "docs: README covers --until, reset, status --json, stages and sandbox env/tmp",
+   "date": "2026-12-08T15:38:31Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/81bfc50f730d983fea3639a4edf938909447d6e9",
+   "sha": "81bfc50"
   },
   {
    "repo": "showcase-studio",
-   "message": "sandbox: point pip, npm and XDG caches at /tmp for the read-only root",
-   "date": "2026-12-07T07:50:15Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/3e7242f5b5d6d9e4f8dcf9f44c6dffa6aea04ee6",
-   "sha": "3e7242f"
+   "message": "cli: list shows each job's total time and whether it is approved",
+   "date": "2026-12-08T15:38:21Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/9ee4677821446bb0a98955c2e55fa75be9a6d0c0",
+   "sha": "9ee4677"
   },
   {
    "repo": "showcase-studio",
-   "message": "cli: status shows whether the job is approved, by whom and when",
-   "date": "2026-12-07T07:50:04Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/96e992d1d1a51449b3d05749644ecbfa2e5306f2",
-   "sha": "96e992d"
+   "message": "cli: showcase stages shows the pipeline order and which agents are built",
+   "date": "2026-12-08T15:38:11Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/b44f64246f923ecbfe4b2212196747fca396e987",
+   "sha": "b44f642"
   },
   {
    "repo": "rehab-motion-evaluator",
@@ -677,37 +677,33 @@
     {
      "name": "Python",
      "pct": 99.5
-    },
-    {
-     "name": "Dockerfile",
-     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 72,
+   "commits": 87,
    "files": 40,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-07T07:50:32Z",
+   "pushed_at": "2026-12-08T15:38:36Z",
    "recent_commits": [
     {
-     "message": "CI: test on Python 3.13 too and cancel runs superseded by a newer push",
-     "date": "2026-12-07T07:50:26Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/f164543bf3bcd15defb5bc0b9aa1ab9b560c749b",
-     "sha": "f164543"
+     "message": "docs: README covers --until, reset, status --json, stages and sandbox env/tmp",
+     "date": "2026-12-08T15:38:31Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/81bfc50f730d983fea3639a4edf938909447d6e9",
+     "sha": "81bfc50"
     },
     {
-     "message": "sandbox: point pip, npm and XDG caches at /tmp for the read-only root",
-     "date": "2026-12-07T07:50:15Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/3e7242f5b5d6d9e4f8dcf9f44c6dffa6aea04ee6",
-     "sha": "3e7242f"
+     "message": "cli: list shows each job's total time and whether it is approved",
+     "date": "2026-12-08T15:38:21Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/9ee4677821446bb0a98955c2e55fa75be9a6d0c0",
+     "sha": "9ee4677"
     },
     {
-     "message": "cli: status shows whether the job is approved, by whom and when",
-     "date": "2026-12-07T07:50:04Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/96e992d1d1a51449b3d05749644ecbfa2e5306f2",
-     "sha": "96e992d"
+     "message": "cli: showcase stages shows the pipeline order and which agents are built",
+     "date": "2026-12-08T15:38:11Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/b44f64246f923ecbfe4b2212196747fca396e987",
+     "sha": "b44f642"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
