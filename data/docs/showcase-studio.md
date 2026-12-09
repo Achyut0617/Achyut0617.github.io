@@ -41,7 +41,21 @@ in the author's own (cloned) voice — published only after the author approves 
 > folder tree, Mermaid dependency graph, install/run/test steps that cite their manifest,
 > env var names from `.env.example`, and a guided read of the code in the order it runs.
 > Anything only the LLM brief could say is left as a visible `TODO (author)`. Every other
-> agent is still a stub.
+> agent is still a stub. **Voice capture** (`showcase voice`) takes a speaker from a reading
+> script with a consent line to a checked, consented dataset ready for the voice clone.
+### Voice capture
+Records the samples the voice clone learns from. It works on a phone in a noisy room:
+it tells you which takes to keep and which to record again, and builds the dataset.
+
+```bash
+### 1. start a session script.md to read, line 1  your consent
+showcase voice new --name "Achyut Yesare" --project Revivo --project NearbyConnect
+### 2. record takes into .../takes/ - WAV or straight from the phone (.m4a .mp3 .opus .amr ...)
+showcase voice check   voice-samples/achyut-yesare-<date>-part1/takes   # GOOD / USABLE / REDO
+showcase voice consent voice-samples/achyut-yesare-<date>-part1/takes/take-01.m4a
+### 3. optional
+showcase voice clean   voice-samples/achyut-yesare-<date>-part1/takes   # remove noise and hum
+showcase voice split   voice-samples/achyut-yesare-<date>-part1/takes   # 3-15 s clips
 ### Commit convention
 Commit messages start with the tracker ID so progress updates itself every night:
 
@@ -57,7 +71,27 @@ Commit messages start with the tracker ID so progress updates itself every night
 - Voice sample guide: [`docs/voice-recording-guide.md`](docs/voice-recording-guide.md)
 
 ## 05 · Architecture
-_Not covered in the README yet._
+### Folder structure
+```
+showcase-studio/
+├── src/showcase/
+│   ├── cli.py              the `showcase` command
+│   ├── core/               the backbone: job folder, stage order, orchestrator, LLM interface
+│   ├── agents/             one folder per pipeline agent
+│   │   ├── analyzer/       stage `analyze`: file tree, code map, brief
+│   │   ├── docs/           stage `write_docs`: README, SETUP, ARCHITECTURE, TUTORIAL
+│   │   └── runner/         stage `run`: the locked-down Docker sandbox
+│   └── voice_capture/      record clean voice samples: script, quality check, noise cleaning
+├── tests/                  same folders as src/showcase, one test file per module
+├── sandbox/Dockerfile      image that untrusted projects run inside
+├── Dockerfile              image of the app itself
+├── docker-compose.yml      build and run the app with one command
+├── Makefile                short names for common commands (`make help`)
+├── .env.example            settings you can change
+└── docs/                   design, plans and guides
+```
+
+New agents go in `agents/<name>/` and are switched on in `core/stages.py`.
 
 ## 06 · Mathematics & key formulas
 _Not covered in the README yet._
@@ -75,8 +109,10 @@ flowchart LR
 
 ## 08 · Implementation
 ### Quick start
+With Python 3.11 or newer:
+
 ```bash
-pip install -e .[dev]
+pip install -e .[dev,fast]        # or: make install
 
 showcase run https://github.com/Achyut0617/NearbyConnect   # walks all stages, stops before publish
 showcase status jobs/nearbyconnect-<timestamp>
@@ -111,9 +147,35 @@ stage names explicitly are passed in, and `/tmp` is a size-limited tmpfs, 512m b
 ```bash
 docker build -t showcase-sandbox:base sandbox/
 ```
+### Run it with Docker (no Python needed)
+```bash
+make docker                                                  # builds the app + sandbox images
+docker compose run --rm showcase run https://github.com/Achyut0617/NearbyConnect
+docker compose run --rm showcase list
+```
+
+Jobs land in `./jobs` and voice sessions in `./voice-samples` on your machine.
 
 ## 09 · Experiments & results
-_Not covered in the README yet._
+### 5. the dataset for the cloning tool (consented sessions only)
+showcase voice export --out voice-dataset              # wavs/ + manifest.csv
+```
+
+| Command | What it does |
+| --- | --- |
+| `voice new` | Reading script: consent first, then narration, technical words, numbers, moods and "just talk" prompts. `--lang hi` / `--lang mr` for Hindi or Marathi, `--part N` for new lines. |
+| `voice check` | Rates each take and says why: noise, 50/60 Hz hum, clipping, too quiet, DC offset, too short, low sample rate. `--json` for scripts. |
+| `voice consent` | Marks the take holding the consent line; stores its SHA-256 so it can't be swapped. |
+| `voice clean` | DeepFilterNet noise removal, then re-checks (`pip install -e .[voice-clean]`, about 1 GB). Voices over voices, echo and clipping still need a re-take. |
+| `voice split` | Cuts takes at natural pauses into clips of `--min` 3 to `--max` 15 seconds. |
+| `voice status` | Usable minutes per speaker against the 30-minute goal, and the next step. |
+| `voice export` | Copies usable clips into one folder with `manifest.csv`. Sessions without confirmed consent are skipped. |
+
+- Phone formats need `ffmpeg` (Windows: `winget install Gyan.FFmpeg`).
+- "Just talk" lines have no text to read, so people who find reading hard can still record.
+- Recordings stay on your machine: `voice-samples/` and `voice-dataset/` are git-ignored.
+
+See [`docs/voice-recording-guide.md`](docs/voice-recording-guide.md) for recording tips.
 
 ## 10 · Applications
 _Not covered in the README yet._
@@ -125,6 +187,9 @@ _Not covered in the README yet._
 _Not covered in the README yet._
 
 ## 13 · Research & next steps
+### 4. how far you are, then the next part with new lines
+showcase voice status                                  # [#######-----] 18.2 / 30 min usable
+showcase voice new --name "Achyut Yesare" --part 2
 ### Roadmap
 | Stage | Dates | Result |
 | --- | --- | --- |
@@ -138,14 +203,22 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Python |
-| Files | 40 |
-| Commits | 87 |
+| Stack | Python, Makefile, Dockerfile |
+| Files | 74 |
+| Commits | 117 |
 
 Run:
 ```bash
-analyze → research_style → write_docs → run → plan_demo → record
-        → write_script → voice → edit_video → review → publish (needs approval)
+showcase-studio/
+├── src/showcase/
+│   ├── cli.py              the `showcase` command
+│   ├── core/               the backbone: job folder, stage order, orchestrator, LLM interface
+│   ├── agents/             one folder per pipeline agent
+│   │   ├── analyzer/       stage `analyze`: file tree, code map, brief
+│   │   ├── docs/           stage `write_docs`: README, SETUP, ARCHITECTURE, TUTORIAL
+│   │   └── runner/         stage `run`: the locked-down Docker sandbox
+│   └── voice_capture/      record clean voice samples: script, quality check, noise cleaning
+├── tests/                  same fold
 ```
 
 ## 15 · Checkpoint questions
