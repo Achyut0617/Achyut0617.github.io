@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T15:19:04+00:00",
+ "generated_at": "2026-12-11T23:33:00+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 500,
+  "commits": 515,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "release: 0.1.0 - analyze, docs, run stage and voice capture",
-   "date": "2026-12-10T17:25:48Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/c374dc89a462ae7bd02fd7894b9be6243b208d00",
-   "sha": "c374dc8"
+   "message": "docs: CHANGELOG Unreleased section for today's voice capture work",
+   "date": "2026-12-11T17:04:00Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/a2a83efe1a76b0a6ac82a485d26408bfbff9b336",
+   "sha": "a2a83ef"
   },
   {
    "repo": "showcase-studio",
-   "message": "docs: CHANGELOG with what 0.0.1 and 0.1.0 contain",
-   "date": "2026-12-10T17:25:34Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/80a3aa568d1c292ac248ef6034c1433261cafb00",
-   "sha": "80a3aa5"
+   "message": "config: changelog, issues and voice guide links in pyproject",
+   "date": "2026-12-11T17:03:35Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/758c9eef474caff10d17c0b11383f1c4c8a9c864",
+   "sha": "758c9ee"
   },
   {
    "repo": "showcase-studio",
-   "message": "docs: Stage 2a runner plan - tasks done and what to check on the first real run",
-   "date": "2026-12-10T17:25:23Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/442a3e4fd4fc07949a52e98586405fbbc9d401b5",
-   "sha": "442a3e4"
+   "message": "voice export: print usable minutes per speaker",
+   "date": "2026-12-11T17:03:05Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/86fccb35e66a08d13db496ff3338615c827f0eb4",
+   "sha": "86fccb3"
   },
   {
    "repo": "rehab-motion-evaluator",
@@ -676,11 +676,11 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.9
+     "pct": 98.8
     },
     {
      "name": "Makefile",
-     "pct": 0.6
+     "pct": 0.7
     },
     {
      "name": "Dockerfile",
@@ -689,29 +689,29 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 132,
+   "commits": 147,
    "files": 88,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-10T17:25:54Z",
+   "pushed_at": "2026-12-11T17:04:07Z",
    "recent_commits": [
     {
-     "message": "release: 0.1.0 - analyze, docs, run stage and voice capture",
-     "date": "2026-12-10T17:25:48Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/c374dc89a462ae7bd02fd7894b9be6243b208d00",
-     "sha": "c374dc8"
+     "message": "docs: CHANGELOG Unreleased section for today's voice capture work",
+     "date": "2026-12-11T17:04:00Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/a2a83efe1a76b0a6ac82a485d26408bfbff9b336",
+     "sha": "a2a83ef"
     },
     {
-     "message": "docs: CHANGELOG with what 0.0.1 and 0.1.0 contain",
-     "date": "2026-12-10T17:25:34Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/80a3aa568d1c292ac248ef6034c1433261cafb00",
-     "sha": "80a3aa5"
+     "message": "config: changelog, issues and voice guide links in pyproject",
+     "date": "2026-12-11T17:03:35Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/758c9eef474caff10d17c0b11383f1c4c8a9c864",
+     "sha": "758c9ee"
     },
     {
-     "message": "docs: Stage 2a runner plan - tasks done and what to check on the first real run",
-     "date": "2026-12-10T17:25:23Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/442a3e4fd4fc07949a52e98586405fbbc9d401b5",
-     "sha": "442a3e4"
+     "message": "voice export: print usable minutes per speaker",
+     "date": "2026-12-11T17:03:05Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/86fccb35e66a08d13db496ff3338615c827f0eb4",
+     "sha": "86fccb3"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
