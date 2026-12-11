@@ -66,6 +66,68 @@ class Prompts(unittest.TestCase):
         self.assertIn("## 07 · Diagram", doc)
         self.assertNotIn('"aether_markdown"', spec)
 
+class GitHubRetry(unittest.TestCase):
+    def _fake(self, outcomes):
+        import io
+        import urllib.error
+        from unittest import mock
+
+        calls = []
+
+        class Resp(io.BytesIO):
+            headers = {}
+
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *a):
+                return False
+
+        def urlopen(req, timeout=None):
+            calls.append(req.full_url)
+            o = outcomes.pop(0)
+            if isinstance(o, int):
+                raise urllib.error.HTTPError(req.full_url, o, "err", {}, None)
+            return Resp(o)
+
+        return calls, mock.patch.object(b.urllib.request, "urlopen", urlopen)
+
+    def setUp(self):
+        from unittest import mock
+        self.sleep = mock.patch.object(b.time, "sleep", lambda s: None)
+        self.sleep.start()
+
+    def tearDown(self):
+        self.sleep.stop()
+
+    def test_retries_502_then_succeeds(self):
+        calls, p = self._fake([502, 503, b'{"ok": 1}'])
+        with p:
+            data, _ = b.GitHub("x")._req("/thing")
+        self.assertEqual(data, {"ok": 1})
+        self.assertEqual(len(calls), 3)
+
+    def test_gives_up_after_retries(self):
+        import urllib.error
+        calls, p = self._fake([502] * 4)
+        with p, self.assertRaises(urllib.error.HTTPError):
+            b.GitHub("x")._req("/thing")
+        self.assertEqual(len(calls), 4)
+
+    def test_404_is_not_retried(self):
+        calls, p = self._fake([404])
+        with p:
+            self.assertEqual(b.GitHub("x")._req("/thing"), (None, {}))
+        self.assertEqual(len(calls), 1)
+
+    def test_403_is_not_retried(self):
+        import urllib.error
+        calls, p = self._fake([403])
+        with p, self.assertRaises(urllib.error.HTTPError):
+            b.GitHub("x")._req("/thing")
+        self.assertEqual(len(calls), 1)
+
 
 if __name__ == "__main__":
     unittest.main()
+

@@ -58,6 +58,9 @@ def log(*a):
 
 class GitHub:
     API = "https://api.github.com"
+    TRANSIENT = (500, 502, 503, 504)
+    RETRIES = 3
+    BACKOFF = 2  # seconds; doubles each retry (2, 4, 8)
 
     def __init__(self, user: str):
         self.user = user
@@ -69,14 +72,25 @@ class GitHub:
                                                    "X-GitHub-Api-Version": "2022-11-28"})
         if self.token:
             req.add_header("Authorization", f"Bearer {self.token}")
-        try:
-            with urllib.request.urlopen(req, timeout=40) as r:
-                body = r.read()
-                return (body.decode("utf-8", "replace") if raw else json.loads(body)), dict(r.headers)
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 409):  # missing file / empty repo
-                return None, {}
-            raise
+        # GitHub's API sometimes answers 502/503/504 or drops the connection for a
+        # moment; one such blip used to fail the whole refresh. Retry those a few
+        # times with a short backoff before giving up.
+        for attempt in range(self.RETRIES + 1):
+            try:
+                with urllib.request.urlopen(req, timeout=40) as r:
+                    body = r.read()
+                    return (body.decode("utf-8", "replace") if raw else json.loads(body)), dict(r.headers)
+            except urllib.error.HTTPError as e:
+                if e.code in (404, 409):  # missing file / empty repo
+                    return None, {}
+                if e.code not in self.TRANSIENT or attempt == self.RETRIES:
+                    raise
+                log(f"GitHub {e.code} on {url}, retrying ({attempt + 1}/{self.RETRIES})")
+            except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+                if attempt == self.RETRIES:
+                    raise
+                log(f"GitHub request failed on {url} ({e}), retrying ({attempt + 1}/{self.RETRIES})")
+            time.sleep(self.BACKOFF * (2 ** attempt))
 
     def list_repos(self):
         repos, page = [], 1
