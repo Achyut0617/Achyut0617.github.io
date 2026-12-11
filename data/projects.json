@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:40:16+00:00",
+ "generated_at": "2026-12-11T05:53:51+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 14,
-  "commits": 485,
+  "commits": 500,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "ci: also run the tests with numpy installed, plus real ffmpeg",
-   "date": "2026-12-09T16:31:05Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/6a93603f6e85f14ee67b7dd6a0f61b1e50c4de68",
-   "sha": "6a93603"
+   "message": "release: 0.1.0 - analyze, docs, run stage and voice capture",
+   "date": "2026-12-10T17:25:48Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/c374dc89a462ae7bd02fd7894b9be6243b208d00",
+   "sha": "c374dc8"
   },
   {
    "repo": "showcase-studio",
-   "message": "docs: voice guide - recording with only a phone in a noisy place",
-   "date": "2026-12-09T16:30:26Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/e4180ae7d95199080ab1523928cdf33a0deca0b7",
-   "sha": "e4180ae"
+   "message": "docs: CHANGELOG with what 0.0.1 and 0.1.0 contain",
+   "date": "2026-12-10T17:25:34Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/80a3aa568d1c292ac248ef6034c1433261cafb00",
+   "sha": "80a3aa5"
   },
   {
    "repo": "showcase-studio",
-   "message": "docs: README voice capture walk-through and command table",
-   "date": "2026-12-09T16:30:06Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/21e1f1474a4a5f43e283817b7d12a5582cfeda27",
-   "sha": "21e1f14"
+   "message": "docs: Stage 2a runner plan - tasks done and what to check on the first real run",
+   "date": "2026-12-10T17:25:23Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/442a3e4fd4fc07949a52e98586405fbbc9d401b5",
+   "sha": "442a3e4"
   },
   {
    "repo": "rehab-motion-evaluator",
@@ -676,7 +676,7 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.8
+     "pct": 98.9
     },
     {
      "name": "Makefile",
@@ -684,34 +684,34 @@
     },
     {
      "name": "Dockerfile",
-     "pct": 0.6
+     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 117,
-   "files": 74,
+   "commits": 132,
+   "files": 88,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-09T16:37:27Z",
+   "pushed_at": "2026-12-10T17:25:54Z",
    "recent_commits": [
     {
-     "message": "ci: also run the tests with numpy installed, plus real ffmpeg",
-     "date": "2026-12-09T16:31:05Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/6a93603f6e85f14ee67b7dd6a0f61b1e50c4de68",
-     "sha": "6a93603"
+     "message": "release: 0.1.0 - analyze, docs, run stage and voice capture",
+     "date": "2026-12-10T17:25:48Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/c374dc89a462ae7bd02fd7894b9be6243b208d00",
+     "sha": "c374dc8"
     },
     {
-     "message": "docs: voice guide - recording with only a phone in a noisy place",
-     "date": "2026-12-09T16:30:26Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/e4180ae7d95199080ab1523928cdf33a0deca0b7",
-     "sha": "e4180ae"
+     "message": "docs: CHANGELOG with what 0.0.1 and 0.1.0 contain",
+     "date": "2026-12-10T17:25:34Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/80a3aa568d1c292ac248ef6034c1433261cafb00",
+     "sha": "80a3aa5"
     },
     {
-     "message": "docs: README voice capture walk-through and command table",
-     "date": "2026-12-09T16:30:06Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/21e1f1474a4a5f43e283817b7d12a5582cfeda27",
-     "sha": "21e1f14"
+     "message": "docs: Stage 2a runner plan - tasks done and what to check on the first real run",
+     "date": "2026-12-10T17:25:23Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/442a3e4fd4fc07949a52e98586405fbbc9d401b5",
+     "sha": "442a3e4"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
