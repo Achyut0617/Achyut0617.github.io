@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T05:58:19+00:00",
+ "generated_at": "2026-12-13T21:39:01+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -28,31 +28,52 @@
  ],
  "llm": null,
  "totals": {
-  "projects": 14,
-  "commits": 530,
+  "projects": 15,
+  "commits": 549,
   "stars": 0
  },
  "activity": [
   {
-   "repo": "showcase-studio",
-   "message": "docs: README and CHANGELOG for today's run, analyze and CLI changes",
-   "date": "2026-12-12T14:15:22Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/0e7bc60a191026d68b7e0fbfcb8d54d55d7aca9b",
-   "sha": "0e7bc60"
+   "repo": "envirotech-platform",
+   "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
+   "date": "2026-12-13T17:34:23Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
+   "sha": "d024f84"
+  },
+  {
+   "repo": "envirotech-platform",
+   "message": "CI: separate shadow database for migration check; Dependabot: skip major versions",
+   "date": "2026-12-13T17:22:45Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/a769f3ed0e58b2755abc2d830819076eb43bf900",
+   "sha": "a769f3e"
+  },
+  {
+   "repo": "envirotech-platform",
+   "message": "Refuse to create a production admin with the public example password",
+   "date": "2026-12-13T16:36:57Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/27921264608a2735cc161e251fe30ce328e320d5",
+   "sha": "2792126"
   },
   {
    "repo": "showcase-studio",
-   "message": "make: list, stages and status targets",
-   "date": "2026-12-12T14:15:13Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/ceef910e92359275fd1677d7729da7ea1b76c986",
-   "sha": "ceef910"
+   "message": "docs: README and CHANGELOG for today's analyze, setup and redact changes",
+   "date": "2026-12-13T15:33:53Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/4a4902470f3f4a0b0a080fc49fe3105d88652798",
+   "sha": "4a49024"
   },
   {
    "repo": "showcase-studio",
-   "message": "cli: showcase doctor --json",
-   "date": "2026-12-12T14:15:09Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/1018bf50d5b8cd781818976fd251d022b3c98d87",
-   "sha": "1018bf5"
+   "message": "analyze: flag AWS credentials, Vault and Terraform CLI tokens, keytabs",
+   "date": "2026-12-13T15:33:21Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/e406e8c4d39da85623f2b63983cf722ae1847fcf",
+   "sha": "e406e8c"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "redact: mask SendGrid, DigitalOcean, Google OAuth and Shopify secrets",
+   "date": "2026-12-13T15:32:53Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/d797cbfa04416234ddde77104184ca8948c415f7",
+   "sha": "d797cbf"
   },
   {
    "repo": "rehab-motion-evaluator",
@@ -95,27 +116,6 @@
    "date": "2026-12-06T16:59:37Z",
    "url": "https://github.com/Achyut0617/Smartscholar/commit/c691da98d0e4036774a3d062f5969e0c1b4b24d1",
    "sha": "c691da9"
-  },
-  {
-   "repo": "Smartscholar",
-   "message": "ci: run unit tests on push and pull request",
-   "date": "2026-12-06T16:59:26Z",
-   "url": "https://github.com/Achyut0617/Smartscholar/commit/d592225da50898ca8078303c2bb9be003dd40e90",
-   "sha": "d592225"
-  },
-  {
-   "repo": "Smartscholar",
-   "message": "test(chunker): offline unit tests for sizes, metadata, hashing and JSON export",
-   "date": "2026-12-06T16:59:21Z",
-   "url": "https://github.com/Achyut0617/Smartscholar/commit/9e783127cb8ad4eef42732e4a74396332bfe34a6",
-   "sha": "9e78312"
-  },
-  {
-   "repo": "revivo",
-   "message": "docs: CHANGELOG and STATUS for connection and history work",
-   "date": "2026-12-03T05:05:45Z",
-   "url": "https://github.com/Achyut0617/revivo/commit/737798429c03b31193532f84e653c0dee20f8b1d",
-   "sha": "7377984"
   }
  ],
  "projects": [
@@ -676,38 +676,42 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.8
+     "pct": 98.7
     },
     {
      "name": "Makefile",
-     "pct": 0.8
+     "pct": 0.7
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 162,
+   "commits": 177,
    "files": 88,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-12T14:15:49Z",
+   "pushed_at": "2026-12-13T15:34:00Z",
    "recent_commits": [
     {
-     "message": "docs: README and CHANGELOG for today's run, analyze and CLI changes",
-     "date": "2026-12-12T14:15:22Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/0e7bc60a191026d68b7e0fbfcb8d54d55d7aca9b",
-     "sha": "0e7bc60"
+     "message": "docs: README and CHANGELOG for today's analyze, setup and redact changes",
+     "date": "2026-12-13T15:33:53Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/4a4902470f3f4a0b0a080fc49fe3105d88652798",
+     "sha": "4a49024"
     },
     {
-     "message": "make: list, stages and status targets",
-     "date": "2026-12-12T14:15:13Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/ceef910e92359275fd1677d7729da7ea1b76c986",
-     "sha": "ceef910"
+     "message": "analyze: flag AWS credentials, Vault and Terraform CLI tokens, keytabs",
+     "date": "2026-12-13T15:33:21Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/e406e8c4d39da85623f2b63983cf722ae1847fcf",
+     "sha": "e406e8c"
     },
     {
-     "message": "cli: showcase doctor --json",
-     "date": "2026-12-12T14:15:09Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/1018bf50d5b8cd781818976fd251d022b3c98d87",
-     "sha": "1018bf5"
+     "message": "redact: mask SendGrid, DigitalOcean, Google OAuth and Shopify secrets",
+     "date": "2026-12-13T15:32:53Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/d797cbfa04416234ddde77104184ca8948c415f7",
+     "sha": "d797cbf"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
@@ -824,6 +828,103 @@
     }
    ],
    "doc": "data/docs/Smartscholar.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "envirotech-platform",
+   "title": "Envirotech Platform",
+   "url": "https://github.com/Achyut0617/envirotech-platform",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Operations platform for an environmental engineering firm: projects, compliance reminders, plant O&M…",
+   "summary": "Operations platform for Envirotech Consultants & Engineers (Thane): effluent/sewage treatment plants, air monitoring and environmental compliance.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "TypeScript (94.4%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "106",
+     "source": "tree"
+    },
+    {
+     "label": "Test files",
+     "value": "4",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    },
+    {
+     "label": "Containers",
+     "value": "Docker",
+     "source": "tree"
+    },
+    {
+     "label": "Dependency files",
+     "value": "package.json",
+     "source": "manifest"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "TypeScript",
+    "Shell",
+    "Dockerfile"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "pct": 94.4
+    },
+    {
+     "name": "Shell",
+     "pct": 2.7
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 2.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 4,
+   "files": 106,
+   "release": null,
+   "created_at": "2026-12-13T17:20:06Z",
+   "pushed_at": "2026-12-13T17:37:24Z",
+   "recent_commits": [
+    {
+     "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
+     "date": "2026-12-13T17:34:23Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
+     "sha": "d024f84"
+    },
+    {
+     "message": "CI: separate shadow database for migration check; Dependabot: skip major versions",
+     "date": "2026-12-13T17:22:45Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/a769f3ed0e58b2755abc2d830819076eb43bf900",
+     "sha": "a769f3e"
+    },
+    {
+     "message": "Refuse to create a production admin with the public example password",
+     "date": "2026-12-13T16:36:57Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/27921264608a2735cc161e251fe30ce328e320d5",
+     "sha": "2792126"
+    }
+   ],
+   "doc": "data/docs/envirotech-platform.md",
    "generated_by": "readme-mapper"
   },
   {
