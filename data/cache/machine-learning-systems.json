@@ -1,0 +1,30 @@
+{
+ "hash": "78b91cd545f8d23e",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "Machine learning systems: distributed training, federated learning and MLOps projects",
+  "summary": "Machine learning beyond a single notebook: how models are trained across devices, how training is split between data, model and clients, and how models are tracked, packaged and served (MLOps).",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Python (100.0%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "14",
+    "source": "tree"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Python"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# machine-learning-systems\n*Machine learning systems: distributed training, federated learning and MLOps projects*\n> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Machine Learning Systems\nMachine learning beyond a single notebook: how models are trained across devices,\nhow training is split between data, model and clients, and how models are tracked,\npackaged and served (MLOps).\n\nEach project is a standalone folder, merged here with its full commit history.\n\n| Folder | Project | Focus | Stack | Original repo |\n|---|---|---|---|---|\n| [`pneumonia-detection-distributed-ml/`](pneumonia-detection-distributed-ml) | Chest X-ray pneumonia classifier trained three ways and compared | Data parallelism · model parallelism · federated learning | Python, PyTorch, torchvision, scikit-learn | [PneumoniaDetection-DistributedML](https://github.com/Achyut0617/PneumoniaDetection-DistributedML) |\n\n## 05 · Architecture\n### Layout\n```\nmachine-learning-systems/\n└── pneumonia-detection-distributed-ml/\n    ├── modules/          # data-parallel, model-parallel and federated models\n    ├── saved_models/     # trained weights (.pth)\n    └── web/              # Streamlit front end (being reworked)\n```\n\nEach project folder has its own README with setup and run steps.\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"pneumonia-detection-distributed-ml\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n_Not covered in the README yet._\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n### Roadmap\nTopics this repo will grow into, one project folder each:\n\n- **Distributed training**: multi-GPU training with PyTorch DDP, and scaling studies\n- **Federated learning**: client simulation, aggregation strategies, non-IID data\n- **MLOps**: experiment tracking (MLflow), data and model versioning, CI for models\n- **Serving**: packaging a model behind an API, containerising it, monitoring drift\n- **Classical and applied ML**: comparing model families on real datasets\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python |\n| Files | 14 |\n| Commits | 6 |\n\nRun:\n```bash\nmachine-learning-systems/\n└── pneumonia-detection-distributed-ml/\n    ├── modules/          # data-parallel, model-parallel and federated models\n    ├── saved_models/     # trained weights (.pth)\n    └── web/              # Streamlit front end (being reworked)\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

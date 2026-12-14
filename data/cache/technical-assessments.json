@@ -1,0 +1,37 @@
+{
+ "hash": "ee7cc0eb9e5e0f39",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "Take-home assignments and technical rounds from company hiring processes",
+  "summary": "Take-home assignments and technical rounds from company hiring processes, one project per folder, each merged here with its full commit history.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "TypeScript (94.8%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "31",
+    "source": "tree"
+   },
+   {
+    "label": "CI",
+    "value": "GitHub Actions",
+    "source": "tree"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "TypeScript",
+   "CSS",
+   "HTML"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# technical-assessments\n*Take-home assignments and technical rounds from company hiring processes*\n> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Technical Assessments\nTake-home assignments and technical rounds from company hiring processes, one\nproject per folder, each merged here with its full commit history.\n\n| Folder | Assignment | Round | Stack | Original repo |\n|---|---|---|---|---|\n| [`botleague-frontend/`](botleague-frontend) | Responsive recreation of the BotLeague robotics-competition landing page, with sign-up forms simulated in browser state | Shortlisting round: frontend assignment (Jul 2026) | React 19, TypeScript, Tailwind CSS, Vite, lucide-react | [botleague-assignment](https://github.com/Achyut0617/botleague-assignment) |\n### Adding a new assignment\n1. Put it in its own folder, named `<company-or-event>-<area>` (for example\n   `acme-backend`).\n2. Add a row to the table above with the round and the date.\n3. If it needs checks, add a job to [`.github/workflows/ci.yml`](.github/workflows/ci.yml).\n\n> Assignments are published only where the brief allows it. Company names and\n> logos belong to their owners.\n\n## 05 · Architecture\n_Not covered in the README yet._\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"botleague-frontend\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n### Run an assignment\n```bash\ncd botleague-frontend\nnpm ci\nnpm run dev      # local dev server\nnpm run build    # type-check and production build\n```\n\nEach folder has its own README covering the brief, design decisions and layout.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | TypeScript, CSS, HTML |\n| Files | 31 |\n| Commits | 4 |\n\nRun:\n```bash\ncd botleague-frontend\nnpm ci\nnpm run dev      # local dev server\nnpm run build    # type-check and production build\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}

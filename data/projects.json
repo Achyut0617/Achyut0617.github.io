@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T21:39:01+00:00",
+ "generated_at": "2026-12-14T14:07:31+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,93 +29,93 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 549,
+  "commits": 579,
   "stars": 0
  },
  "activity": [
   {
-   "repo": "envirotech-platform",
-   "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
-   "date": "2026-12-13T17:34:23Z",
-   "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
-   "sha": "d024f84"
+   "repo": "technical-assessments",
+   "message": "Organise repo: root README, CI for botleague-frontend, .gitignore",
+   "date": "2026-12-14T05:23:20Z",
+   "url": "https://github.com/Achyut0617/technical-assessments/commit/f61605a41e53b736169d3c80768fe1753c1848f4",
+   "sha": "f61605a"
   },
   {
-   "repo": "envirotech-platform",
-   "message": "CI: separate shadow database for migration check; Dependabot: skip major versions",
-   "date": "2026-12-13T17:22:45Z",
-   "url": "https://github.com/Achyut0617/envirotech-platform/commit/a769f3ed0e58b2755abc2d830819076eb43bf900",
-   "sha": "a769f3e"
+   "repo": "technical-assessments",
+   "message": "Add botleague-frontend with history",
+   "date": "2026-12-14T05:23:11Z",
+   "url": "https://github.com/Achyut0617/technical-assessments/commit/2d323c43813c2014b030bee12ffb6f17515bab5d",
+   "sha": "2d323c4"
   },
   {
-   "repo": "envirotech-platform",
-   "message": "Refuse to create a production admin with the public example password",
-   "date": "2026-12-13T16:36:57Z",
-   "url": "https://github.com/Achyut0617/envirotech-platform/commit/27921264608a2735cc161e251fe30ce328e320d5",
-   "sha": "2792126"
+   "repo": "technical-assessments",
+   "message": "Initial commit",
+   "date": "2026-12-14T05:23:11Z",
+   "url": "https://github.com/Achyut0617/technical-assessments/commit/b2484455acc0f82e0ccc83cb3dc0626f00c79479",
+   "sha": "b248445"
   },
   {
-   "repo": "showcase-studio",
-   "message": "docs: README and CHANGELOG for today's analyze, setup and redact changes",
-   "date": "2026-12-13T15:33:53Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/4a4902470f3f4a0b0a080fc49fe3105d88652798",
-   "sha": "4a49024"
+   "repo": "cuda-gpu-computing",
+   "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
+   "date": "2026-12-14T05:08:36Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
+   "sha": "dd50c31"
   },
   {
-   "repo": "showcase-studio",
-   "message": "analyze: flag AWS credentials, Vault and Terraform CLI tokens, keytabs",
-   "date": "2026-12-13T15:33:21Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/e406e8c4d39da85623f2b63983cf722ae1847fcf",
-   "sha": "e406e8c"
+   "repo": "cuda-gpu-computing",
+   "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
+   "date": "2026-12-14T05:04:54Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
+   "sha": "2be7824"
   },
   {
-   "repo": "showcase-studio",
-   "message": "redact: mask SendGrid, DigitalOcean, Google OAuth and Shopify secrets",
-   "date": "2026-12-13T15:32:53Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/d797cbfa04416234ddde77104184ca8948c415f7",
-   "sha": "d797cbf"
+   "repo": "machine-learning-systems",
+   "message": "Merge GitHub's initial commit",
+   "date": "2026-12-14T04:49:45Z",
+   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/ac1cd0bf31d215e0dbca7cb4ce42fa51e30199f4b4980c4065b4925cd8a03985",
+   "sha": "ac1cd0b"
   },
   {
-   "repo": "rehab-motion-evaluator",
-   "message": "test: geometry checks for joint angles, including degenerate points",
-   "date": "2026-12-06T17:04:44Z",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/ccd323c37f09a3520e0347d3407cb3b13119e2ab",
-   "sha": "ccd323c"
+   "repo": "edge-ai-systems",
+   "message": "Merge GitHub's initial commit",
+   "date": "2026-12-14T04:49:09Z",
+   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
+   "sha": "f31aae8"
   },
   {
-   "repo": "rehab-motion-evaluator",
-   "message": "test: cover rep summaries, fatigue, symmetry and flex-direction target rules",
-   "date": "2026-12-06T17:04:38Z",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/17e19b6373ed157af9f821b1cf239bd5877cb8c2",
-   "sha": "17e19b6"
+   "repo": "cuda-gpu-computing",
+   "message": "Merge GitHub's initial commit",
+   "date": "2026-12-14T04:49:08Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/ec91d9ff446df54066f5ca31f6c63c5ced36ef4d",
+   "sha": "ec91d9f"
   },
   {
-   "repo": "StealthLedger-v1",
-   "message": "ci: move frontend workflow into .github/workflows so it runs, build only",
-   "date": "2026-12-06T17:01:04Z",
-   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/6d7057121c91d4280e42a64aa9db9eae03cf0796",
-   "sha": "6d70571"
+   "repo": "machine-learning-systems",
+   "message": "Initial commit",
+   "date": "2026-12-14T04:47:41Z",
+   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/4314d6090c09eeaaffacf5c348a92f4a02034246b84f79373724e4db42501194",
+   "sha": "4314d60"
   },
   {
-   "repo": "StealthLedger-v1",
-   "message": "build: commit package-lock.json, ignore node_modules and dist",
-   "date": "2026-12-06T17:01:04Z",
-   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/a718a65de7b3aecff0df86a4062bba850c26be2e",
-   "sha": "a718a65"
+   "repo": "edge-ai-systems",
+   "message": "Initial commit",
+   "date": "2026-12-14T04:46:59Z",
+   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/ef837ea566bee952ce256ced4e023ca15553b6e0",
+   "sha": "ef837ea"
   },
   {
-   "repo": "StealthLedger-v1",
-   "message": "fix(ui): remove stray closing brace that broke the build in 18 components",
-   "date": "2026-12-06T17:01:04Z",
-   "url": "https://github.com/Achyut0617/StealthLedger-v1/commit/0a5d84f36bf7af8c004dcc6f5da2286265256fe0",
-   "sha": "0a5d84f"
+   "repo": "edge-ai-systems",
+   "message": "README: note all three are graded semester projects extended with my own features",
+   "date": "2026-12-14T04:43:09Z",
+   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/865ca78c69e8b3684a7ebb5ac603d805d4267eee",
+   "sha": "865ca78"
   },
   {
-   "repo": "Smartscholar",
-   "message": "docs: CI badge, test install line and a tests/README",
-   "date": "2026-12-06T16:59:37Z",
-   "url": "https://github.com/Achyut0617/Smartscholar/commit/c691da98d0e4036774a3d062f5969e0c1b4b24d1",
-   "sha": "c691da9"
+   "repo": "machine-learning-systems",
+   "message": "Organise repo: root README and roadmap, project README, .gitignore; drop committed __pycache__",
+   "date": "2026-12-14T04:34:03Z",
+   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/7fe793f3213706e33a1e16c74ee7fa1d1f81d7eb4be076bc9426d6fe3b792c8d",
+   "sha": "7fe793f"
   }
  ],
  "projects": [
@@ -251,141 +251,6 @@
     }
    ],
    "doc": "data/docs/revivo.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "rehab-motion-evaluator",
-   "title": "Rehab Motion Evaluator",
-   "url": "https://github.com/Achyut0617/rehab-motion-evaluator",
-   "homepage": null,
-   "fork": false,
-   "featured": true,
-   "category": "edge",
-   "tagline": "Offline physiotherapy-exercise monitoring on a Jetson Orin Nano, from a phone camera.",
-   "summary": "Live video from an Android IP camera goes through 3D pose estimation on the Jetson, joint angles are smoothed with an EMA, and a state machine counts reps against per-patient targets. Everything, including the dashboard and its charts, runs without internet.",
-   "problem": "",
-   "pipeline": [
-    "IP camera stream",
-    "Pose: MediaPipe 3D / YOLOv8-Pose",
-    "Joint angles + EMA",
-    "Rep state machine",
-    "SQLite + CSV log",
-    "Local dashboard"
-   ],
-   "specs": [
-    {
-     "label": "Target device",
-     "value": "NVIDIA Jetson Orin Nano",
-     "source": "verified"
-    },
-    {
-     "label": "Pose backends",
-     "value": "MediaPipe 3D world landmarks · YOLOv8n-Pose · TensorRT FP16 engine",
-     "source": "verified"
-    },
-    {
-     "label": "Exercises",
-     "value": "Knee extension, bicep curl, sit-to-stand",
-     "source": "verified"
-    },
-    {
-     "label": "Calibration",
-     "value": "3-second resting pose; left / right / both sides",
-     "source": "verified"
-    },
-    {
-     "label": "Telemetry",
-     "value": "tegrastats CPU %, GPU %, RAM, °C, W streamed via /api/telemetry",
-     "source": "verified"
-    },
-    {
-     "label": "Logging",
-     "value": "Per-frame angles, velocity, stages → SQLite session_frames + CSV",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Precision",
-     "value": "FP16 TensorRT"
-    },
-    {
-     "label": "Exercises",
-     "value": "3"
-    },
-    {
-     "label": "Internet needed",
-     "value": "None"
-    }
-   ],
-   "stack": [
-    "Python",
-    "Flask",
-    "MediaPipe",
-    "YOLOv8-Pose",
-    "TensorRT",
-    "ONNX",
-    "SQLite",
-    "Chart.js"
-   ],
-   "hardware": "Jetson Orin Nano + Android phone as IP camera",
-   "status": "prototype",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 74.9
-    },
-    {
-     "name": "JavaScript",
-     "pct": 13.2
-    },
-    {
-     "name": "HTML",
-     "pct": 6.4
-    },
-    {
-     "name": "CSS",
-     "pct": 4.4
-    },
-    {
-     "name": "Shell",
-     "pct": 1.1
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 16,
-   "files": 61,
-   "release": {
-    "tag": "v1.0.0",
-    "name": "v1.0.0",
-    "published_at": "2026-11-26T15:36:12Z",
-    "url": "https://github.com/Achyut0617/rehab-motion-evaluator/releases/tag/v1.0.0"
-   },
-   "created_at": "2026-11-26T15:29:49Z",
-   "pushed_at": "2026-12-06T17:04:47Z",
-   "recent_commits": [
-    {
-     "message": "test: geometry checks for joint angles, including degenerate points",
-     "date": "2026-12-06T17:04:44Z",
-     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/ccd323c37f09a3520e0347d3407cb3b13119e2ab",
-     "sha": "ccd323c"
-    },
-    {
-     "message": "test: cover rep summaries, fatigue, symmetry and flex-direction target rules",
-     "date": "2026-12-06T17:04:38Z",
-     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/17e19b6373ed157af9f821b1cf239bd5877cb8c2",
-     "sha": "17e19b6"
-    },
-    {
-     "message": "fix(ci): add project root to pytest pythonpath and update actions to Node 24 versions",
-     "date": "2026-11-26T15:34:00Z",
-     "url": "https://github.com/Achyut0617/rehab-motion-evaluator/commit/243785b4110b564d137ff1622e00fbe1fc2ff9d0",
-     "sha": "243785b"
-    }
-   ],
-   "doc": "data/docs/rehab-motion-evaluator.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -676,25 +541,27 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.7
+     "pct": 98.8
     },
     {
      "name": "Makefile",
      "pct": 0.7
-    },
-    {
-     "name": "Dockerfile",
-     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 177,
-   "files": 88,
+   "commits": 178,
+   "files": 92,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-13T15:34:00Z",
+   "pushed_at": "2026-12-14T04:54:42Z",
    "recent_commits": [
+    {
+     "message": "T1.1: Gemini adapter for the LLM interface, wired into analyze (D-001)",
+     "date": "2026-12-14T03:58:49Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/d98800042a92c3dba8637a109fcef288b238547e",
+     "sha": "d988000"
+    },
     {
      "message": "docs: README and CHANGELOG for today's analyze, setup and redact changes",
      "date": "2026-12-13T15:33:53Z",
@@ -706,12 +573,6 @@
      "date": "2026-12-13T15:33:21Z",
      "url": "https://github.com/Achyut0617/showcase-studio/commit/e406e8c4d39da85623f2b63983cf722ae1847fcf",
      "sha": "e406e8c"
-    },
-    {
-     "message": "redact: mask SendGrid, DigitalOcean, Google OAuth and Shopify secrets",
-     "date": "2026-12-13T15:32:53Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/d797cbfa04416234ddde77104184ca8948c415f7",
-     "sha": "d797cbf"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
@@ -828,6 +689,327 @@
     }
    ],
    "doc": "data/docs/Smartscholar.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "technical-assessments",
+   "title": "Technical Assessments",
+   "url": "https://github.com/Achyut0617/technical-assessments",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Take-home assignments and technical rounds from company hiring processes",
+   "summary": "Take-home assignments and technical rounds from company hiring processes, one project per folder, each merged here with its full commit history.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "TypeScript (94.8%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "31",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "TypeScript",
+    "CSS",
+    "HTML"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "pct": 94.8
+    },
+    {
+     "name": "CSS",
+     "pct": 4.3
+    },
+    {
+     "name": "HTML",
+     "pct": 0.9
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 4,
+   "files": 31,
+   "release": null,
+   "created_at": "2026-12-14T05:28:11Z",
+   "pushed_at": "2026-12-14T05:28:34Z",
+   "recent_commits": [
+    {
+     "message": "Organise repo: root README, CI for botleague-frontend, .gitignore",
+     "date": "2026-12-14T05:23:20Z",
+     "url": "https://github.com/Achyut0617/technical-assessments/commit/f61605a41e53b736169d3c80768fe1753c1848f4",
+     "sha": "f61605a"
+    },
+    {
+     "message": "Add botleague-frontend with history",
+     "date": "2026-12-14T05:23:11Z",
+     "url": "https://github.com/Achyut0617/technical-assessments/commit/2d323c43813c2014b030bee12ffb6f17515bab5d",
+     "sha": "2d323c4"
+    },
+    {
+     "message": "Initial commit",
+     "date": "2026-12-14T05:23:11Z",
+     "url": "https://github.com/Achyut0617/technical-assessments/commit/b2484455acc0f82e0ccc83cb3dc0626f00c79479",
+     "sha": "b248445"
+    }
+   ],
+   "doc": "data/docs/technical-assessments.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "cuda-gpu-computing",
+   "title": "Cuda Gpu Computing",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "CUDA and GPU computing: kernels, thread/block design and host-device transfers, plus the GPU codebases I study",
+   "summary": "GPU programming with CUDA: writing kernels, organising threads and blocks, moving data between host and device, and measuring the speed-up over the CPU. This repo holds the CUDA projects I build and the open-source GPU codebases I study.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Cuda (93.6%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "13",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Cuda",
+    "Shell",
+    "Makefile"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Cuda",
+     "pct": 93.6
+    },
+    {
+     "name": "Shell",
+     "pct": 3.3
+    },
+    {
+     "name": "Makefile",
+     "pct": 3.1
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 8,
+   "files": 13,
+   "release": null,
+   "created_at": "2026-12-14T04:46:30Z",
+   "pushed_at": "2026-12-14T05:08:38Z",
+   "recent_commits": [
+    {
+     "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
+     "date": "2026-12-14T05:08:36Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
+     "sha": "dd50c31"
+    },
+    {
+     "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
+     "date": "2026-12-14T05:04:54Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
+     "sha": "2be7824"
+    },
+    {
+     "message": "Merge GitHub's initial commit",
+     "date": "2026-12-14T04:49:08Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/ec91d9ff446df54066f5ca31f6c63c5ced36ef4d",
+     "sha": "ec91d9f"
+    }
+   ],
+   "doc": "data/docs/cuda-gpu-computing.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "edge-ai-systems",
+   "title": "Edge Ai Systems",
+   "url": "https://github.com/Achyut0617/edge-ai-systems",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Edge AI semester projects: voice-controlled robot agent, Jetson Orin Nano rehab motion evaluator,…",
+   "summary": "AI that runs where the data is: on a Jetson board, a local machine or a sensor gateway, with no cloud round trip. All three were built as graded semester projects in my B.Tech in Computer Science and Engineering (AI & Edge Computing). Each one also has features I added myself, beyond what the semester brief asked for.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Python (61.1%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "162",
+     "source": "tree"
+    },
+    {
+     "label": "Test files",
+     "value": "14",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "HTML",
+    "JavaScript"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 61.1
+    },
+    {
+     "name": "HTML",
+     "pct": 29.7
+    },
+    {
+     "name": "JavaScript",
+     "pct": 5.7
+    },
+    {
+     "name": "CSS",
+     "pct": 1.9
+    },
+    {
+     "name": "Shell",
+     "pct": 1.4
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 69,
+   "files": 162,
+   "release": null,
+   "created_at": "2026-12-14T04:46:57Z",
+   "pushed_at": "2026-12-14T04:52:14Z",
+   "recent_commits": [
+    {
+     "message": "Merge GitHub's initial commit",
+     "date": "2026-12-14T04:49:09Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
+     "sha": "f31aae8"
+    },
+    {
+     "message": "Initial commit",
+     "date": "2026-12-14T04:46:59Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/ef837ea566bee952ce256ced4e023ca15553b6e0",
+     "sha": "ef837ea"
+    },
+    {
+     "message": "README: note all three are graded semester projects extended with my own features",
+     "date": "2026-12-14T04:43:09Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/865ca78c69e8b3684a7ebb5ac603d805d4267eee",
+     "sha": "865ca78"
+    }
+   ],
+   "doc": "data/docs/edge-ai-systems.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "machine-learning-systems",
+   "title": "Machine Learning Systems",
+   "url": "https://github.com/Achyut0617/machine-learning-systems",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Machine learning systems: distributed training, federated learning and MLOps projects",
+   "summary": "Machine learning beyond a single notebook: how models are trained across devices, how training is split between data, model and clients, and how models are tracked, packaged and served (MLOps).",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Python (100.0%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "14",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 6,
+   "files": 14,
+   "release": null,
+   "created_at": "2026-12-14T04:47:39Z",
+   "pushed_at": "2026-12-14T04:50:10Z",
+   "recent_commits": [
+    {
+     "message": "Merge GitHub's initial commit",
+     "date": "2026-12-14T04:49:45Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/ac1cd0bf31d215e0dbca7cb4ce42fa51e30199f4b4980c4065b4925cd8a03985",
+     "sha": "ac1cd0b"
+    },
+    {
+     "message": "Initial commit",
+     "date": "2026-12-14T04:47:41Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/4314d6090c09eeaaffacf5c348a92f4a02034246b84f79373724e4db42501194",
+     "sha": "4314d60"
+    },
+    {
+     "message": "Organise repo: root README and roadmap, project README, .gitignore; drop committed __pycache__",
+     "date": "2026-12-14T04:34:03Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/7fe793f3213706e33a1e16c74ee7fa1d1f81d7eb4be076bc9426d6fe3b792c8d",
+     "sha": "7fe793f"
+    }
+   ],
+   "doc": "data/docs/machine-learning-systems.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -1238,188 +1420,6 @@
    "generated_by": "readme-mapper"
   },
   {
-   "name": "clawbot_agent",
-   "title": "ClawBot Agent",
-   "url": "https://github.com/Achyut0617/clawbot_agent",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "A text-and-voice AI assistant on OpenClaw where a policy engine decides what may run.",
-   "summary": "ClawBot is the control layer around OpenClaw orchestration: it owns user interaction, a capability registry, authorization and execution policies, and local persistence. Text works without voice services; voice input and output are planned.",
-   "problem": "",
-   "pipeline": [
-    "Text / voice input",
-    "Request normalization",
-    "OpenClaw plan",
-    "Plan validation",
-    "Authorization engine",
-    "Sandboxed execution"
-   ],
-   "specs": [
-    {
-     "label": "Orchestration",
-     "value": "OpenClaw via its integration interface",
-     "source": "verified"
-    },
-    {
-     "label": "Security model",
-     "value": "Capability registry + authorization engine + execution policies",
-     "source": "verified"
-    },
-    {
-     "label": "Interaction",
-     "value": "Text first; voice (STT/TTS) planned",
-     "source": "verified"
-    },
-    {
-     "label": "Tests",
-     "value": "Orchestrator, safety and store tests",
-     "source": "verified"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "OpenClaw",
-    "SQLite",
-    "pytest"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 95.9
-    },
-    {
-     "name": "Shell",
-     "pct": 3.7
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 40,
-   "files": 87,
-   "release": null,
-   "created_at": "2026-10-31T08:57:59Z",
-   "pushed_at": "2026-11-20T18:09:48Z",
-   "recent_commits": [
-    {
-     "message": "Implement OpenClawSkillAdapter with skill discovery",
-     "date": "2026-11-20T18:09:48Z",
-     "url": "https://github.com/Achyut0617/clawbot_agent/commit/1a3c3359122928bdea76fb84522fb62c7019fae2",
-     "sha": "1a3c335"
-    },
-    {
-     "message": "Add retry mechanism and CheckpointStore class",
-     "date": "2026-11-20T18:09:30Z",
-     "url": "https://github.com/Achyut0617/clawbot_agent/commit/6f91931cd10cd7cfa872b1f96dec6bd3a85bd129",
-     "sha": "6f91931"
-    },
-    {
-     "message": "Add Task and TaskResult dataclasses",
-     "date": "2026-11-20T18:09:11Z",
-     "url": "https://github.com/Achyut0617/clawbot_agent/commit/f57d3b084b8f8966df5bf410214177d267bbc145",
-     "sha": "f57d3b0"
-    }
-   ],
-   "doc": "data/docs/clawbot_agent.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "cuda-signal-processing",
-   "title": "CUDA Signal Processing",
-   "url": "https://github.com/Achyut0617/cuda-signal-processing",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "edge",
-   "tagline": "A CUDA moving-average kernel filtering 5 million samples, one thread per sample.",
-   "summary": "500 CSV signals of 10,000 samples each, mixing sinusoids and Gaussian noise, are filtered on the GPU. Each CUDA thread averages its sample's neighbours within the window, in blocks of 256 threads.",
-   "problem": "",
-   "pipeline": [
-    "500 CSV signals",
-    "Host → device copy",
-    "Moving-average kernel",
-    "Device → host",
-    "Filtered CSVs"
-   ],
-   "specs": [
-    {
-     "label": "Workload",
-     "value": "500 signals × 10,000 samples = 5,000,000",
-     "source": "verified"
-    },
-    {
-     "label": "Kernel",
-     "value": "Moving average, window 5, one thread per sample",
-     "source": "verified"
-    },
-    {
-     "label": "Launch",
-     "value": "256 threads per block",
-     "source": "verified"
-    },
-    {
-     "label": "Build",
-     "value": "CUDA Toolkit, C++17, Makefile",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Samples",
-     "value": "5,000,000"
-    },
-    {
-     "label": "Threads/block",
-     "value": "256"
-    }
-   ],
-   "stack": [
-    "CUDA",
-    "C++17",
-    "Make",
-    "Bash"
-   ],
-   "hardware": "NVIDIA GPU",
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Cuda",
-     "pct": 93.6
-    },
-    {
-     "name": "Shell",
-     "pct": 3.3
-    },
-    {
-     "name": "Makefile",
-     "pct": 3.1
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 1,
-   "files": 10,
-   "release": null,
-   "created_at": "2026-10-03T18:07:39Z",
-   "pushed_at": "2026-10-03T18:08:12Z",
-   "recent_commits": [
-    {
-     "message": "Initial CUDA signal processing project",
-     "date": "2026-10-03T18:06:26Z",
-     "url": "https://github.com/Achyut0617/cuda-signal-processing/commit/e08f3f52202cfc88d0321e9dfae9e810c3ab4269",
-     "sha": "e08f3f5"
-    }
-   ],
-   "doc": "data/docs/cuda-signal-processing.md",
-   "generated_by": "readme-mapper"
-  },
-  {
    "name": "botleague-assignment",
    "title": "BotLeague Landing Page",
    "url": "https://github.com/Achyut0617/botleague-assignment",
@@ -1488,94 +1488,6 @@
     }
    ],
    "doc": "data/docs/botleague-assignment.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "PneumoniaDetection-DistributedML",
-   "title": "Pneumonia Detection, Distributed",
-   "url": "https://github.com/Achyut0617/PneumoniaDetection-DistributedML",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "One pneumonia X-ray CNN trained three ways: data parallel, model parallel and federated.",
-   "summary": "A 3-block CNN classifies 128×128 grayscale chest X-rays as normal or pneumonia. The same task is trained with data parallelism, model parallelism and federated learning, and the three saved models are compared side by side.",
-   "problem": "",
-   "pipeline": [
-    "Chest X-ray 128×128",
-    "Conv 32 → 64 → 128",
-    "FC 128 → 2",
-    "Data / model / federated training",
-    "Compare models"
-   ],
-   "specs": [
-    {
-     "label": "Input",
-     "value": "1-channel 128×128 X-ray",
-     "source": "verified"
-    },
-    {
-     "label": "Network",
-     "value": "3 × (Conv3×3 + ReLU + MaxPool), 32/64/128 filters → FC 128 → 2",
-     "source": "verified"
-    },
-    {
-     "label": "Training modes",
-     "value": "Data parallel, model parallel, federated",
-     "source": "verified"
-    },
-    {
-     "label": "Saved models",
-     "value": "data_parallel.pth, model_parallel.pth, fl_model.pth",
-     "source": "verified"
-    },
-    {
-     "label": "UI",
-     "value": "Streamlit app (currently commented out)",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Training modes",
-     "value": "3"
-    },
-    {
-     "label": "Classes",
-     "value": "2"
-    }
-   ],
-   "stack": [
-    "Python",
-    "PyTorch",
-    "Federated learning",
-    "Streamlit"
-   ],
-   "hardware": "CUDA GPU if available, else CPU",
-   "status": "prototype",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 100.0
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 1,
-   "files": 15,
-   "release": null,
-   "created_at": "2026-05-03T07:22:19Z",
-   "pushed_at": "2026-05-03T07:31:50Z",
-   "recent_commits": [
-    {
-     "message": "final project",
-     "date": "2026-05-03T07:23:04Z",
-     "url": "https://github.com/Achyut0617/PneumoniaDetection-DistributedML/commit/f1da939b812829c31d9c56d93c764b271c88462f",
-     "sha": "f1da939"
-    }
-   ],
-   "doc": "data/docs/PneumoniaDetection-DistributedML.md",
    "generated_by": "readme-mapper"
   },
   {

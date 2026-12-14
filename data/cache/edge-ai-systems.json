@@ -1,0 +1,42 @@
+{
+ "hash": "1a30090280a5b948",
+ "generated_by": "readme-mapper",
+ "info": {
+  "tagline": "Edge AI semester projects: voice-controlled robot agent, Jetson Orin Nano rehab motion evaluator,…",
+  "summary": "AI that runs where the data is: on a Jetson board, a local machine or a sensor gateway, with no cloud round trip. All three were built as graded semester projects in my B.Tech in Computer Science and Engineering (AI & Edge Computing). Each one also has features I added myself, beyond what the semester brief asked for.",
+  "problem": "",
+  "pipeline": [],
+  "specs": [
+   {
+    "label": "Main language",
+    "value": "Python (61.1%)",
+    "source": "metadata"
+   },
+   {
+    "label": "Files",
+    "value": "162",
+    "source": "tree"
+   },
+   {
+    "label": "Test files",
+    "value": "14",
+    "source": "tree"
+   },
+   {
+    "label": "CI",
+    "value": "GitHub Actions",
+    "source": "tree"
+   }
+  ],
+  "metrics": [],
+  "stack": [
+   "Python",
+   "HTML",
+   "JavaScript"
+  ],
+  "hardware": null,
+  "status": "active",
+  "aether_markdown": "# edge-ai-systems\n*Edge AI semester projects: voice-controlled robot agent, Jetson Orin Nano rehab motion evaluator,…*\n> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### Edge AI Systems\nAI that runs where the data is: on a Jetson board, a local machine or a sensor\ngateway, with no cloud round trip. All three were built as graded semester projects\nin my B.Tech in Computer Science and Engineering (AI & Edge Computing). Each one also\nhas features I added myself, beyond what the semester brief asked for.\n\nEach project is a standalone folder, merged here with its full commit history.\n\n| Folder | Project | What runs at the edge | Stack | Original repo |\n|---|---|---|---|---|\n| [`clawbot-agent/`](clawbot-agent) | **ClawBot**: local voice-controlled robotic agent | Offline speech recognition, LLM task planning through OpenClaw and Ollama, a safety policy with an approval gate, local task history, spoken feedback | Python, Vosk, Ollama, OpenClaw, pyttsx3, SQLite, Typer | [clawbot_agent](https://github.com/Achyut0617/clawbot_agent) |\n| [`rehab-motion-evaluator/`](rehab-motion-evaluator) | **Rehab Motion Evaluator**: real-time physiotherapy exercise monitor | Pose estimation, joint-angle scoring and rep counting on an NVIDIA Jetson Orin Nano | Python, MediaPipe, YOLOv8-Pose, TensorRT (FP16), Flask, SQLite | [rehab-motion-evaluator](https://github.com/Achyut0617/rehab-motion-evaluator) |\n| [`cold-storage-edge-ai/`](cold-storage-edge-ai) | **Cold Storage Edge AI**: spoilage-risk prediction | Classifies temperature, humidity and excursion time as Normal, Warning or High Risk, with a live dashboard | Python, scikit-learn, Streamlit, Plotly, MLflow | [cold-storage-edge-ai](https://github.com/Achyut0617/cold-storage-edge-ai) |\n### Continuous integration\nOne workflow at the repo root ([`.github/workflows/ci.yml`](.github/workflows/ci.yml))\nruns each project's lint and tests from its own folder, and only for the projects a\nchange touches.\n\n| Project | Checks |\n|---|---|\n| `clawbot-agent` | `ruff check`, `pytest` |\n| `rehab-motion-evaluator` | `ruff check`, `pytest` (no GPU needed) |\n| `cold-storage-edge-ai` | `pytest` |\n\n## 05 · Architecture\n_Not covered in the README yet._\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n```mermaid\nflowchart LR\n  n0[\"clawbot-agent\"]\n  n1[\"cold-storage-edge-ai\"]\n  n2[\"rehab-motion-evaluator\"]\n```\nTop-level folders of the repository.\n\n## 08 · Implementation\n### Run a project\n```bash\ncd rehab-motion-evaluator      # or clawbot-agent, cold-storage-edge-ai\n```\n\nThen follow that folder's README. Each keeps its own requirements, license,\nchangelog and docs.\n\n> The rehab evaluator is a monitoring prototype, not a medical device. Its scores\n> are computational indicators, not clinical assessments.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python, HTML, JavaScript, CSS |\n| Files | 162 |\n| Commits | 69 |\n\nRun:\n```bash\ncd rehab-motion-evaluator      # or clawbot-agent, cold-storage-edge-ai\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "generated_by": "readme-mapper"
+ }
+}
