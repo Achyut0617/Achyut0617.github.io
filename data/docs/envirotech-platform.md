@@ -126,9 +126,9 @@ _Not covered in the README yet._
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | TypeScript, Shell, Dockerfile |
-| Files | 106 |
-| Commits | 4 |
+| Stack | TypeScript, Shell, Dockerfile, @neon/config, @neon/env |
+| Files | 107 |
+| Commits | 6 |
 
 Run:
 ```bash

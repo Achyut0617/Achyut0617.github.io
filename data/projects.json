@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T14:07:31+00:00",
+ "generated_at": "2026-12-15T12:01:20+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,24 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 579,
+  "commits": 582,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "cuda-gpu-computing",
+   "message": "Add cuda-kernel-benchmarks: reduction, fp32/INT8 matmul and online softmax",
+   "date": "2026-12-15T09:36:05Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/d3f1ec8b13632c5500668420bd09128a581a3dab",
+   "sha": "d3f1ec8"
+  },
+  {
+   "repo": "envirotech-platform",
+   "message": "Neon: Postgres only (Singapore project); drop Neon Auth from neon.ts",
+   "date": "2026-12-14T16:46:32Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/95260dd1bfecedc5071113f75cc19a2796abf411",
+   "sha": "95260dd"
+  },
   {
    "repo": "technical-assessments",
    "message": "Organise repo: root README, CI for botleague-frontend, .gitignore",
@@ -83,13 +97,6 @@
    "sha": "f31aae8"
   },
   {
-   "repo": "cuda-gpu-computing",
-   "message": "Merge GitHub's initial commit",
-   "date": "2026-12-14T04:49:08Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/ec91d9ff446df54066f5ca31f6c63c5ced36ef4d",
-   "sha": "ec91d9f"
-  },
-  {
    "repo": "machine-learning-systems",
    "message": "Initial commit",
    "date": "2026-12-14T04:47:41Z",
@@ -109,13 +116,6 @@
    "date": "2026-12-14T04:43:09Z",
    "url": "https://github.com/Achyut0617/edge-ai-systems/commit/865ca78c69e8b3684a7ebb5ac603d805d4267eee",
    "sha": "865ca78"
-  },
-  {
-   "repo": "machine-learning-systems",
-   "message": "Organise repo: root README and roadmap, project README, .gitignore; drop committed __pycache__",
-   "date": "2026-12-14T04:34:03Z",
-   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/7fe793f3213706e33a1e16c74ee7fa1d1f81d7eb4be076bc9426d6fe3b792c8d",
-   "sha": "7fe793f"
   }
  ],
  "projects": [
@@ -692,6 +692,191 @@
    "generated_by": "readme-mapper"
   },
   {
+   "name": "cuda-gpu-computing",
+   "title": "Cuda Gpu Computing",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "CUDA and GPU computing: kernels, thread/block design and host-device transfers, plus the GPU codebases I study",
+   "summary": "GPU programming with CUDA: writing kernels, organising threads and blocks, moving data between host and device, and measuring the speed-up over the CPU. This repo holds the CUDA projects I build and the open-source GPU codebases I study.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Cuda (94.6%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "22",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Cuda",
+    "Makefile",
+    "Batchfile"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Cuda",
+     "pct": 94.6
+    },
+    {
+     "name": "Makefile",
+     "pct": 2.9
+    },
+    {
+     "name": "Batchfile",
+     "pct": 1.7
+    },
+    {
+     "name": "Shell",
+     "pct": 0.8
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 9,
+   "files": 22,
+   "release": null,
+   "created_at": "2026-12-14T04:46:30Z",
+   "pushed_at": "2026-12-15T09:36:07Z",
+   "recent_commits": [
+    {
+     "message": "Add cuda-kernel-benchmarks: reduction, fp32/INT8 matmul and online softmax",
+     "date": "2026-12-15T09:36:05Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/d3f1ec8b13632c5500668420bd09128a581a3dab",
+     "sha": "d3f1ec8"
+    },
+    {
+     "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
+     "date": "2026-12-14T05:08:36Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
+     "sha": "dd50c31"
+    },
+    {
+     "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
+     "date": "2026-12-14T05:04:54Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
+     "sha": "2be7824"
+    }
+   ],
+   "doc": "data/docs/cuda-gpu-computing.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "envirotech-platform",
+   "title": "Envirotech Platform",
+   "url": "https://github.com/Achyut0617/envirotech-platform",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Operations platform for an environmental engineering firm: projects, compliance reminders, plant O&M…",
+   "summary": "Operations platform for Envirotech Consultants & Engineers (Thane): effluent/sewage treatment plants, air monitoring and environmental compliance.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "TypeScript (94.4%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "107",
+     "source": "tree"
+    },
+    {
+     "label": "Test files",
+     "value": "4",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    },
+    {
+     "label": "Containers",
+     "value": "Docker",
+     "source": "tree"
+    },
+    {
+     "label": "Dependency files",
+     "value": "package.json",
+     "source": "manifest"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "TypeScript",
+    "Shell",
+    "Dockerfile",
+    "@neon/config",
+    "@neon/env"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "TypeScript",
+     "pct": 94.4
+    },
+    {
+     "name": "Shell",
+     "pct": 2.7
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 2.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 6,
+   "files": 107,
+   "release": null,
+   "created_at": "2026-12-13T17:20:06Z",
+   "pushed_at": "2026-12-14T16:50:39Z",
+   "recent_commits": [
+    {
+     "message": "Neon: Postgres only (Singapore project); drop Neon Auth from neon.ts",
+     "date": "2026-12-14T16:46:32Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/95260dd1bfecedc5071113f75cc19a2796abf411",
+     "sha": "95260dd"
+    },
+    {
+     "message": "Link repo to Neon project; render.yaml takes database URLs from Neon",
+     "date": "2026-12-13T17:49:31Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/10a5f3bfaca1dab0c4c16754abae0c1d28089fa0",
+     "sha": "10a5f3b"
+    },
+    {
+     "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
+     "date": "2026-12-13T17:34:23Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
+     "sha": "d024f84"
+    }
+   ],
+   "doc": "data/docs/envirotech-platform.md",
+   "generated_by": "readme-mapper"
+  },
+  {
    "name": "technical-assessments",
    "title": "Technical Assessments",
    "url": "https://github.com/Achyut0617/technical-assessments",
@@ -771,83 +956,6 @@
     }
    ],
    "doc": "data/docs/technical-assessments.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "cuda-gpu-computing",
-   "title": "Cuda Gpu Computing",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "CUDA and GPU computing: kernels, thread/block design and host-device transfers, plus the GPU codebases I study",
-   "summary": "GPU programming with CUDA: writing kernels, organising threads and blocks, moving data between host and device, and measuring the speed-up over the CPU. This repo holds the CUDA projects I build and the open-source GPU codebases I study.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Main language",
-     "value": "Cuda (93.6%)",
-     "source": "metadata"
-    },
-    {
-     "label": "Files",
-     "value": "13",
-     "source": "tree"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Cuda",
-    "Shell",
-    "Makefile"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Cuda",
-     "pct": 93.6
-    },
-    {
-     "name": "Shell",
-     "pct": 3.3
-    },
-    {
-     "name": "Makefile",
-     "pct": 3.1
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 8,
-   "files": 13,
-   "release": null,
-   "created_at": "2026-12-14T04:46:30Z",
-   "pushed_at": "2026-12-14T05:08:38Z",
-   "recent_commits": [
-    {
-     "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
-     "date": "2026-12-14T05:08:36Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
-     "sha": "dd50c31"
-    },
-    {
-     "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
-     "date": "2026-12-14T05:04:54Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
-     "sha": "2be7824"
-    },
-    {
-     "message": "Merge GitHub's initial commit",
-     "date": "2026-12-14T04:49:08Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/ec91d9ff446df54066f5ca31f6c63c5ced36ef4d",
-     "sha": "ec91d9f"
-    }
-   ],
-   "doc": "data/docs/cuda-gpu-computing.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -1010,103 +1118,6 @@
     }
    ],
    "doc": "data/docs/machine-learning-systems.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "envirotech-platform",
-   "title": "Envirotech Platform",
-   "url": "https://github.com/Achyut0617/envirotech-platform",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "Operations platform for an environmental engineering firm: projects, compliance reminders, plant O&M…",
-   "summary": "Operations platform for Envirotech Consultants & Engineers (Thane): effluent/sewage treatment plants, air monitoring and environmental compliance.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Main language",
-     "value": "TypeScript (94.4%)",
-     "source": "metadata"
-    },
-    {
-     "label": "Files",
-     "value": "106",
-     "source": "tree"
-    },
-    {
-     "label": "Test files",
-     "value": "4",
-     "source": "tree"
-    },
-    {
-     "label": "CI",
-     "value": "GitHub Actions",
-     "source": "tree"
-    },
-    {
-     "label": "Containers",
-     "value": "Docker",
-     "source": "tree"
-    },
-    {
-     "label": "Dependency files",
-     "value": "package.json",
-     "source": "manifest"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "TypeScript",
-    "Shell",
-    "Dockerfile"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "TypeScript",
-     "pct": 94.4
-    },
-    {
-     "name": "Shell",
-     "pct": 2.7
-    },
-    {
-     "name": "Dockerfile",
-     "pct": 2.0
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 4,
-   "files": 106,
-   "release": null,
-   "created_at": "2026-12-13T17:20:06Z",
-   "pushed_at": "2026-12-13T17:37:24Z",
-   "recent_commits": [
-    {
-     "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
-     "date": "2026-12-13T17:34:23Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
-     "sha": "d024f84"
-    },
-    {
-     "message": "CI: separate shadow database for migration check; Dependabot: skip major versions",
-     "date": "2026-12-13T17:22:45Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/a769f3ed0e58b2755abc2d830819076eb43bf900",
-     "sha": "a769f3e"
-    },
-    {
-     "message": "Refuse to create a production admin with the public example password",
-     "date": "2026-12-13T16:36:57Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/27921264608a2735cc161e251fe30ce328e320d5",
-     "sha": "2792126"
-    }
-   ],
-   "doc": "data/docs/envirotech-platform.md",
    "generated_by": "readme-mapper"
   },
   {

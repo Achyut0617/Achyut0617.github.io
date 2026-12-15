@@ -22,6 +22,7 @@ Each project is a standalone folder, merged here with its full commit history.
 | Folder | Project | What it shows | Stack | Original repo |
 |---|---|---|---|---|
 | [`cuda-signal-processing/`](cuda-signal-processing) | GPU moving-average filter over 500 signals × 10,000 samples (5 M samples) | One thread per sample, 256-thread blocks, one host→device and one device→host copy for the whole batch, CUDA error checks, before/after output | CUDA C++, C++17, nvcc, Make | [cuda-signal-processing](https://github.com/Achyut0617/cuda-signal-processing) |
+| [`cuda-kernel-benchmarks/`](cuda-kernel-benchmarks) | Reduction, matrix multiply (fp32 and INT8 `dp4a`) and softmax, each written 2–3 ways and benchmarked | Warp shuffles, shared-memory tiling, bank-conflict padding, INT8 quantized matmul, online softmax, CPU-checked results | CUDA C++, C++17, nvcc, Make | — |
 ### Open-source GPU codebases I study
 Large open-source GPU projects I read, build and experiment with. They are other
 people's work, included as git submodules in [`third_party/`](third_party): each
@@ -51,7 +52,8 @@ _Not covered in the README yet._
 ## 07 · Diagram
 ```mermaid
 flowchart LR
-  n0["cuda-signal-processing"]
+  n0["cuda-kernel-benchmarks"]
+  n1["cuda-signal-processing"]
 ```
 Top-level folders of the repository.
 
@@ -81,8 +83,8 @@ _Not covered in the README yet._
 ### Roadmap
 Next CUDA projects, one folder each:
 
-- Reductions and prefix sums: shared memory, warp shuffles, bank conflicts
-- Tiled matrix multiplication, profiled with Nsight Compute
+- Prefix sums (scan) and histograms
+- Matmul vs cuBLAS, profiled with Nsight Compute; tensor-core matmul with WMMA
 - Image convolution with constant and texture memory
 - Streams and asynchronous copies to overlap transfer and compute
 - A custom CUDA kernel called from PyTorch
@@ -90,9 +92,9 @@ Next CUDA projects, one folder each:
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Cuda, Shell, Makefile |
-| Files | 13 |
-| Commits | 8 |
+| Stack | Cuda, Makefile, Batchfile, Shell |
+| Files | 22 |
+| Commits | 9 |
 
 Run:
 ```bash
