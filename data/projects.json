@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T12:01:20+00:00",
+ "generated_at": "2026-12-16T05:58:02+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 582,
+  "commits": 597,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "showcase-studio",
+   "message": "docs: README and CHANGELOG for today's setup, settings, redact and JSON changes",
+   "date": "2026-12-15T16:12:10Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/89ad63a6cc72dfa29d011fde945ef63dc58b1c44",
+   "sha": "89ad63a"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "list: --json carries finished and failed_stages for each job",
+   "date": "2026-12-15T16:11:55Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/a4004045b26743d126e43278a29c58a9b3a21738",
+   "sha": "a400404"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "redact: mask Telegram bot, Linear and Notion tokens",
+   "date": "2026-12-15T16:11:13Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/54bbaecee24bbd06173a2ed57d37de40f3a561f6",
+   "sha": "54bbaec"
+  },
   {
    "repo": "cuda-gpu-computing",
    "message": "Add cuda-kernel-benchmarks: reduction, fp32/INT8 matmul and online softmax",
@@ -95,27 +116,6 @@
    "date": "2026-12-14T04:49:09Z",
    "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
    "sha": "f31aae8"
-  },
-  {
-   "repo": "machine-learning-systems",
-   "message": "Initial commit",
-   "date": "2026-12-14T04:47:41Z",
-   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/4314d6090c09eeaaffacf5c348a92f4a02034246b84f79373724e4db42501194",
-   "sha": "4314d60"
-  },
-  {
-   "repo": "edge-ai-systems",
-   "message": "Initial commit",
-   "date": "2026-12-14T04:46:59Z",
-   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/ef837ea566bee952ce256ced4e023ca15553b6e0",
-   "sha": "ef837ea"
-  },
-  {
-   "repo": "edge-ai-systems",
-   "message": "README: note all three are graded semester projects extended with my own features",
-   "date": "2026-12-14T04:43:09Z",
-   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/865ca78c69e8b3684a7ebb5ac603d805d4267eee",
-   "sha": "865ca78"
   }
  ],
  "projects": [
@@ -541,7 +541,7 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.8
+     "pct": 98.9
     },
     {
      "name": "Makefile",
@@ -550,29 +550,29 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 178,
+   "commits": 193,
    "files": 92,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-14T04:54:42Z",
+   "pushed_at": "2026-12-15T16:12:12Z",
    "recent_commits": [
     {
-     "message": "T1.1: Gemini adapter for the LLM interface, wired into analyze (D-001)",
-     "date": "2026-12-14T03:58:49Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/d98800042a92c3dba8637a109fcef288b238547e",
-     "sha": "d988000"
+     "message": "docs: README and CHANGELOG for today's setup, settings, redact and JSON changes",
+     "date": "2026-12-15T16:12:10Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/89ad63a6cc72dfa29d011fde945ef63dc58b1c44",
+     "sha": "89ad63a"
     },
     {
-     "message": "docs: README and CHANGELOG for today's analyze, setup and redact changes",
-     "date": "2026-12-13T15:33:53Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/4a4902470f3f4a0b0a080fc49fe3105d88652798",
-     "sha": "4a49024"
+     "message": "list: --json carries finished and failed_stages for each job",
+     "date": "2026-12-15T16:11:55Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/a4004045b26743d126e43278a29c58a9b3a21738",
+     "sha": "a400404"
     },
     {
-     "message": "analyze: flag AWS credentials, Vault and Terraform CLI tokens, keytabs",
-     "date": "2026-12-13T15:33:21Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/e406e8c4d39da85623f2b63983cf722ae1847fcf",
-     "sha": "e406e8c"
+     "message": "redact: mask Telegram bot, Linear and Notion tokens",
+     "date": "2026-12-15T16:11:13Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/54bbaecee24bbd06173a2ed57d37de40f3a561f6",
+     "sha": "54bbaec"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
