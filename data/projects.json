@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T05:58:02+00:00",
+ "generated_at": "2026-12-16T17:15:50+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 597,
+  "commits": 628,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "cuda-gpu-computing",
+   "message": "README: add scan/histogram and image-convolution projects, update roadmap and build notes",
+   "date": "2026-12-16T09:24:11Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/548efb37143f4a6100657dac967aaa8c66f41a55",
+   "sha": "548efb3"
+  },
+  {
+   "repo": "cuda-gpu-computing",
+   "message": "CI: compile cuda-image-convolution",
+   "date": "2026-12-16T09:23:58Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/b1b3a88520304f992b2b98bb836850377e84e9c1",
+   "sha": "b1b3a88"
+  },
+  {
+   "repo": "cuda-gpu-computing",
+   "message": "cuda-image-convolution: README comparing the four versions and how they scale with radius",
+   "date": "2026-12-16T09:23:58Z",
+   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/a42335aa10de926302a2a8ff277b2b616bec24fe",
+   "sha": "a42335a"
+  },
   {
    "repo": "showcase-studio",
    "message": "docs: README and CHANGELOG for today's setup, settings, redact and JSON changes",
@@ -53,13 +74,6 @@
    "date": "2026-12-15T16:11:13Z",
    "url": "https://github.com/Achyut0617/showcase-studio/commit/54bbaecee24bbd06173a2ed57d37de40f3a561f6",
    "sha": "54bbaec"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "Add cuda-kernel-benchmarks: reduction, fp32/INT8 matmul and online softmax",
-   "date": "2026-12-15T09:36:05Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/d3f1ec8b13632c5500668420bd09128a581a3dab",
-   "sha": "d3f1ec8"
   },
   {
    "repo": "envirotech-platform",
@@ -88,20 +102,6 @@
    "date": "2026-12-14T05:23:11Z",
    "url": "https://github.com/Achyut0617/technical-assessments/commit/b2484455acc0f82e0ccc83cb3dc0626f00c79479",
    "sha": "b248445"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
-   "date": "2026-12-14T05:08:36Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
-   "sha": "dd50c31"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
-   "date": "2026-12-14T05:04:54Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
-   "sha": "2be7824"
   },
   {
    "repo": "machine-learning-systems",
@@ -706,12 +706,17 @@
    "specs": [
     {
      "label": "Main language",
-     "value": "Cuda (94.6%)",
+     "value": "Cuda (81.6%)",
      "source": "metadata"
     },
     {
      "label": "Files",
-     "value": "22",
+     "value": "40",
+     "source": "tree"
+    },
+    {
+     "label": "Test files",
+     "value": "2",
      "source": "tree"
     },
     {
@@ -723,8 +728,8 @@
    "metrics": [],
    "stack": [
     "Cuda",
-    "Makefile",
-    "Batchfile"
+    "C++",
+    "Python"
    ],
    "hardware": null,
    "status": "active",
@@ -732,46 +737,54 @@
    "languages": [
     {
      "name": "Cuda",
-     "pct": 94.6
+     "pct": 81.6
+    },
+    {
+     "name": "C++",
+     "pct": 7.7
+    },
+    {
+     "name": "Python",
+     "pct": 5.0
     },
     {
      "name": "Makefile",
-     "pct": 2.9
+     "pct": 3.2
     },
     {
-     "name": "Batchfile",
+     "name": "C",
      "pct": 1.7
     },
     {
-     "name": "Shell",
-     "pct": 0.8
+     "name": "Batchfile",
+     "pct": 0.6
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 9,
-   "files": 22,
+   "commits": 40,
+   "files": 40,
    "release": null,
    "created_at": "2026-12-14T04:46:30Z",
-   "pushed_at": "2026-12-15T09:36:07Z",
+   "pushed_at": "2026-12-16T09:24:14Z",
    "recent_commits": [
     {
-     "message": "Add cuda-kernel-benchmarks: reduction, fp32/INT8 matmul and online softmax",
-     "date": "2026-12-15T09:36:05Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/d3f1ec8b13632c5500668420bd09128a581a3dab",
-     "sha": "d3f1ec8"
+     "message": "README: add scan/histogram and image-convolution projects, update roadmap and build notes",
+     "date": "2026-12-16T09:24:11Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/548efb37143f4a6100657dac967aaa8c66f41a55",
+     "sha": "548efb3"
     },
     {
-     "message": "Point studied codebases at upstream NVIDIA/cuda-quantum and JustVugg/colibri under third_party/",
-     "date": "2026-12-14T05:08:36Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/dd50c310ec10ddd59970395ff87066574f911f84",
-     "sha": "dd50c31"
+     "message": "CI: compile cuda-image-convolution",
+     "date": "2026-12-16T09:23:58Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/b1b3a88520304f992b2b98bb836850377e84e9c1",
+     "sha": "b1b3a88"
     },
     {
-     "message": "Add forks of cuda-quantum and colibri as submodules under forks/",
-     "date": "2026-12-14T05:04:54Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/2be78240bd29591a5b8aeedba0e8593f8f967544",
-     "sha": "2be7824"
+     "message": "cuda-image-convolution: README comparing the four versions and how they scale with radius",
+     "date": "2026-12-16T09:23:58Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/a42335aa10de926302a2a8ff277b2b616bec24fe",
+     "sha": "a42335a"
     }
    ],
    "doc": "data/docs/cuda-gpu-computing.md",
