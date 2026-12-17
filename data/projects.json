@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T13:06:53+00:00",
+ "generated_at": "2026-12-17T19:45:40+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 628,
+  "commits": 644,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "showcase-studio",
+   "message": "docs: README, CHANGELOG and Stage 2 plan for the runner hardening",
+   "date": "2026-12-17T17:08:50Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/bde3b8f41c45c5d2279f063603aa500ff3af9615",
+   "sha": "bde3b8f"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "make: add an e2e target that builds the sandbox and runs a real project",
+   "date": "2026-12-17T17:08:01Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/86f67b4d16109724cfafa76ffba688e58d5ae324",
+   "sha": "86f67b4"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "ci: build the sandbox and run a real project in it on every push",
+   "date": "2026-12-17T17:08:01Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/de1cc50ef1e9dc2a9d6683df97db1c027f93b333",
+   "sha": "de1cc50"
+  },
   {
    "repo": "cuda-gpu-computing",
    "message": "README: add scan/histogram and image-convolution projects, update roadmap and build notes",
@@ -53,27 +74,6 @@
    "date": "2026-12-16T09:23:58Z",
    "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/a42335aa10de926302a2a8ff277b2b616bec24fe",
    "sha": "a42335a"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "docs: README and CHANGELOG for today's setup, settings, redact and JSON changes",
-   "date": "2026-12-15T16:12:10Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/89ad63a6cc72dfa29d011fde945ef63dc58b1c44",
-   "sha": "89ad63a"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "list: --json carries finished and failed_stages for each job",
-   "date": "2026-12-15T16:11:55Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/a4004045b26743d126e43278a29c58a9b3a21738",
-   "sha": "a400404"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "redact: mask Telegram bot, Linear and Notion tokens",
-   "date": "2026-12-15T16:11:13Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/54bbaecee24bbd06173a2ed57d37de40f3a561f6",
-   "sha": "54bbaec"
   },
   {
    "repo": "envirotech-platform",
@@ -541,38 +541,42 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.9
+     "pct": 98.8
     },
     {
      "name": "Makefile",
      "pct": 0.7
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 193,
-   "files": 92,
+   "commits": 209,
+   "files": 96,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-15T16:12:12Z",
+   "pushed_at": "2026-12-17T17:10:31Z",
    "recent_commits": [
     {
-     "message": "docs: README and CHANGELOG for today's setup, settings, redact and JSON changes",
-     "date": "2026-12-15T16:12:10Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/89ad63a6cc72dfa29d011fde945ef63dc58b1c44",
-     "sha": "89ad63a"
+     "message": "docs: README, CHANGELOG and Stage 2 plan for the runner hardening",
+     "date": "2026-12-17T17:08:50Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/bde3b8f41c45c5d2279f063603aa500ff3af9615",
+     "sha": "bde3b8f"
     },
     {
-     "message": "list: --json carries finished and failed_stages for each job",
-     "date": "2026-12-15T16:11:55Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/a4004045b26743d126e43278a29c58a9b3a21738",
-     "sha": "a400404"
+     "message": "make: add an e2e target that builds the sandbox and runs a real project",
+     "date": "2026-12-17T17:08:01Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/86f67b4d16109724cfafa76ffba688e58d5ae324",
+     "sha": "86f67b4"
     },
     {
-     "message": "redact: mask Telegram bot, Linear and Notion tokens",
-     "date": "2026-12-15T16:11:13Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/54bbaecee24bbd06173a2ed57d37de40f3a561f6",
-     "sha": "54bbaec"
+     "message": "ci: build the sandbox and run a real project in it on every push",
+     "date": "2026-12-17T17:08:01Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/de1cc50ef1e9dc2a9d6683df97db1c027f93b333",
+     "sha": "de1cc50"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
