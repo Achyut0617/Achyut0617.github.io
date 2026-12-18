@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T17:43:57+00:00",
+ "generated_at": "2026-12-18T22:00:02+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -541,15 +541,11 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.8
+     "pct": 98.9
     },
     {
      "name": "Makefile",
      "pct": 0.7
-    },
-    {
-     "name": "Dockerfile",
-     "pct": 0.5
     }
    ],
    "stars": 0,
