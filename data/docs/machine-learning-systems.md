@@ -3,7 +3,10 @@
 > This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
-_Not covered in the README yet._
+### What can be compared
+The [model guide](pneumonia-detection-distributed-ml/README.md) lists the checkpoints, input shapes and an inference example. The Streamlit interface is currently disabled.
+
+The models differ in architecture and input resolution. A difference in accuracy cannot be attributed to the parallelization strategy alone. A controlled comparison would hold the backbone, preprocessing, data split and training budget constant, then report accuracy, elapsed time and peak memory.
 
 ## 02 · Motivation
 _Not covered in the README yet._
@@ -19,9 +22,9 @@ packaged and served (MLOps).
 
 Each project is a standalone folder, merged here with its full commit history.
 
-| Folder | Project | Focus | Stack | Original repo |
-|---|---|---|---|---|
-| [`pneumonia-detection-distributed-ml/`](pneumonia-detection-distributed-ml) | Chest X-ray pneumonia classifier trained three ways and compared | Data parallelism · model parallelism · federated learning | Python, PyTorch, torchvision, scikit-learn | [PneumoniaDetection-DistributedML](https://github.com/Achyut0617/PneumoniaDetection-DistributedML) |
+| Folder | Project | Focus | Stack |
+|---|---|---|---|
+| [`pneumonia-detection-distributed-ml/`](pneumonia-detection-distributed-ml) | Chest X-ray classification with three model implementations | Data parallelism · model parallelism · federated learning | Python, PyTorch, torchvision, scikit-learn |
 
 ## 05 · Architecture
 ### Layout
@@ -33,7 +36,7 @@ machine-learning-systems/
     └── web/              # Streamlit front end (being reworked)
 ```
 
-Each project folder has its own README with setup and run steps.
+This is a research prototype for studying ML systems. It has no clinical validation.
 
 ## 06 · Mathematics & key formulas
 _Not covered in the README yet._
@@ -75,7 +78,7 @@ Topics this repo will grow into, one project folder each:
 |---|---|
 | Stack | Python |
 | Files | 14 |
-| Commits | 6 |
+| Commits | 7 |
 
 Run:
 ```bash

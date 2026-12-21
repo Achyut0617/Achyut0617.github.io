@@ -20,11 +20,15 @@ has features I added myself, beyond what the semester brief asked for.
 
 Each project is a standalone folder, merged here with its full commit history.
 
-| Folder | Project | What runs at the edge | Stack | Original repo |
-|---|---|---|---|---|
-| [`clawbot-agent/`](clawbot-agent) | **ClawBot**: local voice-controlled robotic agent | Offline speech recognition, LLM task planning through OpenClaw and Ollama, a safety policy with an approval gate, local task history, spoken feedback | Python, Vosk, Ollama, OpenClaw, pyttsx3, SQLite, Typer | [clawbot_agent](https://github.com/Achyut0617/clawbot_agent) |
-| [`rehab-motion-evaluator/`](rehab-motion-evaluator) | **Rehab Motion Evaluator**: real-time physiotherapy exercise monitor | Pose estimation, joint-angle scoring and rep counting on an NVIDIA Jetson Orin Nano | Python, MediaPipe, YOLOv8-Pose, TensorRT (FP16), Flask, SQLite | [rehab-motion-evaluator](https://github.com/Achyut0617/rehab-motion-evaluator) |
-| [`cold-storage-edge-ai/`](cold-storage-edge-ai) | **Cold Storage Edge AI**: spoilage-risk prediction | Classifies temperature, humidity and excursion time as Normal, Warning or High Risk, with a live dashboard | Python, scikit-learn, Streamlit, Plotly, MLflow | [cold-storage-edge-ai](https://github.com/Achyut0617/cold-storage-edge-ai) |
+| Folder | Project | What runs at the edge | Stack |
+|---|---|---|---|
+| [`clawbot-agent/`](clawbot-agent) | **ClawBot**: local voice-controlled robotic agent | Offline speech recognition, LLM task planning through OpenClaw and Ollama, a safety policy with an approval gate, local task history, spoken feedback | Python, Vosk, Ollama, OpenClaw, pyttsx3, SQLite, Typer |
+| [`rehab-motion-evaluator/`](rehab-motion-evaluator) | **Rehab Motion Evaluator**: real-time physiotherapy exercise monitor | Pose estimation, joint-angle scoring and rep counting on an NVIDIA Jetson Orin Nano | Python, MediaPipe, YOLOv8-Pose, TensorRT (FP16), Flask, SQLite |
+| [`cold-storage-edge-ai/`](cold-storage-edge-ai) | **Cold Storage Edge AI**: spoilage-risk prediction | Classifies temperature, humidity and excursion time as Normal, Warning or High Risk, with a live dashboard | Python, scikit-learn, Streamlit, Plotly, MLflow |
+### Where to start
+- **Robotics** — Compare the [approval policy](clawbot-agent/src/clawbot/safety.py) with [its tests](clawbot-agent/tests/test_safety.py) to see which actions need confirmation.
+- **Computer vision** — Start with the [joint-angle tests](rehab-motion-evaluator/tests/test_angles.py). The [Jetson deployment report](rehab-motion-evaluator/reports/Jetson%20edge%20AI%20rehab%20deployment.md) estimates 45–80 ms from camera to feedback. This is a calculated budget, pending an end-to-end measurement.
+- **Sensor classification** — The [evaluation report](cold-storage-edge-ai/reports/evaluation_metrics.json) records 98.1% recall on 53 high-risk cases in a 1,200-row synthetic test set. Read the [data generator](cold-storage-edge-ai/src/generate_dataset.py) alongside the results to understand how the labels were assigned.
 ### Continuous integration
 One workflow at the repo root ([`.github/workflows/ci.yml`](.github/workflows/ci.yml))
 runs each project's lint and tests from its own folder, and only for the projects a
@@ -83,7 +87,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Python, HTML, JavaScript, CSS |
 | Files | 162 |
-| Commits | 69 |
+| Commits | 70 |
 
 Run:
 ```bash

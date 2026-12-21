@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T10:36:43+00:00",
+ "generated_at": "2026-12-21T21:04:59+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,93 +29,93 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 674,
+  "commits": 709,
   "stars": 0
  },
  "activity": [
   {
-   "repo": "showcase-studio",
-   "message": "docs: README, CHANGELOG and Stage 2 plan for the record stage",
-   "date": "2026-12-19T17:37:17Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/8ce0e0ce31b5dfd933d792b5a897b339a35ed699",
-   "sha": "8ce0e0c"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "cli: showcase record re-records a job's clips, --check finds broken ones",
-   "date": "2026-12-19T17:36:39Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/9586b5b59d2be8e0b3d4e74be0d926140282eeed",
-   "sha": "9586b5b"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "record: check clips before the editor trusts them",
-   "date": "2026-12-19T17:35:57Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/f73c1ce136912704aa23946eb4cd48e1ff06af08",
-   "sha": "f73c1ce"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "README: add scan/histogram and image-convolution projects, update roadmap and build notes",
-   "date": "2026-12-16T09:24:11Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/548efb37143f4a6100657dac967aaa8c66f41a55",
-   "sha": "548efb3"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "CI: compile cuda-image-convolution",
-   "date": "2026-12-16T09:23:58Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/b1b3a88520304f992b2b98bb836850377e84e9c1",
-   "sha": "b1b3a88"
-  },
-  {
-   "repo": "cuda-gpu-computing",
-   "message": "cuda-image-convolution: README comparing the four versions and how they scale with radius",
-   "date": "2026-12-16T09:23:58Z",
-   "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/a42335aa10de926302a2a8ff277b2b616bec24fe",
-   "sha": "a42335a"
+   "repo": "envirotech-platform",
+   "message": "Rewrite Envirotech README with a product tour, setup guide and operating limits",
+   "date": "2026-12-21T16:44:55Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/81a671c06bc1ba2a05bcbe7118f71c2901be831c",
+   "sha": "81a671c"
   },
   {
    "repo": "envirotech-platform",
-   "message": "Neon: Postgres only (Singapore project); drop Neon Auth from neon.ts",
-   "date": "2026-12-14T16:46:32Z",
-   "url": "https://github.com/Achyut0617/envirotech-platform/commit/95260dd1bfecedc5071113f75cc19a2796abf411",
-   "sha": "95260dd"
+   "message": "Merge pull request #17 from Achyut0617/design/mobile-operations-pilot",
+   "date": "2026-12-21T16:41:35Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/2df565cc12344979d2834664ae716c2ca000ed44",
+   "sha": "2df565c"
   },
   {
-   "repo": "technical-assessments",
-   "message": "Organise repo: root README, CI for botleague-frontend, .gitignore",
-   "date": "2026-12-14T05:23:20Z",
-   "url": "https://github.com/Achyut0617/technical-assessments/commit/f61605a41e53b736169d3c80768fe1753c1848f4",
-   "sha": "f61605a"
+   "repo": "envirotech-platform",
+   "message": "Add manager and mobile design mockup with a four-step pilot walkthrough",
+   "date": "2026-12-21T16:32:40Z",
+   "url": "https://github.com/Achyut0617/envirotech-platform/commit/9091ecfe1ab6b63b0a55148835aae2956d1130ad",
+   "sha": "9091ecf"
   },
   {
-   "repo": "technical-assessments",
-   "message": "Add botleague-frontend with history",
-   "date": "2026-12-14T05:23:11Z",
-   "url": "https://github.com/Achyut0617/technical-assessments/commit/2d323c43813c2014b030bee12ffb6f17515bab5d",
-   "sha": "2d323c4"
+   "repo": "showcase-studio",
+   "message": "Surface implemented features, limits and export commands on the repository landing page",
+   "date": "2026-12-21T15:33:56Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/0727ca2d4084d93c806040cf2ea61dd883cb3deb",
+   "sha": "0727ca2"
   },
   {
-   "repo": "technical-assessments",
-   "message": "Initial commit",
-   "date": "2026-12-14T05:23:11Z",
-   "url": "https://github.com/Achyut0617/technical-assessments/commit/b2484455acc0f82e0ccc83cb3dc0626f00c79479",
-   "sha": "b248445"
+   "repo": "showcase-studio",
+   "message": "Document the end-to-end local preview workflow and model deployment options",
+   "date": "2026-12-21T15:33:53Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/faa6063423379884654f51bd0a11149d4475cf7d",
+   "sha": "faa6063"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "Render a multi-shot silent MP4 in media-enabled test environments",
+   "date": "2026-12-21T15:17:09Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/531a63f6c9aa810600e9152923738cef6a236575",
+   "sha": "531a63f"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "Explain file-scoped retrieval and its offline tests",
+   "date": "2026-12-21T14:35:37Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/8660c0e48e6e736d88036b2c151e0d01325d0fb2",
+   "sha": "8660c0e"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "Document offline file selection coverage",
+   "date": "2026-12-21T14:35:35Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/11fc78c029127e56af862abe4771f78b728a4cd9",
+   "sha": "11fc78c"
+  },
+  {
+   "repo": "GLASSIFYNOTES",
+   "message": "Keep unsaved notes open when Save As is cancelled",
+   "date": "2026-12-21T14:35:08Z",
+   "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/8933553f75264289b6511f8c3c7e506d62e8cf11",
+   "sha": "8933553"
+  },
+  {
+   "repo": "Smartscholar",
+   "message": "Cover file tag selection and malformed queries offline",
+   "date": "2026-12-21T14:35:06Z",
+   "url": "https://github.com/Achyut0617/Smartscholar/commit/260dbdc1df631f661dfbe19c6dcd2deab66b86f4",
+   "sha": "260dbdc"
+  },
+  {
+   "repo": "spring-boot-learning",
+   "message": "Replace old repository links with local Maven project links",
+   "date": "2026-12-21T14:33:22Z",
+   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/9144ae64a34be542a7cfa1f84cbb89fb08385cc9",
+   "sha": "9144ae6"
   },
   {
    "repo": "machine-learning-systems",
-   "message": "Merge GitHub's initial commit",
-   "date": "2026-12-14T04:49:45Z",
-   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/ac1cd0bf31d215e0dbca7cb4ce42fa51e30199f4b4980c4065b4925cd8a03985",
-   "sha": "ac1cd0b"
-  },
-  {
-   "repo": "edge-ai-systems",
-   "message": "Merge GitHub's initial commit",
-   "date": "2026-12-14T04:49:09Z",
-   "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
-   "sha": "f31aae8"
+   "message": "Clarify model comparison limits and link public inference guide",
+   "date": "2026-12-21T14:33:20Z",
+   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/5b93c335a36307111263278b5950ef53d817897bff8aa8bff6834e0434ad87ed",
+   "sha": "5b93c33"
   }
  ],
  "projects": [
@@ -545,34 +545,38 @@
     },
     {
      "name": "Makefile",
-     "pct": 0.7
+     "pct": 0.6
+    },
+    {
+     "name": "Dockerfile",
+     "pct": 0.5
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 239,
-   "files": 124,
+   "commits": 260,
+   "files": 139,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-19T17:40:45Z",
+   "pushed_at": "2026-12-21T15:35:09Z",
    "recent_commits": [
     {
-     "message": "docs: README, CHANGELOG and Stage 2 plan for the record stage",
-     "date": "2026-12-19T17:37:17Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/8ce0e0ce31b5dfd933d792b5a897b339a35ed699",
-     "sha": "8ce0e0c"
+     "message": "Surface implemented features, limits and export commands on the repository landing page",
+     "date": "2026-12-21T15:33:56Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/0727ca2d4084d93c806040cf2ea61dd883cb3deb",
+     "sha": "0727ca2"
     },
     {
-     "message": "cli: showcase record re-records a job's clips, --check finds broken ones",
-     "date": "2026-12-19T17:36:39Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/9586b5b59d2be8e0b3d4e74be0d926140282eeed",
-     "sha": "9586b5b"
+     "message": "Document the end-to-end local preview workflow and model deployment options",
+     "date": "2026-12-21T15:33:53Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/faa6063423379884654f51bd0a11149d4475cf7d",
+     "sha": "faa6063"
     },
     {
-     "message": "record: check clips before the editor trusts them",
-     "date": "2026-12-19T17:35:57Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/f73c1ce136912704aa23946eb4cd48e1ff06af08",
-     "sha": "f73c1ce"
+     "message": "Render a multi-shot silent MP4 in media-enabled test environments",
+     "date": "2026-12-21T15:17:09Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/531a63f6c9aa810600e9152923738cef6a236575",
+     "sha": "531a63f"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
@@ -663,29 +667,29 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 95,
-   "files": 47,
+   "commits": 98,
+   "files": 48,
    "release": null,
    "created_at": "2025-11-19T19:00:13Z",
-   "pushed_at": "2026-12-06T16:59:39Z",
+   "pushed_at": "2026-12-21T14:35:38Z",
    "recent_commits": [
     {
-     "message": "docs: CI badge, test install line and a tests/README",
-     "date": "2026-12-06T16:59:37Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/c691da98d0e4036774a3d062f5969e0c1b4b24d1",
-     "sha": "c691da9"
+     "message": "Explain file-scoped retrieval and its offline tests",
+     "date": "2026-12-21T14:35:37Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/8660c0e48e6e736d88036b2c151e0d01325d0fb2",
+     "sha": "8660c0e"
     },
     {
-     "message": "ci: run unit tests on push and pull request",
-     "date": "2026-12-06T16:59:26Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/d592225da50898ca8078303c2bb9be003dd40e90",
-     "sha": "d592225"
+     "message": "Document offline file selection coverage",
+     "date": "2026-12-21T14:35:35Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/11fc78c029127e56af862abe4771f78b728a4cd9",
+     "sha": "11fc78c"
     },
     {
-     "message": "test(chunker): offline unit tests for sizes, metadata, hashing and JSON export",
-     "date": "2026-12-06T16:59:21Z",
-     "url": "https://github.com/Achyut0617/Smartscholar/commit/9e783127cb8ad4eef42732e4a74396332bfe34a6",
-     "sha": "9e78312"
+     "message": "Cover file tag selection and malformed queries offline",
+     "date": "2026-12-21T14:35:06Z",
+     "url": "https://github.com/Achyut0617/Smartscholar/commit/260dbdc1df631f661dfbe19c6dcd2deab66b86f4",
+     "sha": "260dbdc"
     }
    ],
    "doc": "data/docs/Smartscholar.md",
@@ -700,7 +704,7 @@
    "featured": false,
    "category": "ai",
    "tagline": "Operations platform for an environmental engineering firm: projects, compliance reminders, plant O&M…",
-   "summary": "Operations platform for Envirotech Consultants & Engineers (Thane): effluent/sewage treatment plants, air monitoring and environmental compliance.",
+   "summary": "Built for Envirotech Consultants & Engineers in Thane, India. A manager can turn a won quotation into a project, assign site work and compare expenses with the budget. A site engineer can record a reading against the same client's plant.",
    "problem": "",
    "pipeline": [],
    "specs": [
@@ -711,7 +715,7 @@
     },
     {
      "label": "Files",
-     "value": "107",
+     "value": "110",
      "source": "tree"
     },
     {
@@ -762,32 +766,276 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 6,
-   "files": 107,
+   "commits": 11,
+   "files": 110,
    "release": null,
    "created_at": "2026-12-13T17:20:06Z",
-   "pushed_at": "2026-12-20T14:23:54Z",
+   "pushed_at": "2026-12-21T16:44:56Z",
    "recent_commits": [
     {
-     "message": "Neon: Postgres only (Singapore project); drop Neon Auth from neon.ts",
-     "date": "2026-12-14T16:46:32Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/95260dd1bfecedc5071113f75cc19a2796abf411",
-     "sha": "95260dd"
+     "message": "Rewrite Envirotech README with a product tour, setup guide and operating limits",
+     "date": "2026-12-21T16:44:55Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/81a671c06bc1ba2a05bcbe7118f71c2901be831c",
+     "sha": "81a671c"
     },
     {
-     "message": "Link repo to Neon project; render.yaml takes database URLs from Neon",
-     "date": "2026-12-13T17:49:31Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/10a5f3bfaca1dab0c4c16754abae0c1d28089fa0",
-     "sha": "10a5f3b"
+     "message": "Merge pull request #17 from Achyut0617/design/mobile-operations-pilot",
+     "date": "2026-12-21T16:41:35Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/2df565cc12344979d2834664ae716c2ca000ed44",
+     "sha": "2df565c"
     },
     {
-     "message": "Single-container image for Render: API serves the web app; 404 for missing assets",
-     "date": "2026-12-13T17:34:23Z",
-     "url": "https://github.com/Achyut0617/envirotech-platform/commit/d024f84cadc5735874bd7bac09dee749ec8c8a85",
-     "sha": "d024f84"
+     "message": "Add manager and mobile design mockup with a four-step pilot walkthrough",
+     "date": "2026-12-21T16:32:40Z",
+     "url": "https://github.com/Achyut0617/envirotech-platform/commit/9091ecfe1ab6b63b0a55148835aae2956d1130ad",
+     "sha": "9091ecf"
     }
    ],
    "doc": "data/docs/envirotech-platform.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "GLASSIFYNOTES",
+   "title": "GlassifyNotes",
+   "url": "https://github.com/Achyut0617/GLASSIFYNOTES",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "A frameless, always-on-top transparent note-taking window that saves to Word.",
+   "summary": "A PyQt5 desktop note app with a translucent, frameless window that stays above other apps. Notes, including pasted images, can be saved as .docx.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "UI",
+     "value": "PyQt5, frameless, translucent, always on top",
+     "source": "verified"
+    },
+    {
+     "label": "Export",
+     "value": ".docx via python-docx, images embedded",
+     "source": "verified"
+    },
+    {
+     "label": "Packaging",
+     "value": "PyInstaller spec (main.spec)",
+     "source": "verified"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "PyQt5",
+    "python-docx",
+    "Pillow",
+    "PyInstaller"
+   ],
+   "hardware": "Windows desktop",
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 4,
+   "files": 5,
+   "release": null,
+   "created_at": "2026-02-22T17:40:29Z",
+   "pushed_at": "2026-12-21T14:35:08Z",
+   "recent_commits": [
+    {
+     "message": "Keep unsaved notes open when Save As is cancelled",
+     "date": "2026-12-21T14:35:08Z",
+     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/8933553f75264289b6511f8c3c7e506d62e8cf11",
+     "sha": "8933553"
+    },
+    {
+     "message": "Document desktop setup, export formats and shortcuts",
+     "date": "2026-12-21T14:33:18Z",
+     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/50032e6a04cf063c4195e1d339f1ac47cc08afc4",
+     "sha": "50032e6"
+    },
+    {
+     "message": "Add files via upload",
+     "date": "2026-02-22T17:41:49Z",
+     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/76b765591b52508e56b3b8e393f15c28a3572d7d",
+     "sha": "76b7655"
+    }
+   ],
+   "doc": "data/docs/GLASSIFYNOTES.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "spring-boot-learning",
+   "title": "Spring Boot Projects",
+   "url": "https://github.com/Achyut0617/spring-boot-learning",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "Three Spring Boot backends: multivendor platform, JWT finance app, vendor management.",
+   "summary": "Each project is a standalone Maven app with its full commit history merged in. Secrets come only from environment variables.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Multivendor platform",
+     "value": "Admin / vendor / customer portals · Spring Boot 3.2.5 · Java 17 · PostgreSQL · Docker",
+     "source": "verified"
+    },
+    {
+     "label": "Finance",
+     "value": "JWT register/login · Spring Boot 3.5 · Java 21 · MySQL",
+     "source": "verified"
+    },
+    {
+     "label": "Vendor system",
+     "value": "Onboarding, suppliers, procurement · Spring Security · Thymeleaf · PostgreSQL",
+     "source": "verified"
+    },
+    {
+     "label": "Secrets",
+     "value": "DB_PASSWORD, JWT_SECRET (≥ 64 chars) from environment",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Services",
+     "value": "3"
+    }
+   ],
+   "stack": [
+    "Java 17/21",
+    "Spring Boot 3",
+    "Spring Security",
+    "Thymeleaf",
+    "PostgreSQL",
+    "MySQL",
+    "Docker",
+    "Maven"
+   ],
+   "hardware": null,
+   "status": "shipped",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Java",
+     "pct": 83.5
+    },
+    {
+     "name": "HTML",
+     "pct": 14.7
+    },
+    {
+     "name": "CSS",
+     "pct": 0.9
+    },
+    {
+     "name": "JavaScript",
+     "pct": 0.6
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 29,
+   "files": 134,
+   "release": null,
+   "created_at": "2026-11-04T04:30:56Z",
+   "pushed_at": "2026-12-21T14:33:23Z",
+   "recent_commits": [
+    {
+     "message": "Replace old repository links with local Maven project links",
+     "date": "2026-12-21T14:33:22Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/9144ae64a34be542a7cfa1f84cbb89fb08385cc9",
+     "sha": "9144ae6"
+    },
+    {
+     "message": "README: list the environment variables each project needs",
+     "date": "2026-11-29T12:58:35Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
+     "sha": "0153b49"
+    },
+    {
+     "message": "README: backend reads DB_PASSWORD from the environment",
+     "date": "2026-11-29T12:54:18Z",
+     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/ba02035ddeb0d29e2b8b8b77d9ce107b2508b55b",
+     "sha": "ba02035"
+    }
+   ],
+   "doc": "data/docs/spring-boot-learning.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "machine-learning-systems",
+   "title": "Machine Learning Systems",
+   "url": "https://github.com/Achyut0617/machine-learning-systems",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Machine learning systems: distributed training, federated learning and MLOps projects",
+   "summary": "Machine learning beyond a single notebook: how models are trained across devices, how training is split between data, model and clients, and how models are tracked, packaged and served (MLOps).",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Python (100.0%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "14",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 100.0
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 7,
+   "files": 14,
+   "release": null,
+   "created_at": "2026-12-14T04:47:39Z",
+   "pushed_at": "2026-12-21T14:33:21Z",
+   "recent_commits": [
+    {
+     "message": "Clarify model comparison limits and link public inference guide",
+     "date": "2026-12-21T14:33:20Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/5b93c335a36307111263278b5950ef53d817897bff8aa8bff6834e0434ad87ed",
+     "sha": "5b93c33"
+    },
+    {
+     "message": "Merge GitHub's initial commit",
+     "date": "2026-12-14T04:49:45Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/ac1cd0bf31d215e0dbca7cb4ce42fa51e30199f4b4980c4065b4925cd8a03985",
+     "sha": "ac1cd0b"
+    },
+    {
+     "message": "Initial commit",
+     "date": "2026-12-14T04:47:41Z",
+     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/4314d6090c09eeaaffacf5c348a92f4a02034246b84f79373724e4db42501194",
+     "sha": "4314d60"
+    }
+   ],
+   "doc": "data/docs/machine-learning-systems.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -861,12 +1109,18 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 40,
+   "commits": 41,
    "files": 40,
    "release": null,
    "created_at": "2026-12-14T04:46:30Z",
-   "pushed_at": "2026-12-16T09:24:14Z",
+   "pushed_at": "2026-12-21T14:33:17Z",
    "recent_commits": [
+    {
+     "message": "Guide readers to CUDA kernels, host tests and pending benchmarks",
+     "date": "2026-12-21T14:33:17Z",
+     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/81cf2106a66fbe4438d5e2196397a963a50acc2e",
+     "sha": "81cf210"
+    },
     {
      "message": "README: add scan/histogram and image-convolution projects, update roadmap and build notes",
      "date": "2026-12-16T09:24:11Z",
@@ -878,15 +1132,104 @@
      "date": "2026-12-16T09:23:58Z",
      "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/b1b3a88520304f992b2b98bb836850377e84e9c1",
      "sha": "b1b3a88"
-    },
-    {
-     "message": "cuda-image-convolution: README comparing the four versions and how they scale with radius",
-     "date": "2026-12-16T09:23:58Z",
-     "url": "https://github.com/Achyut0617/cuda-gpu-computing/commit/a42335aa10de926302a2a8ff277b2b616bec24fe",
-     "sha": "a42335a"
     }
    ],
    "doc": "data/docs/cuda-gpu-computing.md",
+   "generated_by": "readme-mapper"
+  },
+  {
+   "name": "edge-ai-systems",
+   "title": "Edge Ai Systems",
+   "url": "https://github.com/Achyut0617/edge-ai-systems",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "ai",
+   "tagline": "Edge AI semester projects: voice-controlled robot agent, Jetson Orin Nano rehab motion evaluator,…",
+   "summary": "AI that runs where the data is: on a Jetson board, a local machine or a sensor gateway, with no cloud round trip. All three were built as graded semester projects in my B.Tech in Computer Science and Engineering (AI & Edge Computing). Each one also has features I added myself, beyond what the semester brief asked for.",
+   "problem": "",
+   "pipeline": [],
+   "specs": [
+    {
+     "label": "Main language",
+     "value": "Python (61.1%)",
+     "source": "metadata"
+    },
+    {
+     "label": "Files",
+     "value": "162",
+     "source": "tree"
+    },
+    {
+     "label": "Test files",
+     "value": "14",
+     "source": "tree"
+    },
+    {
+     "label": "CI",
+     "value": "GitHub Actions",
+     "source": "tree"
+    }
+   ],
+   "metrics": [],
+   "stack": [
+    "Python",
+    "HTML",
+    "JavaScript"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 61.1
+    },
+    {
+     "name": "HTML",
+     "pct": 29.7
+    },
+    {
+     "name": "JavaScript",
+     "pct": 5.7
+    },
+    {
+     "name": "CSS",
+     "pct": 1.9
+    },
+    {
+     "name": "Shell",
+     "pct": 1.4
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 70,
+   "files": 162,
+   "release": null,
+   "created_at": "2026-12-14T04:46:57Z",
+   "pushed_at": "2026-12-21T14:32:51Z",
+   "recent_commits": [
+    {
+     "message": "Link edge projects to public tests and distinguish estimates from results",
+     "date": "2026-12-21T14:32:51Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/e249e8936f7bbff4a43dd02c0ebca62cec4e1d80",
+     "sha": "e249e89"
+    },
+    {
+     "message": "Merge GitHub's initial commit",
+     "date": "2026-12-14T04:49:09Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
+     "sha": "f31aae8"
+    },
+    {
+     "message": "Initial commit",
+     "date": "2026-12-14T04:46:59Z",
+     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/ef837ea566bee952ce256ced4e023ca15553b6e0",
+     "sha": "ef837ea"
+    }
+   ],
+   "doc": "data/docs/edge-ai-systems.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -969,168 +1312,6 @@
     }
    ],
    "doc": "data/docs/technical-assessments.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "edge-ai-systems",
-   "title": "Edge Ai Systems",
-   "url": "https://github.com/Achyut0617/edge-ai-systems",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "Edge AI semester projects: voice-controlled robot agent, Jetson Orin Nano rehab motion evaluator,…",
-   "summary": "AI that runs where the data is: on a Jetson board, a local machine or a sensor gateway, with no cloud round trip. All three were built as graded semester projects in my B.Tech in Computer Science and Engineering (AI & Edge Computing). Each one also has features I added myself, beyond what the semester brief asked for.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Main language",
-     "value": "Python (61.1%)",
-     "source": "metadata"
-    },
-    {
-     "label": "Files",
-     "value": "162",
-     "source": "tree"
-    },
-    {
-     "label": "Test files",
-     "value": "14",
-     "source": "tree"
-    },
-    {
-     "label": "CI",
-     "value": "GitHub Actions",
-     "source": "tree"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "HTML",
-    "JavaScript"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 61.1
-    },
-    {
-     "name": "HTML",
-     "pct": 29.7
-    },
-    {
-     "name": "JavaScript",
-     "pct": 5.7
-    },
-    {
-     "name": "CSS",
-     "pct": 1.9
-    },
-    {
-     "name": "Shell",
-     "pct": 1.4
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 69,
-   "files": 162,
-   "release": null,
-   "created_at": "2026-12-14T04:46:57Z",
-   "pushed_at": "2026-12-14T04:52:14Z",
-   "recent_commits": [
-    {
-     "message": "Merge GitHub's initial commit",
-     "date": "2026-12-14T04:49:09Z",
-     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/f31aae8f9775b7df4f65c2ed37575e7274cf5e68",
-     "sha": "f31aae8"
-    },
-    {
-     "message": "Initial commit",
-     "date": "2026-12-14T04:46:59Z",
-     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/ef837ea566bee952ce256ced4e023ca15553b6e0",
-     "sha": "ef837ea"
-    },
-    {
-     "message": "README: note all three are graded semester projects extended with my own features",
-     "date": "2026-12-14T04:43:09Z",
-     "url": "https://github.com/Achyut0617/edge-ai-systems/commit/865ca78c69e8b3684a7ebb5ac603d805d4267eee",
-     "sha": "865ca78"
-    }
-   ],
-   "doc": "data/docs/edge-ai-systems.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "machine-learning-systems",
-   "title": "Machine Learning Systems",
-   "url": "https://github.com/Achyut0617/machine-learning-systems",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "ai",
-   "tagline": "Machine learning systems: distributed training, federated learning and MLOps projects",
-   "summary": "Machine learning beyond a single notebook: how models are trained across devices, how training is split between data, model and clients, and how models are tracked, packaged and served (MLOps).",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Main language",
-     "value": "Python (100.0%)",
-     "source": "metadata"
-    },
-    {
-     "label": "Files",
-     "value": "14",
-     "source": "tree"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 100.0
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 6,
-   "files": 14,
-   "release": null,
-   "created_at": "2026-12-14T04:47:39Z",
-   "pushed_at": "2026-12-14T04:50:10Z",
-   "recent_commits": [
-    {
-     "message": "Merge GitHub's initial commit",
-     "date": "2026-12-14T04:49:45Z",
-     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/ac1cd0bf31d215e0dbca7cb4ce42fa51e30199f4b4980c4065b4925cd8a03985",
-     "sha": "ac1cd0b"
-    },
-    {
-     "message": "Initial commit",
-     "date": "2026-12-14T04:47:41Z",
-     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/4314d6090c09eeaaffacf5c348a92f4a02034246b84f79373724e4db42501194",
-     "sha": "4314d60"
-    },
-    {
-     "message": "Organise repo: root README and roadmap, project README, .gitignore; drop committed __pycache__",
-     "date": "2026-12-14T04:34:03Z",
-     "url": "https://github.com/Achyut0617/machine-learning-systems/commit/7fe793f3213706e33a1e16c74ee7fa1d1f81d7eb4be076bc9426d6fe3b792c8d",
-     "sha": "7fe793f"
-    }
-   ],
-   "doc": "data/docs/machine-learning-systems.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -1232,107 +1413,6 @@
     }
    ],
    "doc": "data/docs/StealthLedger-v1.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "spring-boot-learning",
-   "title": "Spring Boot Projects",
-   "url": "https://github.com/Achyut0617/spring-boot-learning",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "apps",
-   "tagline": "Three Spring Boot backends: multivendor platform, JWT finance app, vendor management.",
-   "summary": "Each project is a standalone Maven app with its full commit history merged in. Secrets come only from environment variables.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "Multivendor platform",
-     "value": "Admin / vendor / customer portals · Spring Boot 3.2.5 · Java 17 · PostgreSQL · Docker",
-     "source": "verified"
-    },
-    {
-     "label": "Finance",
-     "value": "JWT register/login · Spring Boot 3.5 · Java 21 · MySQL",
-     "source": "verified"
-    },
-    {
-     "label": "Vendor system",
-     "value": "Onboarding, suppliers, procurement · Spring Security · Thymeleaf · PostgreSQL",
-     "source": "verified"
-    },
-    {
-     "label": "Secrets",
-     "value": "DB_PASSWORD, JWT_SECRET (≥ 64 chars) from environment",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Services",
-     "value": "3"
-    }
-   ],
-   "stack": [
-    "Java 17/21",
-    "Spring Boot 3",
-    "Spring Security",
-    "Thymeleaf",
-    "PostgreSQL",
-    "MySQL",
-    "Docker",
-    "Maven"
-   ],
-   "hardware": null,
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Java",
-     "pct": 83.5
-    },
-    {
-     "name": "HTML",
-     "pct": 14.7
-    },
-    {
-     "name": "CSS",
-     "pct": 0.9
-    },
-    {
-     "name": "JavaScript",
-     "pct": 0.6
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 28,
-   "files": 134,
-   "release": null,
-   "created_at": "2026-11-04T04:30:56Z",
-   "pushed_at": "2026-11-29T13:02:31Z",
-   "recent_commits": [
-    {
-     "message": "README: list the environment variables each project needs",
-     "date": "2026-11-29T12:58:35Z",
-     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/0153b49aa386bbda345015eda7003700f9796341",
-     "sha": "0153b49"
-    },
-    {
-     "message": "README: backend reads DB_PASSWORD from the environment",
-     "date": "2026-11-29T12:54:18Z",
-     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/ba02035ddeb0d29e2b8b8b77d9ce107b2508b55b",
-     "sha": "ba02035"
-    },
-    {
-     "message": "Organise merged projects: root README, shared .gitignore, drop build output, fix missing AuthResponse import in finance",
-     "date": "2026-11-29T12:52:35Z",
-     "url": "https://github.com/Achyut0617/spring-boot-learning/commit/3a8c05d5211405562e37a1628d199adc3ead8fb8",
-     "sha": "3a8c05d"
-    }
-   ],
-   "doc": "data/docs/spring-boot-learning.md",
    "generated_by": "readme-mapper"
   },
   {
@@ -1512,76 +1592,6 @@
     }
    ],
    "doc": "data/docs/botleague-assignment.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "GLASSIFYNOTES",
-   "title": "GlassifyNotes",
-   "url": "https://github.com/Achyut0617/GLASSIFYNOTES",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "apps",
-   "tagline": "A frameless, always-on-top transparent note-taking window that saves to Word.",
-   "summary": "A PyQt5 desktop note app with a translucent, frameless window that stays above other apps. Notes, including pasted images, can be saved as .docx.",
-   "problem": "",
-   "pipeline": [],
-   "specs": [
-    {
-     "label": "UI",
-     "value": "PyQt5, frameless, translucent, always on top",
-     "source": "verified"
-    },
-    {
-     "label": "Export",
-     "value": ".docx via python-docx, images embedded",
-     "source": "verified"
-    },
-    {
-     "label": "Packaging",
-     "value": "PyInstaller spec (main.spec)",
-     "source": "verified"
-    }
-   ],
-   "metrics": [],
-   "stack": [
-    "Python",
-    "PyQt5",
-    "python-docx",
-    "Pillow",
-    "PyInstaller"
-   ],
-   "hardware": "Windows desktop",
-   "status": "shipped",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 100.0
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 2,
-   "files": 5,
-   "release": null,
-   "created_at": "2026-02-22T17:40:29Z",
-   "pushed_at": "2026-02-22T17:41:50Z",
-   "recent_commits": [
-    {
-     "message": "Add files via upload",
-     "date": "2026-02-22T17:41:49Z",
-     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/76b765591b52508e56b3b8e393f15c28a3572d7d",
-     "sha": "76b7655"
-    },
-    {
-     "message": "Initial commit",
-     "date": "2026-02-22T17:40:38Z",
-     "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/ab8336abcf2f007eaff91f5eeecd7bb22a7f9c2e",
-     "sha": "ab8336a"
-    }
-   ],
-   "doc": "data/docs/GLASSIFYNOTES.md",
    "generated_by": "readme-mapper"
   }
  ]

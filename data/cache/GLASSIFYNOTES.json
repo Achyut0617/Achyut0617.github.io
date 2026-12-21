@@ -1,9 +1,9 @@
 {
- "hash": "e02fc4e16043d49f",
+ "hash": "06be0b9967e739db",
  "generated_by": "readme-mapper",
  "info": {
   "tagline": "Transperent note taking app !!!",
-  "summary": "Transperent note taking app !!!",
+  "summary": "A small, always-on-top desktop editor for taking notes while reading or watching a lecture. The window fades to 30% opacity when the pointer leaves the editor and returns to 75% when you move back over it.",
   "problem": "",
   "pipeline": [],
   "specs": [
@@ -24,7 +24,7 @@
   ],
   "hardware": null,
   "status": "active",
-  "aether_markdown": "# GLASSIFYNOTES\n*Transperent note taking app !!!*\n> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### GLASSIFYNOTES\nTransperent note taking app !!!\n\n## 05 · Architecture\n_Not covered in the README yet._\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n_No diagram yet._\n\n## 08 · Implementation\n_Not covered in the README yet._\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python |\n| Files | 5 |\n| Commits | 2 |\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
+  "aether_markdown": "# GLASSIFYNOTES\n*Transperent note taking app !!!*\n> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.\n\n## 01 · Introduction\n_Not covered in the README yet._\n\n## 02 · Motivation\n_Not covered in the README yet._\n\n## 03 · First principles\n_Not covered in the README yet._\n\n## 04 · Mechanism\n### GlassifyNotes\nA small, always-on-top desktop editor for taking notes while reading or watching a lecture. The window fades to 30% opacity when the pointer leaves the editor and returns to 75% when you move back over it.\n### Try it\nType a note, paste an image and press **Ctrl+Shift+S**. Choose a filename ending in `.docx` for Word or `.html` for a browser. Open the saved file to check the result.\n\n| Shortcut | Action |\n|---|---|\n| Ctrl+V | Paste clipboard content |\n| Ctrl+S | Save |\n| Ctrl+Shift+S | Save as |\n| Ctrl+Q | Save and exit |\n\nThe [desktop application](main.py) uses PyQt5 for the editor and python-docx for Word export.\n\n## 05 · Architecture\n_Not covered in the README yet._\n\n## 06 · Mathematics & key formulas\n_Not covered in the README yet._\n\n## 07 · Diagram\n_No diagram yet._\n\n## 08 · Implementation\n### Run locally\nFrom the repository root, create a Python environment in PowerShell.\n\n```powershell\npython -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install PyQt5 python-docx beautifulsoup4 Pillow\n.\\.venv\\Scripts\\python.exe main.py\n```\n\nOn macOS or Linux, replace `.\\.venv\\Scripts\\python.exe` with `./.venv/bin/python`.\n\n## 09 · Experiments & results\n_Not covered in the README yet._\n\n## 10 · Applications\n_Not covered in the README yet._\n\n## 11 · Comparisons\n_Not covered in the README yet._\n\n## 12 · Trade-offs & limitations\n_Not covered in the README yet._\n\n## 13 · Research & next steps\n_Not covered in the README yet._\n\n## 14 · Quick reference\n| Item | Value |\n|---|---|\n| Stack | Python |\n| Files | 5 |\n| Commits | 4 |\n\nRun:\n```bash\npython -m venv .venv\n.\\.venv\\Scripts\\python.exe -m pip install PyQt5 python-docx beautifulsoup4 Pillow\n.\\.venv\\Scripts\\python.exe main.py\n```\n\n## 15 · Checkpoint questions\n_Generated with the full AETHER pass._\n",
   "generated_by": "readme-mapper"
  }
 }

@@ -14,6 +14,14 @@ _Not covered in the README yet._
 ## 04 · Mechanism
 ### SmartScholar
 SmartScholar is a document-grounded study and research assistant. You point it at a folder of documents (PDF, DOCX or TXT). It indexes them into a local vector database, and you chat with a local LLM whose answers are built from passages retrieved from those documents.
+### Check which documents the query selects
+After indexing two files named `lecture.txt` and `notes.pdf`, compare these prompts in a new session.
+
+- `What does the lecture say about cache locality?` uses semantic retrieval.
+- `Using [[lecture.txt]], explain cache locality.` requests the named file.
+- `Compare [[lecture.txt]] with [[notes.pdf]] on cache locality.` requests both files.
+
+Inspect the [file-tag parser](src/smartscholar/query_processing/query_filetags_extractor.py) or run `pytest -q tests/unit/test_filetags.py` to check parsing independently. These tests do not measure retrieval quality or answer accuracy.
 ### Windows .venvScriptsactivate     macOS/Linux source .venv/bin/activate
 pip install -e .
 ollama pull phi
@@ -116,7 +124,7 @@ pip install pytest langchain-text-splitters tiktoken
 pytest
 ```
 
-The unit tests run without Qdrant, Ollama or downloaded models. They cover the chunker and run in GitHub Actions on every push. Integration tests do not exist yet. See [tests/README.md](tests/README.md).
+The unit tests run without Qdrant, Ollama or downloaded models. They cover the chunker and [file-tag extraction](tests/unit/test_filetags.py) and run in GitHub Actions on every push. Integration tests do not exist yet. See [tests/README.md](tests/README.md).
 
 ## 10 · Applications
 ### Implemented features
@@ -153,8 +161,8 @@ Enable and test the query classifier, or remove it. Add integration tests for Qd
 | Item | Value |
 |---|---|
 | Stack | Python, PyMuPDF, python-docx, langchain-text-splitters, tiktoken, sentence-transformers, numpy, qdrant-client, torch |
-| Files | 47 |
-| Commits | 95 |
+| Files | 48 |
+| Commits | 98 |
 
 Run:
 ```bash

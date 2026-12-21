@@ -1,6 +1,6 @@
 # spring-boot-learning
 *A consolidated repository containing my Spring Boot learning projects, hands-on exercises, and…*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -17,19 +17,19 @@ A consolidated repository containing my Spring Boot learning projects, hands-on 
 
 Each project is a standalone Maven app in its own folder, merged here with its full commit history.
 
-| Folder | Project | Stack | Database | Original repo |
-|---|---|---|---|---|
-| [`backend/`](backend) | Multivendor platform (admin / vendor / customer portals) | Spring Boot 3.2.5, Java 17, Docker | PostgreSQL | [backend](https://github.com/Achyut0617/backend) |
-| [`finance/`](finance) | Finance app with JWT register/login | Spring Boot 3.5, Java 21 | MySQL | [finance](https://github.com/Achyut0617/finance) |
-| [`vendorsystem/`](vendorsystem) | Vendor Management System (onboarding, suppliers, procurement) | Spring Boot 3.5, Java 21, Spring Security, Thymeleaf | PostgreSQL | [vendorsystem](https://github.com/Achyut0617/vendorsystem) |
+| Folder | Project | Stack | Database |
+|---|---|---|---|
+| [`backend/`](backend) | Multivendor platform (admin / vendor / customer portals) | Spring Boot 3.2.5, Java 17, Docker | PostgreSQL |
+| [`finance/`](finance) | Finance app with JWT register/login | Spring Boot 3.5, Java 21 | MySQL |
+| [`vendorsystem/`](vendorsystem) | Vendor Management System (onboarding, suppliers, procurement) | Spring Boot 3.5, Java 21, Spring Security, Thymeleaf | PostgreSQL |
 ### Secrets come from environment variables
 No passwords or keys are stored in this repo. Set these before running:
 
-| Project | Variables |
-|---|---|
-| `backend/` | `DB_PASSWORD` (Supabase/PostgreSQL), `JWT_SECRET` (at least 64 characters) |
-| `finance/` | `DB_PASSWORD` (MySQL) |
-| `vendorsystem/` | `DB_PASSWORD` if you enable one of the PostgreSQL blocks in `application.properties` |
+| Project |
+|---|
+| `backend/` |
+| `finance/` |
+| `vendorsystem/` |
 
 PowerShell: `$env:DB_PASSWORD = "..."` · Docker: `docker run -e DB_PASSWORD=... -e JWT_SECRET=... backend`
 
@@ -49,6 +49,8 @@ flowchart LR
 Top-level folders of the repository.
 
 ## 08 · Implementation
+### Build files
+Check the Maven configuration for [backend](backend/pom.xml), [finance](finance/pom.xml) or [vendorsystem](vendorsystem/pom.xml) before selecting a JDK.
 ### Run a project
 ```
 cd finance          # or vendorsystem
@@ -79,7 +81,7 @@ _Not covered in the README yet._
 |---|---|
 | Stack | Java, HTML, CSS, JavaScript |
 | Files | 134 |
-| Commits | 28 |
+| Commits | 29 |
 
 Run:
 ```bash
