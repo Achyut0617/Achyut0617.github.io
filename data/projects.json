@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T10:15:35+00:00",
+ "generated_at": "2026-12-22T19:20:47+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 709,
+  "commits": 725,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "showcase-studio",
+   "message": "Merge pull request #1 from Achyut0617/improve/preview-review",
+   "date": "2026-12-22T15:44:20Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/e0d1ec851e6ce74b76d64efa023595d4b827fbdd",
+   "sha": "e0d1ec8"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "Document private preview preflight and integrity checks",
+   "date": "2026-12-22T15:43:21Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/c62810cfb867b9b8567fedf0d655c15d80174ef0",
+   "sha": "c62810c"
+  },
+  {
+   "repo": "showcase-studio",
+   "message": "Exercise preflight, render, and verification in the real media smoke test",
+   "date": "2026-12-22T15:43:15Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/d47a6d3617fdde8de60c10f7c464f8aab0c2b559",
+   "sha": "d47a6d3"
+  },
   {
    "repo": "envirotech-platform",
    "message": "Rewrite Envirotech README with a product tour, setup guide and operating limits",
@@ -53,27 +74,6 @@
    "date": "2026-12-21T16:32:40Z",
    "url": "https://github.com/Achyut0617/envirotech-platform/commit/9091ecfe1ab6b63b0a55148835aae2956d1130ad",
    "sha": "9091ecf"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "Surface implemented features, limits and export commands on the repository landing page",
-   "date": "2026-12-21T15:33:56Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/0727ca2d4084d93c806040cf2ea61dd883cb3deb",
-   "sha": "0727ca2"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "Document the end-to-end local preview workflow and model deployment options",
-   "date": "2026-12-21T15:33:53Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/faa6063423379884654f51bd0a11149d4475cf7d",
-   "sha": "faa6063"
-  },
-  {
-   "repo": "showcase-studio",
-   "message": "Render a multi-shot silent MP4 in media-enabled test environments",
-   "date": "2026-12-21T15:17:09Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/531a63f6c9aa810600e9152923738cef6a236575",
-   "sha": "531a63f"
   },
   {
    "repo": "Smartscholar",
@@ -541,42 +541,38 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.9
+     "pct": 98.8
     },
     {
      "name": "Makefile",
-     "pct": 0.6
-    },
-    {
-     "name": "Dockerfile",
-     "pct": 0.5
+     "pct": 0.7
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 260,
-   "files": 139,
+   "commits": 276,
+   "files": 143,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-21T15:35:09Z",
+   "pushed_at": "2026-12-22T15:44:20Z",
    "recent_commits": [
     {
-     "message": "Surface implemented features, limits and export commands on the repository landing page",
-     "date": "2026-12-21T15:33:56Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/0727ca2d4084d93c806040cf2ea61dd883cb3deb",
-     "sha": "0727ca2"
+     "message": "Merge pull request #1 from Achyut0617/improve/preview-review",
+     "date": "2026-12-22T15:44:20Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/e0d1ec851e6ce74b76d64efa023595d4b827fbdd",
+     "sha": "e0d1ec8"
     },
     {
-     "message": "Document the end-to-end local preview workflow and model deployment options",
-     "date": "2026-12-21T15:33:53Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/faa6063423379884654f51bd0a11149d4475cf7d",
-     "sha": "faa6063"
+     "message": "Document private preview preflight and integrity checks",
+     "date": "2026-12-22T15:43:21Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/c62810cfb867b9b8567fedf0d655c15d80174ef0",
+     "sha": "c62810c"
     },
     {
-     "message": "Render a multi-shot silent MP4 in media-enabled test environments",
-     "date": "2026-12-21T15:17:09Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/531a63f6c9aa810600e9152923738cef6a236575",
-     "sha": "531a63f"
+     "message": "Exercise preflight, render, and verification in the real media smoke test",
+     "date": "2026-12-22T15:43:15Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/d47a6d3617fdde8de60c10f7c464f8aab0c2b559",
+     "sha": "d47a6d3"
     }
    ],
    "doc": "data/docs/showcase-studio.md",

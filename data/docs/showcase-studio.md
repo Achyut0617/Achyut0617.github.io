@@ -361,9 +361,9 @@ showcase voice new --name "Achyut Yesare" --part 2
 ## 14 · Quick reference
 | Item | Value |
 |---|---|
-| Stack | Python, Makefile, Dockerfile |
-| Files | 139 |
-| Commits | 260 |
+| Stack | Python, Makefile |
+| Files | 143 |
+| Commits | 276 |
 
 Run:
 ```bash
