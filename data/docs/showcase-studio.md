@@ -36,7 +36,13 @@ and code snapshots, subtitles and optional offline English narration.
 ```bash
 showcase run ./my-project --until write_script
 showcase export JOB --silent  # replace JOB with the printed job path
+showcase inspect-preview PREVIEW  # replace PREVIEW with the exported preview directory
+showcase review-preview PREVIEW   # open its private review.html locally
 ```
+
+Inspect verified chapter timestamps and simulated shots before sharing. Generate an
+offline HTML review with a video player and transcript; it does not publish or approve
+the video.
 
 Voice cloning, full-motion editing and automatic publishing remain planned.
 
@@ -362,13 +368,15 @@ showcase voice new --name "Achyut Yesare" --part 2
 | Item | Value |
 |---|---|
 | Stack | Python, Makefile |
-| Files | 143 |
-| Commits | 276 |
+| Files | 147 |
+| Commits | 293 |
 
 Run:
 ```bash
 showcase run ./my-project --until write_script
 showcase export JOB --silent  # replace JOB with the printed job path
+showcase inspect-preview PREVIEW  # replace PREVIEW with the exported preview directory
+showcase review-preview PREVIEW   # open its private review.html locally
 ```
 
 ## 15 · Checkpoint questions

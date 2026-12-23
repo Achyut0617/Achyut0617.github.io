@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T10:01:04+00:00",
+ "generated_at": "2026-12-23T19:00:25+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 725,
+  "commits": 742,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "Merge pull request #1 from Achyut0617/improve/preview-review",
-   "date": "2026-12-22T15:44:20Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/e0d1ec851e6ce74b76d64efa023595d4b827fbdd",
-   "sha": "e0d1ec8"
+   "message": "Surface offline preview review in the quick start and changelog",
+   "date": "2026-12-23T16:40:42Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/14534e8deb67ed8b56d3ea145ee1d16925f903cd",
+   "sha": "14534e8"
   },
   {
    "repo": "showcase-studio",
-   "message": "Document private preview preflight and integrity checks",
-   "date": "2026-12-22T15:43:21Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/c62810cfb867b9b8567fedf0d655c15d80174ef0",
-   "sha": "c62810c"
+   "message": "Document offline review workflow and its privacy and filesystem limits",
+   "date": "2026-12-23T16:40:30Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/f8f51e953fe6aee114a4c16eae8bde15dd034a7c",
+   "sha": "f8f51e9"
   },
   {
    "repo": "showcase-studio",
-   "message": "Exercise preflight, render, and verification in the real media smoke test",
-   "date": "2026-12-22T15:43:15Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/d47a6d3617fdde8de60c10f7c464f8aab0c2b559",
-   "sha": "d47a6d3"
+   "message": "Expose local inspection and review generation in Make help",
+   "date": "2026-12-23T16:40:21Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/dbf3d9c704c381ef0a688f0d002037a594216ddd",
+   "sha": "dbf3d9c"
   },
   {
    "repo": "envirotech-platform",
@@ -550,29 +550,29 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 276,
-   "files": 143,
+   "commits": 293,
+   "files": 147,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-22T15:44:20Z",
+   "pushed_at": "2026-12-23T16:40:51Z",
    "recent_commits": [
     {
-     "message": "Merge pull request #1 from Achyut0617/improve/preview-review",
-     "date": "2026-12-22T15:44:20Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/e0d1ec851e6ce74b76d64efa023595d4b827fbdd",
-     "sha": "e0d1ec8"
+     "message": "Surface offline preview review in the quick start and changelog",
+     "date": "2026-12-23T16:40:42Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/14534e8deb67ed8b56d3ea145ee1d16925f903cd",
+     "sha": "14534e8"
     },
     {
-     "message": "Document private preview preflight and integrity checks",
-     "date": "2026-12-22T15:43:21Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/c62810cfb867b9b8567fedf0d655c15d80174ef0",
-     "sha": "c62810c"
+     "message": "Document offline review workflow and its privacy and filesystem limits",
+     "date": "2026-12-23T16:40:30Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/f8f51e953fe6aee114a4c16eae8bde15dd034a7c",
+     "sha": "f8f51e9"
     },
     {
-     "message": "Exercise preflight, render, and verification in the real media smoke test",
-     "date": "2026-12-22T15:43:15Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/d47a6d3617fdde8de60c10f7c464f8aab0c2b559",
-     "sha": "d47a6d3"
+     "message": "Expose local inspection and review generation in Make help",
+     "date": "2026-12-23T16:40:21Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/dbf3d9c704c381ef0a688f0d002037a594216ddd",
+     "sha": "dbf3d9c"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
