@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:12:18+00:00",
+ "generated_at": "2026-12-26T10:00:15+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 742,
+  "commits": 772,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "Surface offline preview review in the quick start and changelog",
-   "date": "2026-12-23T16:40:42Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/14534e8deb67ed8b56d3ea145ee1d16925f903cd",
-   "sha": "14534e8"
+   "message": "S4: Update the quick start and changelog for the reviewed release workflow",
+   "date": "2026-12-26T04:59:46Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/5e9dab81ea77916ec3634b1b858ef44f23adab0d",
+   "sha": "5e9dab8"
   },
   {
    "repo": "showcase-studio",
-   "message": "Document offline review workflow and its privacy and filesystem limits",
-   "date": "2026-12-23T16:40:30Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/f8f51e953fe6aee114a4c16eae8bde15dd034a7c",
-   "sha": "f8f51e9"
+   "message": "S3: Document walkthrough rendering, highlight review and job recovery",
+   "date": "2026-12-26T04:59:44Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/15b1009f77c6db11163965281f0d6134d33e754b",
+   "sha": "15b1009"
   },
   {
    "repo": "showcase-studio",
-   "message": "Expose local inspection and review generation in Make help",
-   "date": "2026-12-23T16:40:21Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/dbf3d9c704c381ef0a688f0d002037a594216ddd",
-   "sha": "dbf3d9c"
+   "message": "S4: Document channel authorization and recovery after interrupted uploads",
+   "date": "2026-12-26T04:59:44Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/23d8d580ef82f4ff2247e1b2c8e5e9943faca32e",
+   "sha": "23d8d58"
   },
   {
    "repo": "envirotech-platform",
@@ -541,38 +541,38 @@
    "languages": [
     {
      "name": "Python",
-     "pct": 98.8
+     "pct": 99.0
     },
     {
      "name": "Makefile",
-     "pct": 0.7
+     "pct": 0.6
     }
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 293,
-   "files": 147,
+   "commits": 323,
+   "files": 160,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-23T16:40:51Z",
+   "pushed_at": "2026-12-26T04:59:58Z",
    "recent_commits": [
     {
-     "message": "Surface offline preview review in the quick start and changelog",
-     "date": "2026-12-23T16:40:42Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/14534e8deb67ed8b56d3ea145ee1d16925f903cd",
-     "sha": "14534e8"
+     "message": "S4: Update the quick start and changelog for the reviewed release workflow",
+     "date": "2026-12-26T04:59:46Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/5e9dab81ea77916ec3634b1b858ef44f23adab0d",
+     "sha": "5e9dab8"
     },
     {
-     "message": "Document offline review workflow and its privacy and filesystem limits",
-     "date": "2026-12-23T16:40:30Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/f8f51e953fe6aee114a4c16eae8bde15dd034a7c",
-     "sha": "f8f51e9"
+     "message": "S3: Document walkthrough rendering, highlight review and job recovery",
+     "date": "2026-12-26T04:59:44Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/15b1009f77c6db11163965281f0d6134d33e754b",
+     "sha": "15b1009"
     },
     {
-     "message": "Expose local inspection and review generation in Make help",
-     "date": "2026-12-23T16:40:21Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/dbf3d9c704c381ef0a688f0d002037a594216ddd",
-     "sha": "dbf3d9c"
+     "message": "S4: Document channel authorization and recovery after interrupted uploads",
+     "date": "2026-12-26T04:59:44Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/23d8d580ef82f4ff2247e1b2c8e5e9943faca32e",
+     "sha": "23d8d58"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
