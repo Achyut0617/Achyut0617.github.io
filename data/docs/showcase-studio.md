@@ -205,6 +205,10 @@ flowchart LR
 
 ## 08 · Implementation
 ### Quick start
+For a small local trial, run `showcase run examples/caption-clock --until write_script`.
+The [Caption Clock pilot](docs/caption-clock.md) shows how to check the generated brief,
+distinguish recorded output from a simulated command and review a narrated video.
+
 With Python and the media tools installed:
 
 ```bash
@@ -357,8 +361,8 @@ showcase voice new --name "Achyut Yesare" --part 2
 | Item | Value |
 |---|---|
 | Stack | Python, Makefile |
-| Files | 160 |
-| Commits | 323 |
+| Files | 168 |
+| Commits | 353 |
 
 Run:
 ```bash
