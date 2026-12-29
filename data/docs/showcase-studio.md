@@ -51,6 +51,10 @@ Use Python 3.11 or newer, Git, FFmpeg with FFprobe, and eSpeak NG. Choose
 Personal narration uses `--voice xtts`, a local model and a confirmed recording.
 The [optional analysis model](#the-llm) can fill in the project brief. Without
 one, the docs mark information that needs an author's input.
+### Shared releases
+Run `showcase verify-package RELEASE.zip` to check a received release without the
+original job. Use `--sha256` with a separately supplied digest for comparison.
+See [the local preview guide](docs/local-preview.md).
 ### The LLM
 Gemini is the default. For a local brief, follow the [Ollama setup](docs/local-preview.md).
 Both providers use the shared usage log and brief validation.
@@ -361,8 +365,8 @@ showcase voice new --name "Achyut Yesare" --part 2
 | Item | Value |
 |---|---|
 | Stack | Python, Makefile |
-| Files | 170 |
-| Commits | 368 |
+| Files | 172 |
+| Commits | 384 |
 
 Run:
 ```bash

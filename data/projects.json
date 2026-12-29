@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T07:08:48+00:00",
+ "generated_at": "2026-12-29T17:16:58+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,30 +29,30 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 817,
+  "commits": 833,
   "stars": 0
  },
  "activity": [
   {
    "repo": "showcase-studio",
-   "message": "Document verified release handoff and safe recovery of damaged packages",
-   "date": "2026-12-28T15:45:45Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/0cf50e8d6063e8cb0fa3ee3f8fdc9a4d138e1876",
-   "sha": "0cf50e8"
+   "message": "Explain recipient-side verification, trusted hashes and review limits",
+   "date": "2026-12-29T16:22:56Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/e60b1ae3b7f9bc78655280e1f559eee31c7cbe47",
+   "sha": "e60b1ae"
   },
   {
    "repo": "showcase-studio",
-   "message": "Add a Make shortcut for checking the packaged release",
-   "date": "2026-12-28T15:45:40Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/c91a024dd95ea007bab4348fa32114922a7e94a4",
-   "sha": "c91a024"
+   "message": "Exercise portable verification against real main and highlight packages",
+   "date": "2026-12-29T16:22:52Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/8212f68fef5a13cc98e2dd5626d6319532a76faf",
+   "sha": "8212f68"
   },
   {
    "repo": "showcase-studio",
-   "message": "Test real narrated main and highlight ZIPs against same-size tampering",
-   "date": "2026-12-28T15:45:35Z",
-   "url": "https://github.com/Achyut0617/showcase-studio/commit/0bd63e7e4418797a9ef0b0c3f521178fe46c5fa6",
-   "sha": "0bd63e7"
+   "message": "Expose recipient-side verify-package CLI with digest and JSON options",
+   "date": "2026-12-29T16:22:48Z",
+   "url": "https://github.com/Achyut0617/showcase-studio/commit/0a8797afdf49b347a99d47750cd240fe1417fa43",
+   "sha": "0a8797a"
   },
   {
    "repo": "envirotech-platform",
@@ -550,29 +550,29 @@
    ],
    "stars": 0,
    "forks": 0,
-   "commits": 368,
-   "files": 170,
+   "commits": 384,
+   "files": 172,
    "release": null,
    "created_at": "2026-11-23T17:32:04Z",
-   "pushed_at": "2026-12-28T15:49:01Z",
+   "pushed_at": "2026-12-29T16:23:11Z",
    "recent_commits": [
     {
-     "message": "Document verified release handoff and safe recovery of damaged packages",
-     "date": "2026-12-28T15:45:45Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/0cf50e8d6063e8cb0fa3ee3f8fdc9a4d138e1876",
-     "sha": "0cf50e8"
+     "message": "Explain recipient-side verification, trusted hashes and review limits",
+     "date": "2026-12-29T16:22:56Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/e60b1ae3b7f9bc78655280e1f559eee31c7cbe47",
+     "sha": "e60b1ae"
     },
     {
-     "message": "Add a Make shortcut for checking the packaged release",
-     "date": "2026-12-28T15:45:40Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/c91a024dd95ea007bab4348fa32114922a7e94a4",
-     "sha": "c91a024"
+     "message": "Exercise portable verification against real main and highlight packages",
+     "date": "2026-12-29T16:22:52Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/8212f68fef5a13cc98e2dd5626d6319532a76faf",
+     "sha": "8212f68"
     },
     {
-     "message": "Test real narrated main and highlight ZIPs against same-size tampering",
-     "date": "2026-12-28T15:45:35Z",
-     "url": "https://github.com/Achyut0617/showcase-studio/commit/0bd63e7e4418797a9ef0b0c3f521178fe46c5fa6",
-     "sha": "0bd63e7"
+     "message": "Expose recipient-side verify-package CLI with digest and JSON options",
+     "date": "2026-12-29T16:22:48Z",
+     "url": "https://github.com/Achyut0617/showcase-studio/commit/0a8797afdf49b347a99d47750cd240fe1417fa43",
+     "sha": "0a8797a"
     }
    ],
    "doc": "data/docs/showcase-studio.md",
