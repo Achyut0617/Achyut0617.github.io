@@ -54,6 +54,9 @@ one, the docs mark information that needs an author's input.
 ### Shared releases
 Run `showcase verify-package RELEASE.zip` to check a received release without the
 original job. Use `--sha256` with a separately supplied digest for comparison.
+Run `showcase unpack-package RELEASE.zip received-review` to create a new local
+review folder only after checking the package. Both commands bound unpacked
+size and do not authenticate the sender or decode the video.
 See [the local preview guide](docs/local-preview.md).
 ### The LLM
 Gemini is the default. For a local brief, follow the [Ollama setup](docs/local-preview.md).
@@ -365,8 +368,8 @@ showcase voice new --name "Achyut Yesare" --part 2
 | Item | Value |
 |---|---|
 | Stack | Python, Makefile |
-| Files | 172 |
-| Commits | 384 |
+| Files | 174 |
+| Commits | 402 |
 
 Run:
 ```bash
