@@ -1,6 +1,6 @@
 # NearbyConnect
 *Location-aware networking app + area-intelligence and author-profiling data pipeline (FastAPI, React…*
-> This document was assembled automatically from the repository README. It will be rewritten in full AETHER depth once the Gemini key is configured.
+> This document was assembled automatically from the repository README. It is rewritten in full AETHER depth on the next sync with the LLM.
 
 ## 01 · Introduction
 _Not covered in the README yet._
@@ -35,6 +35,15 @@ pipeline. Built step by step; every step is tested.
 - Opt-in people matching **among registered users only** — share location, see
   others with shared interests (rough distance only), send/accept connect
   requests, get push notifications.
+- The People tab can require two shared interests. The sender can withdraw
+  a pending request. Only the recipient can accept or decline.
+- Nearby searches reuse recent results and share a lookup when several
+  requests arrive for the same place and radius.
+### Accounts
+Save a one-use recovery code in Profile before signing out. It expires after
+30 days. [Authentication and recovery](docs/AUTHENTICATION.md) explains
+the client, API, permissions and the separate push notification token.
+See [deployment checks](docs/DEPLOYMENT.md) for running the API on a host.
 ### Backend (local, SQLite)
 ```bash
 cd src/backend
@@ -74,7 +83,7 @@ src/backend/
     place_intel, keywords, trends, sources/   (Stage A+B)
     profiling/            (Stage C: synthetic, features, estimate, model)
   scripts/train_profiling.py
-  tests/                  160+ tests
+  tests/                  219 offline tests
 src/mobile/               Expo app (src/app = screens, src/lib = logic)
 .github/workflows/ci.yml  backend tests + mobile typecheck + docker build
 ```
@@ -109,7 +118,7 @@ _Not covered in the README yet._
 ### Privacy boundaries (enforced in code, see DECISIONS.md)
 - No scraping or profiling of specific non-consenting people.
 - Area analytics are aggregate-only (k-author threshold).
-- No raw location history; coordinates never logged; tokens stored hashed.
+- No raw location history; coordinates never logged; login and recovery credentials stored as hashes.
 
 ## 13 · Research & next steps
 _Not covered in the README yet._
@@ -118,8 +127,8 @@ _Not covered in the README yet._
 | Item | Value |
 |---|---|
 | Stack | Python, TypeScript |
-| Files | 113 |
-| Commits | 38 |
+| Files | 120 |
+| Commits | 70 |
 
 Run:
 ```bash

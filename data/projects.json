@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T06:56:36+00:00",
+ "generated_at": "2027-01-01T17:26:36+00:00",
  "user": "Achyut0617",
  "categories": {
   "edge": "Edge AI & GPU",
@@ -29,10 +29,31 @@
  "llm": null,
  "totals": {
   "projects": 15,
-  "commits": 851,
+  "commits": 883,
   "stars": 0
  },
  "activity": [
+  {
+   "repo": "NearbyConnect",
+   "message": "Merge pull request #7 from Achyut0617/feature/nearbyconnect-updates",
+   "date": "2027-01-01T16:18:49Z",
+   "url": "https://github.com/Achyut0617/NearbyConnect/commit/736c9eb3bbf2056fb01069d77a240775f59d15e6",
+   "sha": "736c9eb"
+  },
+  {
+   "repo": "NearbyConnect",
+   "message": "test(auth): verify recovery clears the previous device without logout (#3)",
+   "date": "2027-01-01T16:15:51Z",
+   "url": "https://github.com/Achyut0617/NearbyConnect/commit/866efb9408dc385f17113d2105c3e4e9dbe7d55b",
+   "sha": "866efb9"
+  },
+  {
+   "repo": "NearbyConnect",
+   "message": "docs(release): record verification, migration order and remaining rollout checks",
+   "date": "2027-01-01T12:27:33Z",
+   "url": "https://github.com/Achyut0617/NearbyConnect/commit/cb8211bd0a6a372792f9ddb882790308747371a5",
+   "sha": "cb8211b"
+  },
   {
    "repo": "showcase-studio",
    "message": "Document bounded package verification and safe offline review extraction",
@@ -95,27 +116,6 @@
    "date": "2026-12-21T14:35:08Z",
    "url": "https://github.com/Achyut0617/GLASSIFYNOTES/commit/8933553f75264289b6511f8c3c7e506d62e8cf11",
    "sha": "8933553"
-  },
-  {
-   "repo": "Smartscholar",
-   "message": "Cover file tag selection and malformed queries offline",
-   "date": "2026-12-21T14:35:06Z",
-   "url": "https://github.com/Achyut0617/Smartscholar/commit/260dbdc1df631f661dfbe19c6dcd2deab66b86f4",
-   "sha": "260dbdc"
-  },
-  {
-   "repo": "spring-boot-learning",
-   "message": "Replace old repository links with local Maven project links",
-   "date": "2026-12-21T14:33:22Z",
-   "url": "https://github.com/Achyut0617/spring-boot-learning/commit/9144ae64a34be542a7cfa1f84cbb89fb08385cc9",
-   "sha": "9144ae6"
-  },
-  {
-   "repo": "machine-learning-systems",
-   "message": "Clarify model comparison limits and link public inference guide",
-   "date": "2026-12-21T14:33:20Z",
-   "url": "https://github.com/Achyut0617/machine-learning-systems/commit/5b93c335a36307111263278b5950ef53d817897bff8aa8bff6834e0434ad87ed",
-   "sha": "5b93c33"
   }
  ],
  "projects": [
@@ -692,6 +692,114 @@
    "generated_by": "readme-mapper"
   },
   {
+   "name": "NearbyConnect",
+   "title": "NearbyConnect",
+   "url": "https://github.com/Achyut0617/NearbyConnect",
+   "homepage": null,
+   "fork": false,
+   "featured": false,
+   "category": "apps",
+   "tagline": "Location-aware networking with a privacy-first area-trends and profiling data pipeline.",
+   "summary": "Ranks real nearby places from OpenStreetMap against your interests and matches opted-in users by shared interests at rough distance only. A data pipeline derives area keywords from Wikipedia, Wikidata and OSM and reports Reddit and YouTube topics in aggregate only.",
+   "problem": "",
+   "pipeline": [
+    "Place → OSM / Wikidata",
+    "Area keywords",
+    "Reddit + YouTube topics",
+    "k-author threshold ≥ 20",
+    "Aggregate trends"
+   ],
+   "specs": [
+    {
+     "label": "Backend",
+     "value": "FastAPI, SQLAlchemy, SQLite dev / PostgreSQL prod",
+     "source": "verified"
+    },
+    {
+     "label": "App",
+     "value": "React Native, Expo SDK 58, Expo Router, TypeScript",
+     "source": "verified"
+    },
+    {
+     "label": "Privacy rule",
+     "value": "A topic appears only if ≥ 20 distinct accounts used it",
+     "source": "verified"
+    },
+    {
+     "label": "Profiling model",
+     "value": "scikit-learn occupation classifier, consent only, synthetic training data",
+     "source": "verified"
+    },
+    {
+     "label": "Tests",
+     "value": "160+ backend tests; CI runs tests, typecheck and Docker build",
+     "source": "verified"
+    }
+   ],
+   "metrics": [
+    {
+     "label": "Tests",
+     "value": "160+"
+    },
+    {
+     "label": "k-threshold",
+     "value": "20 accounts"
+    }
+   ],
+   "stack": [
+    "Python",
+    "FastAPI",
+    "SQLAlchemy",
+    "PostgreSQL",
+    "React Native",
+    "Expo",
+    "scikit-learn",
+    "Docker"
+   ],
+   "hardware": null,
+   "status": "active",
+   "facts": [],
+   "languages": [
+    {
+     "name": "Python",
+     "pct": 72.9
+    },
+    {
+     "name": "TypeScript",
+     "pct": 26.5
+    }
+   ],
+   "stars": 0,
+   "forks": 0,
+   "commits": 70,
+   "files": 120,
+   "release": null,
+   "created_at": "2026-11-21T15:03:25Z",
+   "pushed_at": "2027-01-01T16:18:50Z",
+   "recent_commits": [
+    {
+     "message": "Merge pull request #7 from Achyut0617/feature/nearbyconnect-updates",
+     "date": "2027-01-01T16:18:49Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/736c9eb3bbf2056fb01069d77a240775f59d15e6",
+     "sha": "736c9eb"
+    },
+    {
+     "message": "test(auth): verify recovery clears the previous device without logout (#3)",
+     "date": "2027-01-01T16:15:51Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/866efb9408dc385f17113d2105c3e4e9dbe7d55b",
+     "sha": "866efb9"
+    },
+    {
+     "message": "docs(release): record verification, migration order and remaining rollout checks",
+     "date": "2027-01-01T12:27:33Z",
+     "url": "https://github.com/Achyut0617/NearbyConnect/commit/cb8211bd0a6a372792f9ddb882790308747371a5",
+     "sha": "cb8211b"
+    }
+   ],
+   "doc": "data/docs/NearbyConnect.md",
+   "generated_by": "readme-mapper"
+  },
+  {
    "name": "envirotech-platform",
    "title": "Envirotech Platform",
    "url": "https://github.com/Achyut0617/envirotech-platform",
@@ -766,7 +874,7 @@
    "files": 110,
    "release": null,
    "created_at": "2026-12-13T17:20:06Z",
-   "pushed_at": "2026-12-27T14:23:58Z",
+   "pushed_at": "2027-01-01T14:49:47Z",
    "recent_commits": [
     {
      "message": "Rewrite Envirotech README with a product tour, setup guide and operating limits",
@@ -1409,114 +1517,6 @@
     }
    ],
    "doc": "data/docs/StealthLedger-v1.md",
-   "generated_by": "readme-mapper"
-  },
-  {
-   "name": "NearbyConnect",
-   "title": "NearbyConnect",
-   "url": "https://github.com/Achyut0617/NearbyConnect",
-   "homepage": null,
-   "fork": false,
-   "featured": false,
-   "category": "apps",
-   "tagline": "Location-aware networking with a privacy-first area-trends and profiling data pipeline.",
-   "summary": "Ranks real nearby places from OpenStreetMap against your interests and matches opted-in users by shared interests at rough distance only. A data pipeline derives area keywords from Wikipedia, Wikidata and OSM and reports Reddit and YouTube topics in aggregate only.",
-   "problem": "",
-   "pipeline": [
-    "Place → OSM / Wikidata",
-    "Area keywords",
-    "Reddit + YouTube topics",
-    "k-author threshold ≥ 20",
-    "Aggregate trends"
-   ],
-   "specs": [
-    {
-     "label": "Backend",
-     "value": "FastAPI, SQLAlchemy, SQLite dev / PostgreSQL prod",
-     "source": "verified"
-    },
-    {
-     "label": "App",
-     "value": "React Native, Expo SDK 58, Expo Router, TypeScript",
-     "source": "verified"
-    },
-    {
-     "label": "Privacy rule",
-     "value": "A topic appears only if ≥ 20 distinct accounts used it",
-     "source": "verified"
-    },
-    {
-     "label": "Profiling model",
-     "value": "scikit-learn occupation classifier, consent only, synthetic training data",
-     "source": "verified"
-    },
-    {
-     "label": "Tests",
-     "value": "160+ backend tests; CI runs tests, typecheck and Docker build",
-     "source": "verified"
-    }
-   ],
-   "metrics": [
-    {
-     "label": "Tests",
-     "value": "160+"
-    },
-    {
-     "label": "k-threshold",
-     "value": "20 accounts"
-    }
-   ],
-   "stack": [
-    "Python",
-    "FastAPI",
-    "SQLAlchemy",
-    "PostgreSQL",
-    "React Native",
-    "Expo",
-    "scikit-learn",
-    "Docker"
-   ],
-   "hardware": null,
-   "status": "active",
-   "facts": [],
-   "languages": [
-    {
-     "name": "Python",
-     "pct": 73.3
-    },
-    {
-     "name": "TypeScript",
-     "pct": 26.0
-    }
-   ],
-   "stars": 0,
-   "forks": 0,
-   "commits": 38,
-   "files": 113,
-   "release": null,
-   "created_at": "2026-11-21T15:03:25Z",
-   "pushed_at": "2026-11-25T17:52:03Z",
-   "recent_commits": [
-    {
-     "message": "docs(plan): mark step 27 done; LEARNING entry on migrations; status now 193 tests",
-     "date": "2026-11-25T17:52:01Z",
-     "url": "https://github.com/Achyut0617/NearbyConnect/commit/3ccc412aaaf71199d2d1e1205b09c829ef61fec9",
-     "sha": "3ccc412"
-    },
-    {
-     "message": "docs: how to change the database with Alembic migrations (step 27)",
-     "date": "2026-11-25T17:51:48Z",
-     "url": "https://github.com/Achyut0617/NearbyConnect/commit/27c65f5c81bca3f80dd8f76efedfb443db6f0e07",
-     "sha": "27c65f5"
-    },
-    {
-     "message": "ci: fail the build when models change without a migration (step 27)",
-     "date": "2026-11-25T17:51:39Z",
-     "url": "https://github.com/Achyut0617/NearbyConnect/commit/08cff167db695891bfeaa49e4afd8c64c08bf29d",
-     "sha": "08cff16"
-    }
-   ],
-   "doc": "data/docs/NearbyConnect.md",
    "generated_by": "readme-mapper"
   },
   {
